@@ -1,0 +1,1767 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منصة تمكين – مشروع التحول الرقمي والأتمتة | مؤسسة الشهداء – جمهورية العراق</title>
+<link rel="icon" href="iraq_emblem.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f4ef;--bg2:#efece4;--card:#ffffff;--line:#d9d4c7;--line2:#e4e0d6;--sh:0 6px 24px rgba(110,20,35,.08);--sh2:0 14px 36px rgba(110,20,35,.14);
+  --txt:#1b1b1b;--muted:#5c5a54;--gold:#b8902e;--gold2:#8a6a1c;--green:#6e1423;--teal:#8f2234;--red:#b3261e;--slate:#3a3f47;
+  --cyan:#1f6f8b;--violet:#4a5568;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html{overflow-x:hidden}
+body{font-family:'Tajawal','Noto Kufi Arabic','Geeza Pro',system-ui,sans-serif;background:var(--bg);color:var(--txt);overflow-x:hidden;line-height:1.75}
+html[lang=en] body{font-family:'Tajawal','Segoe UI',system-ui,-apple-system,sans-serif;letter-spacing:.1px}
+html[lang=ku] body{font-family:'Tajawal','Noto Naskh Arabic','Geeza Pro','Segoe UI',system-ui,sans-serif}
+h1,h2,h3,.lh .t2,.ord,.stat b,.out b{font-family:'Noto Naskh Arabic','Tajawal','Geeza Pro',serif}
+html[lang=en] h1,html[lang=en] h2,html[lang=en] h3,html[lang=en] .lh .t2,html[lang=en] .ord{font-family:Georgia,'Times New Roman',serif}
+.ic{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.15em;flex:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+section{padding:72px 0;position:relative}
+#live,#calc,#offer,#compare,#services,#erp{border-top:1px solid #d9c48a}
+.eyebrow{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6b675e;font-weight:700;margin-bottom:10px}
+.sec-head{display:flex;align-items:center;gap:14px;margin-bottom:12px;flex-wrap:wrap}
+.sec-head h2{margin:0}
+.ord{flex:none;background:var(--green);color:#fff;font-weight:700;font-size:13px;line-height:1;padding:8px 14px 7px;border-radius:999px;letter-spacing:.02em;box-shadow:0 3px 10px rgba(110,20,35,.2)}
+h1{font-size:clamp(30px,3.8vw,46px);font-weight:700;line-height:1.35;color:var(--green)}
+html[lang=en] h1{font-size:clamp(28px,3.4vw,42px)}
+html[lang=ku] h1{font-size:clamp(26px,3.2vw,40px)}
+h2{font-size:clamp(24px,3vw,36px);font-weight:700;line-height:1.4;margin-bottom:12px;color:var(--green);position:relative;padding-bottom:12px}h2::after{content:"";position:absolute;bottom:0;inset-inline-start:0;width:36px;height:3px;border-radius:2px;background:var(--gold)}
+h3{font-size:20px;font-weight:700}
+.lead{font-size:17px;color:var(--muted);max-width:820px;margin-top:10px}
+.lead b{color:var(--green)}
+.grad,.grad2{color:var(--green)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+.btn{display:inline-block;padding:11px 24px;border-radius:8px;font-weight:700;text-decoration:none;transition:.2s;border:1px solid var(--green);cursor:pointer;font-family:inherit;font-size:15px;line-height:1.4}
+.btn-gold{background:var(--green);color:#fff}
+.btn-gold:hover{background:#55101c}
+.btn-ghost{background:#fff;color:var(--green)}
+.btn-ghost:hover{background:#f7eef0}
+.btn-sm{padding:7px 14px;font-size:13px}
+
+/* LETTERHEAD */
+.lh{background:#fff;border-bottom:2px solid var(--gold);text-align:center;padding:18px 0 14px}
+.lh .wrap{position:relative}
+.lh-emb{height:56px;width:auto;display:block;margin:0 auto 6px}
+.lh .t1{font-size:14px;color:var(--muted);line-height:1.5}
+.lh .t2{font-size:21px;font-weight:700;color:var(--green);line-height:1.5}
+.lh .t3{font-size:13px;color:var(--muted);line-height:1.6}
+.lh .ex{position:absolute;inset-inline-end:32px;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:10px;font-size:11.5px;color:var(--muted);text-decoration:none;text-align:start;max-width:230px;line-height:1.4}
+.lh .ex img{height:28px;display:block;border:1px solid var(--line);border-radius:4px;padding:3px 6px;background:#fff}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:3px solid var(--green)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:52px;gap:14px}
+.nav-title{font-size:14px;color:var(--green);white-space:nowrap;font-weight:700}
+nav ul{display:flex;gap:4px;list-style:none;font-size:14px;margin-inline-start:auto}
+nav a{color:var(--green);text-decoration:none;display:block;padding:14px 12px;font-weight:700;border-bottom:3px solid transparent;margin-bottom:-3px;transition:.15s}
+nav a:hover{border-bottom-color:var(--gold)}nav a.on{border-bottom-color:transparent;border-image:linear-gradient(90deg,#b8902e,#e8cf7a,#b8902e) 1;border-image-slice:0 0 1 0;background:linear-gradient(90deg,#b8902e 0%,#f1dc8f 50%,#b8902e 100%) bottom/200% 3px no-repeat;animation:shim 2.4s linear infinite}@keyframes shim{to{background-position:200% bottom}}
+.lang{display:flex;gap:4px;flex:none}
+.lang button{background:#fff;border:1px solid var(--green);color:var(--green);font-family:inherit;font-weight:700;font-size:12px;padding:4px 10px;border-radius:8px;cursor:pointer;transition:.15s}
+.lang button.on{background:var(--green);color:#fff}
+
+/* HERO */
+#hero{padding:64px 0 72px;position:relative;color:#fff;background:linear-gradient(135deg,#6e1423 0%,#8f2234 100%);overflow:hidden}#hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.14) 1px,transparent 1.6px) 0 0/22px 22px,repeating-linear-gradient(45deg,transparent 0 28px,rgba(255,255,255,.035) 28px 29px),repeating-linear-gradient(-45deg,transparent 0 28px,rgba(255,255,255,.035) 28px 29px);pointer-events:none}#hero::after{content:"";position:absolute;inset-inline-end:-120px;top:-120px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(184,144,46,.28),transparent 68%);pointer-events:none}#hero .wrap{position:relative;z-index:1}#hero .eyebrow{color:rgba(255,255,255,.85)}#hero h1{color:#fff}#hero .lead{color:rgba(255,255,255,.86)}#hero .lead b{color:#f1dc8f}#hero .btn-gold{background:var(--gold);border-color:var(--gold);color:#1b1b1b}#hero .btn-gold:hover{background:#d2a73e;border-color:#d2a73e}#hero .btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.6);color:#fff}#hero .btn-ghost:hover{background:rgba(255,255,255,.18)}#hero .stat b{color:#f1dc8f}#hero .stat span{color:rgba(255,255,255,.8)}#hero .phone{filter:drop-shadow(0 30px 40px rgba(0,0,0,.35))}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.hero-cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.stats{display:flex;gap:40px;margin-top:44px;flex-wrap:wrap}
+.stat b{display:block;font-size:36px;font-weight:700;color:var(--green);line-height:1.1}
+.stat span{color:var(--muted);font-size:13.5px}
+.hero-visual{position:relative;height:620px}
+.glow{display:none}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -8px}}
+.hero-visual .phone{position:absolute;inset-inline-end:40px;top:0;z-index:3;animation:float 7s ease-in-out infinite}
+.hero-visual .mini-dash{position:absolute;inset-inline-start:0;bottom:10px;width:320px;z-index:2;animation:float 8s ease-in-out 1s infinite}
+.hero-visual .mini-dash .dash{min-height:auto;padding:0 10px 10px}.hero-visual .mini-dash .dh{margin-bottom:8px;padding:5px 10px}.hero-visual .mini-dash .kpi{padding:8px 9px 7px}.hero-visual .mini-dash .kpi b{font-size:12px}
+
+/* ===== MOCKUP TOKENS (MSA look) ===== */
+.phone,.dash,.laptop{--mg:#8f2234;--mg2:#6e1423;--mgold:#c9a85c;--ind:#4a56a6;--ind2:#3f4a9c;--ln:#e5e7eb;--ln2:#f1f3f6;--mt:#6b7280;--tx:#111827}
+/* PHONE (MSA mini-app) */
+.phone{width:300px;aspect-ratio:9/18.5;border-radius:40px;background:#1c1f24;padding:10px;position:relative;box-shadow:0 14px 34px rgba(0,0,0,.22),inset 0 0 0 2px #3a3f48;flex:none}
+.phone::after{content:"";position:absolute;top:18px;left:50%;transform:translateX(-50%);width:84px;height:22px;background:#1c1f24;border-radius:14px;z-index:5}
+.screen{width:100%;height:100%;border-radius:32px;background:#f4f5f7;overflow:hidden;position:relative;direction:rtl;color:var(--tx);font-size:11px;text-align:right}
+.scroll{position:absolute;inset:0;bottom:62px;overflow-y:auto;scrollbar-width:none}
+.scroll::-webkit-scrollbar{display:none}
+.screen.nonav .scroll{bottom:0}
+.sc-top{display:flex;justify-content:space-between;align-items:center;padding:44px 16px 4px}
+.sc-top .hi{font-weight:800;font-size:19px;line-height:1.1;color:#1f2937}
+.sc-top .hi small{display:block;font-weight:500;color:#9ca3af;font-size:9px;margin-bottom:5px}
+.sc-top .ico{display:flex;gap:8px;align-items:center}
+.sc-top .ico i{width:36px;height:36px;border-radius:13px;background:#fff;display:grid;place-items:center;font-style:normal;box-shadow:0 1px 4px rgba(0,0,0,.06);border:1px solid #eceef1;position:relative;color:#4b5563;cursor:pointer}
+.sc-top .ico i .ic{width:16px;height:16px;stroke-width:1.6}
+.sc-top .ico i.logo{border-radius:50%;padding:5px}
+.sc-top .ico i.logo img{width:100%;height:100%;object-fit:contain}
+.sc-top .ico i.dot::after{content:"";position:absolute;top:8px;right:9px;width:7px;height:7px;border-radius:50%;background:#e5484d;border:2px solid #fff}
+.sc-search{margin:14px 14px 16px;background:#fff;border-radius:24px;padding:13px 16px;color:#9ca3af;display:flex;gap:10px;align-items:center;box-shadow:0 2px 10px rgba(0,0,0,.04);border:1px solid #eef0f3;font-size:11.5px}
+.sc-search .ic{width:15px;height:15px;color:#6b7280}
+.sc-h{display:flex;justify-content:space-between;align-items:center;padding:0 16px 10px;font-weight:800;font-size:14.5px;color:#1f2937}
+.sc-h span{color:var(--mg);font-weight:600;font-size:10px;cursor:pointer}
+.sc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:2px 14px 14px}
+.sc-grid .it{text-align:center;cursor:pointer;position:relative;transition:.2s}
+.sc-grid .it:active{transform:scale(.95)}
+.sc-grid .it .bx{aspect-ratio:1/1.08;background:#fff;border-radius:24px;display:grid;place-items:center;box-shadow:0 2px 10px rgba(0,0,0,.04);border:1px solid #eef0f3;margin-bottom:7px}
+.sc-grid .it .bx img{width:52%;height:52%;object-fit:contain}
+.sc-grid .it b{font-size:9.5px;font-weight:700;display:block;line-height:1.3;color:#1f2937;padding:0 2px}
+.sc-grid .it .soon{position:absolute;top:-8px;inset-inline-end:4px;background:var(--mgold);color:#fff;font-size:7.5px;font-weight:700;padding:2px 8px;border-radius:999px;z-index:1}
+.sc-nav{position:absolute;bottom:12px;left:12px;right:12px;background:#fff;border-radius:28px;padding:9px 6px 7px;display:flex;justify-content:space-around;font-size:8.5px;color:#6b7280;box-shadow:0 6px 24px rgba(0,0,0,.1);z-index:4;border:1px solid #eef0f3}
+.sc-nav div{cursor:pointer;text-align:center;min-width:44px;position:relative;height:30px;display:flex;flex-direction:column;justify-content:flex-end;gap:2px}
+.sc-nav i{display:grid;place-items:center;font-style:normal;height:16px}
+.sc-nav .ic{width:16px;height:16px;stroke-width:1.5}
+.sc-nav .on{color:var(--mg);font-weight:700}
+.sc-nav .on i{position:absolute;bottom:17px;left:50%;transform:translateX(-50%);width:46px;height:46px;border-radius:50%;background:var(--mg);color:#fff;box-shadow:0 6px 14px rgba(143,34,52,.45),0 0 0 5px #f4f5f7}
+.sc-nav .on .ic{width:18px;height:18px;stroke-width:1.8}
+.sc-title{padding:44px 14px 10px;font-weight:800;font-size:13.5px;display:flex;align-items:center;gap:10px;color:#1f2937}
+.sc-title i{font-style:normal;color:#374151;cursor:pointer;width:30px;height:30px;border-radius:10px;background:#fff;border:1px solid #eceef1;display:grid;place-items:center;font-size:16px;flex:none}
+.card{margin:0 12px 10px;background:#fff;border-radius:18px;border:1px solid var(--ln);box-shadow:0 1px 3px rgba(0,0,0,.03)}
+.svc-head{padding:14px}
+.svc-head .r{display:flex;align-items:center;gap:10px;padding-bottom:10px;border-bottom:1px solid var(--ln);margin-bottom:10px}
+.svc-head .lg{width:42px;height:42px;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.12);display:grid;place-items:center;flex:none}
+.svc-head .lg img{width:26px;height:26px;object-fit:contain}
+.svc-head b{font-size:12px;font-weight:800;color:var(--tx);line-height:1.35}
+.svc-head p{font-size:9.5px;color:#4b5563;line-height:1.75}
+.stp{padding:14px 6px 10px;display:flex;align-items:flex-start}
+.stp div{flex:1;text-align:center;position:relative;font-size:8px;color:#9ca3af;line-height:1.3;padding:0 2px}
+.stp div i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#eef1f4;color:#9ca3af;font-style:normal;font-weight:800;font-size:11px;margin:0 auto 6px;position:relative;z-index:1}
+.stp div+div::before{content:"";position:absolute;top:13px;right:calc(50% + 16px);width:calc(100% - 32px);height:2px;background:#dfe3e8}
+.stp div.done i{background:var(--mg);color:#fff}
+.stp div.cur i{background:var(--mg);color:#fff;box-shadow:0 0 0 3px #fff,0 0 0 5px #e0bfc4}
+.stp div.cur{color:var(--mg);font-weight:700}
+.stp div.done{color:#4b5563}
+.fcard{padding:14px 14px 4px}
+.fld{margin:0 0 12px}
+.fld label{display:block;font-size:10.5px;color:var(--tx);margin-bottom:5px;font-weight:700}
+.fld label.req::after{content:" *";color:#ef4444}
+.fld input,.fld select{width:100%;background:#fff;border:1px solid #d1d5db;border-radius:10px;padding:10px 12px;color:var(--tx);font-family:inherit;font-size:10.5px;outline:none;direction:rtl}
+.fld input::placeholder{color:#9ca3af}
+.fld input:focus,.fld select:focus{border-color:var(--mg);box-shadow:0 0 0 3px rgba(143,34,52,.15)}
+.fld.new input{animation:popin .5s}
+@keyframes popin{0%{transform:scale(.96);background:#f7eef0}100%{transform:none}}
+.fld .up{background:#fafafa;border:1px dashed #cbd5e1;border-radius:10px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;color:#374151;font-weight:600;font-size:10px}
+.fld .up.done{border-style:solid;border-color:var(--mg);background:#f7eef0}
+.fld .up span{color:var(--mg);font-weight:700}
+.sc-btn{margin:8px 12px;background:var(--mg);color:#fff;text-align:center;border-radius:12px;padding:12px;font-weight:800;font-size:12px;cursor:pointer;transition:.2s;user-select:none}
+.sc-btn:active{transform:scale(.97)}
+.sc-btn.ind{background:linear-gradient(180deg,#5261b2,var(--ind2));box-shadow:0 4px 12px rgba(63,74,156,.25)}
+.sc-btn.ghost{background:#fff;color:var(--ind2);border:1.5px solid var(--ind2)}
+.sc-btn.dis{opacity:.45;pointer-events:none}
+.rq-head{padding:12px 14px}
+.rq-head .t{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.rq-head b{font-size:12px;font-weight:800;line-height:1.4;color:var(--tx)}
+.rq-head small{display:block;color:var(--mt);font-size:9px;margin-top:2px}
+.rq-head em{font-style:normal;background:#eef0fa;color:var(--ind2);border:1px solid #d6daf0;padding:2px 8px;border-radius:999px;font-size:8px;font-weight:600;white-space:nowrap;flex:none}
+.rq-head em.ok{background:#eef7f1;color:#2f7a52;border-color:#cfe6d8}
+.stgs{display:flex;gap:6px;margin-top:12px;overflow-x:auto;scrollbar-width:none;padding-top:2px}
+.stgs::-webkit-scrollbar{display:none}
+.stgs div{flex:1 0 31%;background:#fff;border:1px solid var(--ln);border-radius:10px;padding:16px 6px 9px;text-align:center;font-size:8px;color:#4b5563;position:relative;overflow:hidden;line-height:1.3}
+.stgs div i{display:grid;place-items:center;width:17px;height:17px;border-radius:50%;border:2px solid #9ca3af;margin:0 auto 7px;font-style:normal;font-size:9px;color:#fff}
+.stgs div.done i{border-color:var(--ind2);background:var(--ind2)}
+.stgs div.cur{background:#eaecf7;border-color:var(--ind2);font-weight:700;color:#1f2937}
+.stgs div.cur::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--ind2)}
+.stgs div.cur::after{content:"";position:absolute;top:5px;left:50%;transform:translateX(-50%);border:5px solid transparent;border-top-color:var(--ind2)}
+.stgs div.cur i{border-color:var(--ind2);background:radial-gradient(var(--ind2) 42%,#fff 48%)}
+.stgs div.cur.fin{background:#eef7f1;border-color:var(--mg)}.stgs div.cur.fin::before,.stgs div.cur.fin::after{background:var(--mg);border-top-color:var(--mg)}.stgs div.cur.fin i{border-color:var(--mg);background:var(--mg)}
+.sum{padding:12px 14px 14px}
+.sum h5{font-size:12.5px;font-weight:800;margin-bottom:6px;color:var(--tx)}
+.sum .r{display:flex;justify-content:space-between;font-size:10px;padding:5px 0;color:#4b5563}
+.sum .r b{color:var(--tx)}
+.sum .r.t{background:#eef0fa;border-radius:8px;padding:8px 10px;margin-top:4px;font-size:11px;font-weight:800;color:var(--tx)}
+.sum .r.t b{color:var(--ind2);font-size:12px}
+.sum .r.t.free{background:#eef7f1}.sum .r.t.free b{color:#2f7a52}
+.sum .sc-btn{margin:10px 0 0}
+.kvl{padding:2px 14px}
+.kvl .r{display:flex;gap:6px;font-size:10px;padding:8px 0;border-bottom:1px solid var(--ln2);color:var(--tx);flex-wrap:wrap;align-items:baseline}
+.kvl .r:last-child{border:0}
+.kvl .r span{color:var(--mt);white-space:nowrap;font-size:9.5px}
+.kvl .r span::after{content:" :"}
+.kvl .r b{font-weight:600}
+.kvl .r time{font-style:normal;margin-inline-start:auto;color:#9ca3af;font-size:8.5px;direction:ltr}
+.kvl h5{font-size:11.5px;font-weight:800;padding:10px 0 4px}
+.pay{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:4px 0 2px}
+.pay div{background:#fff;border:1.5px solid var(--ln);border-radius:10px;padding:8px 4px;text-align:center;font-size:9px;font-weight:700;cursor:pointer;transition:.2s}
+.pay div i{display:block;font-style:normal;font-size:17px;margin-bottom:2px}
+.pay div.on{border-color:var(--ind2);background:#eef0fa;color:var(--ind2)}
+.rcpt{padding:16px;text-align:center}
+.rcpt .ok{width:56px;height:56px;border-radius:50%;background:#eef7f1;color:#2f7a52;display:grid;place-items:center;font-size:26px;margin:0 auto 10px;animation:okpop .6s cubic-bezier(.2,1.4,.4,1)}
+@keyframes okpop{0%{transform:scale(0)}100%{transform:scale(1)}}
+.rcpt b{display:block;font-size:13px}.rcpt .amt{font-size:21px;font-weight:900;color:var(--ind2);margin:6px 0}
+.rcpt .row{display:flex;justify-content:space-between;font-size:9.5px;color:#4b5563;padding:5px 0;border-top:1px dashed var(--ln);text-align:right}
+.rcpt .qr{width:52px;height:52px;margin:8px auto 0;background:repeating-linear-gradient(90deg,#1b2430 0 4px,transparent 4px 8px),repeating-linear-gradient(0deg,#1b2430 0 4px,#fff 4px 8px);background-blend-mode:difference;border:3px solid #fff;outline:1px solid var(--ln)}
+.req-card{margin:0 12px 9px;background:#fff;border-radius:16px;padding:11px 12px;border:1px solid var(--ln);cursor:pointer;display:flex;gap:10px;align-items:center}
+.req-card i{width:36px;height:36px;border-radius:50%;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.1);display:grid;place-items:center;font-style:normal;flex:none;padding:5px}
+.req-card i img{width:100%;height:100%;object-fit:contain}
+.req-card b{font-size:10.5px;display:block}.req-card span{font-size:8.5px;color:#9ca3af}
+.req-card em{margin-inline-start:auto;font-style:normal;background:#eef0fa;color:var(--ind2);border:1px solid #d6daf0;padding:2px 8px;border-radius:999px;font-size:8px;white-space:nowrap}
+.req-card em.ok{background:#eef7f1;color:#2f7a52;border-color:#cfe6d8}
+.empty{margin:30px 16px;text-align:center;color:#9ca3af;font-size:10px}
+.empty i{font-style:normal;font-size:34px;display:block;margin-bottom:8px}
+.news{margin:0 12px 9px;background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--ln)}
+.news .img{height:62px;background:var(--mg)}
+.news .img.b{background:var(--mgold)}
+.news .img.c{background:#b3261e}
+.news div{padding:8px 12px}.news b{font-size:10px;display:block}.news span{font-size:8.5px;color:#9ca3af}
+.prof{margin:0 12px 10px;background:#fff;border-radius:18px;padding:14px;text-align:center;border:1px solid var(--ln)}
+.prof .av{width:54px;height:54px;border-radius:50%;background:var(--mg);margin:0 auto 8px;display:grid;place-items:center;font-size:24px;color:#fff}
+.prof b{font-size:12px;display:block}.prof span{font-size:9px;color:#9ca3af}
+.prof .row{display:flex;justify-content:space-between;font-size:9.5px;padding:6px 0;border-top:1px solid var(--ln2);text-align:right}
+.toast{position:absolute;top:44px;left:12px;right:12px;background:#fff;color:var(--tx);border-radius:14px;padding:9px 12px;display:flex;gap:10px;align-items:center;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.18);border:1px solid var(--ln);transform:translateY(-120px);opacity:0;transition:.45s cubic-bezier(.2,1,.3,1)}
+.toast.show{transform:none;opacity:1}
+.toast i{width:30px;height:30px;border-radius:50%;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.12);display:grid;place-items:center;font-style:normal;flex:none;padding:4px}
+.toast i img{width:100%;height:100%;object-fit:contain}
+.toast b{font-size:10px;display:block}.toast span{font-size:8.5px;color:var(--mt)}
+.paying{margin:30px 16px;text-align:center;font-size:10px;color:#4b5563}
+.spin{width:44px;height:44px;border:4px solid var(--ln);border-top-color:var(--ind2);border-radius:50%;margin:0 auto 12px;animation:rot .8s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+.hint{background:#eff6ff;border:1px solid #bfdbfe;color:#1d4ed8;border-radius:8px;padding:6px 9px;font-size:9px;margin-top:8px;line-height:1.5}
+
+/* BROWSER WINDOW (Filament admin) */
+.laptop{border-radius:12px;background:#e4e6eb;padding:0;box-shadow:0 24px 60px rgba(0,0,0,.18),0 0 0 1px #cfd3da;width:100%;overflow:hidden}
+.laptop .bar{display:flex;gap:10px;align-items:center;padding:7px 12px;background:#e4e6eb;direction:ltr}
+.laptop .bar i{display:none}
+.laptop .bar::before{content:"‹   ›   ↻";color:#6b7280;font-size:12px;white-space:pre;font-weight:700}
+.laptop .bar span{flex:1;font-size:10.5px;color:#374151;background:#fff;padding:4px 12px;border-radius:999px;direction:ltr;text-align:left;display:flex;align-items:center;gap:6px;margin:0}
+.laptop .bar span::before{content:"";width:8px;height:9px;border:1.5px solid #6b7280;border-radius:2px;border-top-width:3px;flex:none}
+.dash{background:#f5f6fa;padding:0 12px 12px;color:var(--tx);direction:rtl;font-size:11px;min-height:500px;text-align:right;position:relative}
+.dash .dh{display:flex;align-items:center;gap:10px;margin:0 -12px 12px;padding:7px 14px;background:#fff;border-bottom:1px solid var(--ln)}
+.dash .dh img{height:26px}.dash .dh b{font-size:11px;display:block;font-weight:800}.dash .dh small{font-size:8.5px;color:var(--mt)}
+.dash .dh .q{display:flex;align-items:center;gap:6px;border:1px solid #d1d5db;border-radius:999px;padding:4px 12px;color:#9ca3af;font-size:9.5px;width:150px;margin-inline-start:14px}
+.dash .dh .q .ic{width:12px;height:12px}
+.dash .dh .usr{margin-inline-start:auto;display:flex;align-items:center;gap:8px;font-size:9px;color:#374151;border:1px solid var(--ln);border-radius:999px;padding:3px 4px 3px 10px;white-space:nowrap}
+.dash .dh .usr i{width:24px;height:24px;border-radius:50%;background:#111827;color:#fff;display:grid;place-items:center;font-style:normal;font-size:10px;font-weight:700}
+.dash .dh .bell{position:relative;color:#4b5563;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid var(--ln)}
+.dash .dh .bell .ic{width:14px;height:14px}
+.dash .dh .bell em{position:absolute;top:-5px;inset-inline-end:-4px;background:#ecfdf5;color:#047857;border:1px solid #a7f3d0;font-style:normal;font-size:7.5px;font-weight:700;padding:0 4px;border-radius:999px;line-height:1.5}
+.dash .pt{font-size:17px;font-weight:800;color:var(--tx);margin:2px 0 10px;line-height:1.3;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.dash .pt small{font-size:9px;color:var(--mt);font-weight:400;display:block}
+.tabs{display:flex;gap:2px;background:#fff;border:1px solid var(--ln);border-radius:10px;padding:3px;margin-bottom:12px;width:max-content;max-width:100%}
+.tabs div{padding:6px 12px;border-radius:8px;font-size:10.5px;font-weight:600;color:var(--mt);cursor:pointer;transition:.2s;white-space:nowrap;display:flex;gap:6px;align-items:center}
+.tabs div.on{background:#f7eef0;color:var(--mg2)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:12px}
+.kpi{--k:#10b981;background:linear-gradient(180deg,#fff 45%,color-mix(in srgb,var(--k) 7%,#fff));border-radius:14px;padding:12px 12px 10px;position:relative;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.04);display:flex;justify-content:space-between;align-items:flex-start;gap:8px;border:1px solid #eef0f3;transition:.3s}
+.kpi::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--k)}
+.kpi.bump{transform:scale(1.03);box-shadow:0 6px 18px rgba(143,34,52,.2)}
+.kpi>div{min-width:0}
+.kpi span{font-size:9.5px;color:#374151;font-weight:700;display:block}
+.kpi b{display:block;font-size:15px;font-weight:800;color:var(--tx);white-space:nowrap;margin:1px 0}
+.kpi small{display:block;font-size:8px;color:var(--mt);line-height:1.45}
+.kpi i{width:32px;height:32px;border-radius:9px;background:var(--k);color:#fff;display:grid;place-items:center;font-style:normal;font-size:14px;flex:none;box-shadow:0 4px 10px color-mix(in srgb,var(--k) 35%,transparent)}
+.kpi i .ic{width:16px;height:16px}
+.fc{background:#fff;border-radius:12px;border:1px solid var(--ln);box-shadow:0 1px 2px rgba(0,0,0,.04);margin-bottom:12px;overflow:hidden}
+.fc .fh{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--ln2);flex-wrap:wrap}
+.fc .fh b{font-size:12px;font-weight:800}
+.fc .fh small{display:block;font-size:9px;color:var(--mt);font-weight:400}
+.fc .fb{padding:12px 14px}
+.fsrch{display:flex;align-items:center;gap:6px;border:1px solid #d1d5db;border-radius:8px;padding:5px 9px;font-size:9.5px;color:#9ca3af;background:#fff;min-width:120px}
+.fsrch .ic{width:12px;height:12px}
+.fsel{display:inline-flex;align-items:center;gap:6px;border:1px solid #d1d5db;border-radius:8px;padding:5px 10px;font-size:9.5px;color:#374151;background:#fff;font-weight:600;white-space:nowrap}
+.fsel::after{content:"⌄";font-size:11px;line-height:0;margin-top:-3px}
+.tbl-wrap{background:#fff;overflow:auto;border-radius:12px;border:1px solid var(--ln)}
+.fc .tbl-wrap{border:0;border-radius:0}
+.tbl{width:100%;border-collapse:collapse;font-size:10px;min-width:460px}
+.tbl th{background:#fff;text-align:right;padding:9px 12px;color:var(--mt);font-weight:600;white-space:nowrap;border-bottom:1px solid var(--ln);font-size:9.5px}
+.tbl td{padding:9px 12px;border-bottom:1px solid #f3f4f6;white-space:nowrap;color:var(--tx)}
+.tbl tr:nth-child(even) td{background:#fafbfc}
+.tbl td .sub{display:block;font-size:8.5px;color:var(--mt);font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:260px}
+.tbl tr.row{cursor:pointer;transition:.2s}
+.tbl tr.row:hover td{background:#f8f1f2}
+.tbl tr.sel td{background:#f7eef0}
+.tbl tr.new td{animation:glow 2.4s ease-out}
+@keyframes glow{0%{background:#fbf3dd;box-shadow:inset 0 0 0 1px #c9a85c}100%{background:transparent}}
+.fpag{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 14px;border-top:1px solid var(--ln2);font-size:9px;color:var(--mt);flex-wrap:wrap}
+.fpag .pgs{display:flex;gap:3px}
+.fpag .pgs span{min-width:22px;height:22px;display:grid;place-items:center;border:1px solid var(--ln);border-radius:6px;background:#fff;color:#374151;font-weight:600;padding:0 5px}
+.fpag .pgs span.on{background:#eef0fa;border-color:#b9c0e8;color:var(--ind2)}
+.pill{padding:2px 8px;border-radius:999px;font-size:8.5px;font-weight:600;white-space:nowrap;border:1px solid transparent}
+.pill.g{background:#ecfdf5;color:#047857;border-color:#a7f3d0}.pill.y{background:#fffbeb;color:#b45309;border-color:#fde68a}.pill.b{background:#eff6ff;color:#1d4ed8;border-color:#bfdbfe}.pill.n{background:#fef2f2;color:#b91c1c;border-color:#fecaca}
+.badge-new{display:inline-block;background:var(--mgold);color:#fff;font-weight:900;font-size:8px;padding:1px 6px;border-radius:999px;margin-inline-start:4px;animation:blink 1s 3}
+@keyframes blink{50%{opacity:.3}}
+.dbtn{display:inline-flex;align-items:center;gap:5px;background:var(--mg);color:#fff;border-radius:8px;padding:7px 12px;font-weight:700;font-size:10.5px;cursor:pointer;border:1px solid transparent;font-family:inherit;transition:.15s;box-shadow:0 1px 2px rgba(0,0,0,.05);line-height:1.3}
+.dbtn:hover{background:var(--mg2)}.dbtn:active{transform:scale(.97)}
+.dbtn.ghost{background:#fff;color:#374151;border-color:#d1d5db}.dbtn.ghost:hover{background:#f9fafb}
+.dbtn.ind{background:var(--ind)}.dbtn.ind:hover{background:var(--ind2)}
+.dbtn.dis{opacity:.5;pointer-events:none}
+.dbtn.gold{background:var(--mgold)}
+.dbtn .ic{width:12px;height:12px}
+.rhead{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#fff;border:1px solid var(--ln);border-radius:12px;padding:8px 14px;margin-bottom:12px;flex-wrap:wrap}
+.rhead .id{font-size:13px;font-weight:800;display:flex;gap:6px;align-items:center}
+.rhead .id .ic{color:#9ca3af;width:12px;height:12px}
+.rhead .acts{display:flex;gap:6px;flex-wrap:wrap}
+.pf{display:flex;flex-wrap:wrap;gap:8px}
+.pf div{display:flex;align-items:center;border:1px solid var(--ln);border-radius:8px;overflow:hidden;font-size:9.5px;background:#fff}
+.pf div span{padding:6px 10px;color:var(--mt);border-inline-end:1px solid var(--ln);background:#fafbfc;white-space:nowrap;display:flex;gap:5px;align-items:center}
+.pf div span .ic{width:11px;height:11px}
+.pf div b{padding:6px 10px;font-weight:700;white-space:nowrap}
+.stepr{display:flex;align-items:flex-start;padding:4px 0 2px;overflow-x:auto}
+.stepr div{flex:1;min-width:66px;text-align:center;position:relative;font-size:8.5px;color:var(--mt);line-height:1.3;padding:0 3px}
+.stepr div i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#e5e7eb;color:#fff;font-style:normal;margin:0 auto 6px;position:relative;z-index:1;font-size:12px;font-weight:800}
+.stepr div+div::before{content:"";position:absolute;top:12px;right:calc(50% + 14px);width:calc(100% - 28px);height:2px;background:#e5e7eb}
+.stepr div.done+div::before{background:#8f2234}
+.stepr div.done i,.stepr div.cur i{background:#8f2234}
+.stepr div.cur i{box-shadow:0 0 0 3px #fff,0 0 0 5px #8f2234}
+.stepr div.done,.stepr div.cur{color:var(--tx);font-weight:700}
+.stepr div small{display:block;color:#9ca3af;font-weight:400;font-size:7.5px;margin-top:2px;direction:ltr}
+.fin{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.fin div{background:#fff;border:1px solid var(--ln);border-inline-start:4px solid var(--k);border-radius:10px;padding:10px 12px}
+.fin span{font-size:9px;color:var(--mt);display:block}
+.fin b{font-size:15px;font-weight:800;color:var(--k);display:block;white-space:nowrap;line-height:1.3}
+.fin small{font-size:8px;color:#9ca3af}
+.alog div{display:flex;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid #f3f4f6;font-size:9.5px;flex-wrap:wrap}
+.alog div:last-child{border:0}
+.alog time{font-size:8px;color:var(--mt);direction:ltr;min-width:36px}
+.alog .by{margin-inline-start:auto;color:#9ca3af;font-size:8.5px}
+.att{display:flex;gap:6px;flex-wrap:wrap}
+.att span{background:#f9fafb;border:1px solid var(--ln);border-radius:6px;padding:4px 8px;font-size:9px;display:flex;gap:4px;align-items:center}
+.det{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tog{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;padding:9px 0;border-bottom:1px solid #f3f4f6;font-size:10px;cursor:pointer;font-weight:700}
+.tog:last-child{border:0}
+.tog .d{font-size:8.5px;color:var(--mt);display:block;font-weight:400;line-height:1.5}
+.sw{width:34px;height:19px;border-radius:99px;background:#d1d5db;position:relative;transition:.2s;flex:none;margin-top:2px}
+.sw::after{content:"";position:absolute;top:2px;right:2px;width:15px;height:15px;border-radius:50%;background:#fff;transition:.2s;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.tog.on .sw{background:var(--mg)}.tog.on .sw::after{right:17px}
+.sel-svc{width:100%;font-family:inherit;font-size:10px;padding:6px 8px;border-radius:8px;border:1px solid #d1d5db;background:#fff;color:var(--tx)}
+.fchart{display:grid;grid-template-columns:1.25fr 1fr;gap:12px;margin-bottom:12px}
+.fchart .fc{margin:0}
+.fchart svg{width:100%;height:120px;display:block;direction:ltr}
+.leg{display:flex;gap:16px;justify-content:center;font-size:9px;color:#374151;font-weight:700;padding:6px 0 2px}
+.leg span::before{content:"";display:inline-block;width:14px;height:3px;border-radius:2px;background:var(--k);margin-inline-end:5px;vertical-align:middle}
+.dirs div{padding:6px 0;border-bottom:1px solid #f3f4f6;font-size:9.5px}
+.dirs div:last-child{border:0}
+.dirs .r{display:flex;justify-content:space-between;align-items:center;font-weight:700}
+.dirs .r em{font-style:normal;color:var(--k);font-weight:700;font-size:9px}
+.dirs .r b::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--k);margin-inline-end:5px;vertical-align:middle}
+.dirs .pb{height:5px;border-radius:99px;background:#eef0f3;margin-top:5px;overflow:hidden}
+.dirs .pb i{display:block;height:100%;border-radius:99px;background:linear-gradient(270deg,var(--k),color-mix(in srgb,var(--k) 30%,#fff))}
+.modal{position:absolute;inset:0;background:rgba(17,24,39,.45);display:grid;place-items:center;z-index:20;padding:14px}
+.modal .mb{background:#fff;border-radius:14px;width:min(430px,100%);box-shadow:0 20px 50px rgba(0,0,0,.3);overflow:hidden;animation:popin .25s}
+.modal .mh{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--ln);font-weight:800;font-size:12px}
+.modal .mh i{font-style:normal;cursor:pointer;color:var(--mt);font-size:15px;line-height:1}
+.modal .mc{padding:14px 16px;font-size:10px;color:#374151}
+.modal .mc .pf{margin-bottom:10px}
+.modal .mf{display:flex;gap:8px;padding:10px 16px;border-top:1px solid var(--ln);background:#f9fafb}
+.modal textarea{width:100%;border:1px solid #d1d5db;border-radius:8px;padding:8px;font-family:inherit;font-size:10px;margin-top:4px;resize:none;height:48px;outline:none}
+.modal label{font-size:10px;font-weight:700;display:block;margin-top:8px}
+
+/* LIVE SECTION LAYOUT */
+.live-grid{display:grid;grid-template-columns:330px 1fr;gap:34px;margin-top:36px;align-items:start}
+.live-col{display:flex;flex-direction:column;align-items:center;gap:14px;min-width:0}
+.live-grid>*,.laptop,.tbl-wrap,.dash{min-width:0;max-width:100%}
+.cap{text-align:center;color:var(--muted);font-size:13px}
+.cap b{display:block;color:var(--txt);font-size:15px}
+.guide{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between;background:#fff;border:1px solid var(--line2);border-radius:12px;box-shadow:var(--sh);padding:14px 20px;margin-top:28px}
+.guide ol{display:flex;gap:20px;list-style:none;flex-wrap:wrap}
+.guide li{display:flex;align-items:center;gap:8px;color:var(--txt);font-size:14px}
+.guide li i{width:26px;height:26px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:12px}
+.sync{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--green);background:#f5e9ea;border:1px solid #dcb8bd;padding:4px 12px;border-radius:4px;font-weight:700}
+.sync::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);animation:blink 1.6s infinite}
+
+/* CALC */
+.calc{display:grid;grid-template-columns:1fr 1.15fr;gap:30px;margin-top:36px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line2);border-radius:12px;padding:26px;box-shadow:var(--sh)}
+.ctl{margin-bottom:20px}
+.ctl .lb{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:14px;color:var(--txt)}
+.ctl .lb input{width:120px;background:#fff;border:1px solid var(--line);border-radius:4px;color:var(--txt);font-family:inherit;font-weight:800;font-size:14px;padding:5px 10px;text-align:center;direction:ltr;outline:none}
+.ctl .lb input:focus{border-color:var(--green)}
+.ctl input[type=range]{width:100%;accent-color:var(--green);cursor:pointer}
+.outs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.out{background:#fff;border:1px solid var(--line2);border-top:4px solid var(--k,var(--green));border-radius:12px;padding:18px 20px;position:relative;overflow:hidden;box-shadow:var(--sh);transition:.25s}.out:hover{transform:translateY(-3px);box-shadow:var(--sh2)}
+.out::before{content:"";position:absolute;top:0;inset-inline:0;height:3px;background:var(--k,var(--green))}
+.out b{display:block;font-size:clamp(22px,2.4vw,30px);font-weight:700;color:var(--green);line-height:1.2;direction:ltr;text-align:start}
+.out small{font-size:12px;color:var(--muted);font-weight:400}
+.out span{display:block;color:var(--muted);font-size:13px;margin-top:6px}
+.note{margin-top:18px;font-size:13px;color:var(--txt);background:#fbf7ea;border:1px solid #e3d3a3;border-radius:10px;padding:14px 18px;line-height:1.9}
+.note b{color:var(--green)}
+.chart{margin-top:16px;background:#fff;border:1px solid var(--line2);border-radius:12px;padding:20px 22px;box-shadow:var(--sh)}
+.chart h4{font-size:15px;font-weight:800}.chart small{color:var(--muted);font-size:12px;display:block;margin-bottom:14px}
+.bars{display:flex;align-items:flex-end;gap:6px;height:150px;direction:ltr;border-bottom:1px solid var(--line)}
+.bars div{flex:1;background:var(--green);border-radius:2px 2px 0 0;position:relative;transition:height .8s cubic-bezier(.2,.7,.2,1);min-height:4px}
+.bars div::after{content:attr(data-v);position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:9px;color:var(--muted);white-space:nowrap;margin-bottom:3px;opacity:0;transition:.3s}
+.bars div:hover::after{opacity:1}
+.bars div:hover{background:var(--gold)}
+.mths{display:flex;gap:6px;direction:ltr;margin-top:6px}
+.mths span{flex:1;text-align:center;font-size:10px;color:var(--muted)}
+
+/* COMPARE */
+.cmp-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:36px}
+.jcard{background:#fff;border:1px solid var(--line2);border-radius:12px;padding:26px;position:relative;box-shadow:var(--sh)}
+.jcard.bad{border-top:4px solid var(--red);background:linear-gradient(180deg,#fbf3ee,#fff 60%)}
+.jcard.good{border-top:4px solid var(--green);background:linear-gradient(180deg,#f7eef0,#fff 60%)}
+.jcard h3{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.jcard h3 i{font-style:normal;width:40px;height:40px;border-radius:4px;display:grid;place-items:center;font-size:22px;background:#f1efe8;color:var(--green)}
+.bad h3 i{color:var(--red)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{border-radius:3px;padding:5px 11px;font-size:13px;font-weight:700;border:1px solid var(--line);background:#f6f4ef;color:var(--txt)}
+.bad .chip{color:var(--red);border-color:#e0c0c0;background:#fbf1f1}
+.good .chip{color:var(--green);border-color:#dcb8bd;background:#f7eef0}
+.jt{display:grid;gap:0}
+.jt .s{display:flex;gap:14px;position:relative;padding-bottom:18px}
+.jt .s::before{content:"";position:absolute;inset-inline-start:17px;top:36px;bottom:0;width:2px;background:var(--line)}
+.jt .s:last-child::before{display:none}
+.jt .s i{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-style:normal;flex:none;background:#fff;border:1px solid var(--line);font-size:18px;z-index:1;color:var(--green)}
+.bad .jt .s i{color:var(--red)}
+.good .jt .s i{border-color:#dcb8bd}
+.jt .s b{display:block;font-size:15px}.jt .s span{color:var(--muted);font-size:13px}
+.jcard .ribbon{position:absolute;top:-14px;inset-inline-end:26px;background:var(--gold);color:#fff;font-weight:700;padding:5px 16px;border-radius:999px;font-size:12px;box-shadow:0 3px 10px rgba(184,144,46,.3)}
+.mrow{margin-top:26px;background:#fff;border:1px solid var(--line2);border-radius:12px;padding:24px 26px;box-shadow:var(--sh)}
+.mrow h3{margin-bottom:14px}
+.mrow .g{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.mrow .c{background:#faf9f5;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.mrow .c b{display:block;font-size:15px;margin-bottom:8px;display:flex;gap:8px;align-items:center;color:var(--green)}
+.mrow .c .vs{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;font-size:13px}
+.mrow .c .vs .o{color:var(--red)}.mrow .c .vs .n{color:var(--green);font-weight:700}.mrow .c .vs em{font-style:normal;color:var(--muted)}
+.mrow .c .vs em::before{content:"←"}
+[dir=ltr] .mrow .c .vs em::before{content:"→"}
+
+/* SERVICES CATALOGUE */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.svc{background:#fff;border:1px solid var(--line2);border-radius:12px;padding:20px 22px;transition:.25s;box-shadow:var(--sh)}.svc:hover{transform:translateY(-3px);box-shadow:var(--sh2)}
+.svc:hover{transform:translateY(-2px);border-color:var(--gold)}
+.svc h3{display:flex;align-items:center;gap:10px;margin-bottom:6px;font-size:16px}
+.svc h3 i{font-style:normal;width:44px;height:44px;border-radius:10px;display:grid;place-items:center;font-size:21px;flex:none}
+.svc .dep{color:var(--muted);font-size:12px;margin-bottom:10px}
+.svc .ch{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px}
+.svc .ch span{background:#f6f4ef;border:1px solid var(--line);border-radius:3px;padding:2px 8px;font-size:11px;color:var(--txt)}
+.svc .stg2{font-size:12px;color:var(--muted);line-height:1.6;margin-bottom:8px}
+.svc .fee-tag{color:var(--gold2);font-weight:700;font-size:12px}
+.svc .free{color:var(--green);font-weight:700;font-size:12px}
+
+footer{text-align:center;color:rgba(255,255,255,.78);padding:40px 0 34px;font-size:14px;border-top:4px solid var(--gold);background:linear-gradient(135deg,#6e1423,#8f2234)}
+footer b{color:#fff;font-weight:700}
+footer .sm{font-size:12.5px;margin-top:6px}
+
+@media(max-width:1060px){.builder{grid-template-columns:1fr 1fr}.builder .props{grid-column:1/-1}}
+@media(max-width:960px){
+  .hero-grid,.calc,.cmp-grid,.live-grid{grid-template-columns:1fr}
+  .hero-visual{height:600px}.hero-visual .mini-dash{display:none}.hero-visual .phone{inset-inline-end:auto;left:50%;transform:translateX(-50%);animation:none}
+  nav ul{display:none}
+  .kpis{grid-template-columns:1fr 1fr}.svc-grid{grid-template-columns:1fr 1fr}.mrow .g{grid-template-columns:1fr}
+  section{padding:56px 0}.wrap{padding:0 18px}
+}
+@media(max-width:760px){
+  .lh .ex{position:static;transform:none;justify-content:center;margin:10px auto 0;max-width:none}
+}
+@media(max-width:600px){
+  .svc-grid,.outs{grid-template-columns:1fr}.builder{grid-template-columns:1fr}.det{grid-template-columns:1fr}
+  .hero-visual{height:560px}.stats{gap:24px}.stat b{font-size:30px}
+  .lh .t2{font-size:17px}.lh-emb{height:48px}
+  .guide ol{flex-direction:column;align-items:flex-start;gap:8px}
+  .dash{min-height:auto;padding:10px}.tabs div{padding:5px 8px;font-size:9.5px}
+}
+.static .reveal{transition:none!important;opacity:1!important;transform:none!important}
+.static #hero{min-height:auto!important}
+.static [style*="animation"],.static .phone,.static .mini-dash{animation:none!important}
+
+/* ERP */
+.flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:14px;align-items:stretch;margin:26px 0 28px}
+.flow .fb{background:#fff;border:1px solid var(--line2);border-radius:12px;padding:20px 20px 16px;position:relative;overflow:hidden;box-shadow:var(--sh);transition:.25s}.flow .fb:hover{transform:translateY(-3px);box-shadow:var(--sh2)}
+.flow .fb::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--acc)}
+.flow .fb.f1{--acc:#b8902e}.flow .fb.f2{--acc:#4a5568}.flow .fb.f3{--acc:#6e1423}
+.flow .fb small{display:block;color:var(--muted);font-size:12px;margin-bottom:6px}
+.flow .fb h3{font-size:18px;margin:0 0 8px;color:var(--green)}
+.flow .fb p{font-size:13.5px;color:var(--muted);margin:0 0 10px;line-height:1.7}
+.flow .fb .chips .chip{font-size:11.5px}
+.flow .fa{align-self:center;font-size:28px;color:var(--gold);font-weight:800}
+[dir=ltr] .flow .fa{transform:scaleX(-1)}
+.mods{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.mod{background:#fff;border:1px solid var(--line2);border-radius:12px;padding:18px;box-shadow:var(--sh);transition:.25s}.mod:hover{transform:translateY(-3px);box-shadow:var(--sh2)}
+.mod i{font-style:normal;font-size:22px;display:grid;place-items:center;width:44px;height:44px;border-radius:10px;margin-bottom:12px;line-height:1}
+.mod b{display:block;font-size:15px;margin-bottom:6px}
+.mod span{font-size:12.5px;color:var(--muted);line-height:1.6;display:block}
+.arch{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:14px}
+.arch div{background:#fff;border:1px solid var(--line2);border-radius:12px;padding:14px 12px;text-align:center;box-shadow:var(--sh)}
+.arch div i{font-style:normal;display:block;font-size:22px;font-weight:700;color:var(--gold);line-height:1;margin-bottom:6px;font-family:'Noto Naskh Arabic',serif}
+.arch div b{display:block;font-size:13.5px;margin-bottom:4px}.arch div span{font-size:11.5px;color:var(--muted);display:block;line-height:1.5}
+.onefile{margin-top:28px;background:#fbf7ea;border:1px solid #e3d3a3;border-radius:12px;padding:22px 26px;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center}
+.onefile i{font-style:normal;font-size:44px;color:var(--green);line-height:1}
+.onefile b{display:block;font-size:18px;margin-bottom:4px;color:var(--green)}.onefile p{margin:0;color:var(--txt);font-size:14px}
+@media(max-width:900px){.flow{grid-template-columns:1fr}.flow .fa{transform:rotate(90deg);text-align:center}[dir=ltr] .flow .fa{transform:rotate(90deg) scaleX(-1)}.mods{grid-template-columns:1fr 1fr}.arch{grid-template-columns:1fr 1fr}.onefile{grid-template-columns:1fr}}
+.fbrand{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:14px}
+.fbrand img{height:40px}.fbrand .ez{background:#fff;border-radius:8px;padding:5px 10px;height:40px;box-sizing:border-box}.fbrand .ez{border:1px solid var(--line);border-radius:4px;padding:5px 9px;height:42px}
+.fbrand span{color:rgba(255,255,255,.4);font-size:26px;font-weight:300}
+/* ===== ERP + ARCHIVE MOCK WINDOWS ===== */
+.erp-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin:26px 0 40px;align-items:start}
+.erp-grid>*{min-width:0}
+.dash.erp{display:grid;grid-template-columns:120px 1fr;gap:12px;min-height:470px;align-content:start}
+.dash.erp .dh{grid-column:1/-1;margin-bottom:0}
+.side{background:#fff;border-radius:12px;padding:8px;border:1px solid #e5e7eb;align-self:start}
+.side div{padding:8px 9px;border-radius:8px;font-size:10.5px;font-weight:600;color:#4b5563;cursor:pointer;display:flex;gap:7px;align-items:center;transition:.2s}
+.side div:hover{background:#f3f4f6}.side div.on{background:#f7eef0;color:#6e1423;font-weight:700}
+.side div i{font-style:normal;font-size:13px;display:flex}
+.erp-c{min-width:0}
+.dash.erp .tbl{min-width:0;font-size:9px}.dash.erp .tbl th,.dash.erp .tbl td{padding:6px 5px}.dash.erp .tbl td.el{max-width:86px;overflow:hidden;text-overflow:ellipsis}.dash.erp .tbl td.el2{max-width:70px;overflow:hidden;text-overflow:ellipsis}.dash.erp .kpi{display:block;padding:8px 10px}.dash.erp .kpi span{display:block}.dash.erp .kpi b{font-size:14px;margin:2px 0}.dash.erp .kpi small{font-size:8px;color:#8a94a6;display:block}.dash.erp .pill{font-size:8px;padding:2px 6px}.dash.erp .tbl td:last-child .pill{white-space:normal;display:inline-block;line-height:1.3;text-align:center}
+.erp-c h6{font-size:12px;font-weight:900;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.mform{background:#fff;border-radius:12px;padding:12px;border:1px solid #e5e7eb;margin-bottom:10px;display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:8px;align-items:end;animation:popin .4s}
+.mform label{font-size:9px;color:#374151;font-weight:700;display:block;margin-bottom:3px}
+.mform input,.mform select{width:100%;font-family:inherit;font-size:10px;padding:7px 8px;border-radius:8px;border:1px solid #d1d5db;background:#fff;color:#111827;outline:none}
+.mform input:focus,.mform select:focus{border-color:#8f2234;box-shadow:0 0 0 3px rgba(143,34,52,.15)}
+.route{display:flex;align-items:center;gap:6px;margin-top:8px;font-size:9.5px;color:#5c6677;flex-wrap:wrap}
+.route span{background:#fff;border:1px solid #e5e7eb;border-radius:999px;padding:3px 9px;font-weight:600}
+.route span.ok{background:#e6f4ec;border-color:#b7e2cb;color:#2f7a52}
+.route span.cur{background:#fbf3dd;border-color:#e3cf8f;color:#8a6a1c}
+.route i{font-style:normal;color:#b9c3d3}
+.pbar{height:6px;background:#eef0f3;border-radius:99px;overflow:hidden;margin:8px 0}
+.pbar i{display:block;height:100%;background:linear-gradient(270deg,#8f2234,#e0bfc4);width:0;transition:width .25s}
+.tot{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.tot div{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:8px 10px;font-size:9px;color:#5c6677}
+.tot div b{display:block;font-size:11.5px;color:#1b2430;white-space:nowrap}
+.fbars .r{display:flex;align-items:center;gap:8px;margin:7px 0;font-size:9.5px}
+.fbars .r span{flex:none;width:118px}
+.fbars .r div{flex:1;height:9px;background:#eef1f6;border-radius:99px;overflow:hidden;position:relative}
+.fbars .r div i{display:block;height:100%;border-radius:99px;background:#aab2bf}
+.fbars .r div i.s{position:absolute;top:0;right:0;background:#10b981;opacity:.9}
+.fbars .r em{font-style:normal;flex:none;width:44px;text-align:left;color:#5c6677;direction:ltr}
+.rev-line{background:#ecfdf5;border:1px solid #a7f3d0;border-radius:8px;padding:8px 11px;font-size:10px;color:#2f7a52;display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-weight:700}
+.rev-line b{font-size:12px;white-space:nowrap}
+.cmt{background:#fff;border-radius:12px;padding:10px 12px;margin-bottom:7px;cursor:pointer;display:flex;gap:10px;align-items:center;border:1px solid #e5e7eb}
+.cmt:hover{border-color:#8f2234}.cmt.on{border-color:#8f2234;background:#f7eef0}
+.cmt i{width:30px;height:30px;border-radius:9px;background:#f7eef0;display:grid;place-items:center;font-style:normal;flex:none;color:#6e1423;font-size:15px}
+.cmt b{font-size:10.5px;display:block}.cmt span{font-size:8.5px;color:#8a94a6}
+.cmt em{margin-inline-start:auto;font-style:normal;text-align:center;font-size:8.5px;color:#8a6a1c;background:#fbf3dd;border-radius:4px;padding:3px 8px;white-space:nowrap}
+.agenda{background:#fff;border-radius:12px;padding:10px 12px;border:1px solid #e5e7eb;animation:popin .4s}
+.agenda label{display:flex;gap:8px;align-items:center;font-size:10px;padding:6px 0;border-bottom:1px solid #f0f2f6;cursor:pointer}
+.agenda label:last-of-type{border:0}
+.agenda input{accent-color:#8f2234}
+.agenda label.done span{text-decoration:line-through;color:#9aa3b5}
+.scards{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.scards div{background:#fff;border-radius:12px;padding:10px 12px;border:1px solid #e5e7eb}
+.scards div i{font-style:normal;font-size:18px;display:block;margin-bottom:4px;color:#6e1423;line-height:1}
+.scards div b{font-size:12.5px;display:block}.scards div span{font-size:9px;color:#7b8597}
+/* archive */
+.dash.arc{min-height:470px}
+.srch{display:flex;gap:8px;align-items:center;background:#fff;border-radius:10px;padding:6px 8px 6px 12px;border:1px solid #d1d5db;color:#7b8597}
+.srch input{flex:1;border:0;outline:none;font-family:inherit;font-size:11px;color:#1b2430;background:transparent;min-width:0}
+.srch button{background:#8f2234;color:#fff;border:0;border-radius:8px;padding:7px 12px;font-family:inherit;font-weight:800;font-size:10px;cursor:pointer}
+.sugg{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 10px;font-size:9px;color:#7b8597;align-items:center}
+.sugg span{background:#fff;border:1px solid #e3e7ee;border-radius:999px;padding:3px 9px;cursor:pointer;font-weight:700;color:#2355b8;direction:ltr}
+.sugg span:hover{border-color:#2355b8}
+.arc-empty{text-align:center;color:#8a94a6;font-size:10px;padding:60px 10px}
+.arc-empty i{font-style:normal;font-size:40px;display:block;margin-bottom:8px;color:#aab2bf}
+.fhead{background:#fff;border-radius:12px;padding:10px 12px;border:1px solid #e5e7eb;display:flex;gap:10px;align-items:center;margin-bottom:10px;animation:popin .4s}
+.fhead .av{width:38px;height:38px;border-radius:50%;background:#8f2234;color:#fff;display:grid;place-items:center;font-size:18px;flex:none}
+.fhead b{font-size:12px;display:block}.fhead small{font-size:9px;color:#7b8597;display:block}
+.fhead .tags{margin-inline-start:auto;display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}
+.arc-body{display:grid;grid-template-columns:1fr 128px;gap:10px}
+.tree{background:#fff;border-radius:12px;padding:8px;border:1px solid #e5e7eb;align-self:start}
+.tree b{font-size:9.5px;color:#5c6677;display:block;margin:2px 4px 6px}
+.tree div{font-size:9.5px;padding:6px 7px;border-radius:4px;cursor:pointer;display:flex;gap:5px;align-items:center;color:#1b2430}
+.tree div em{font-style:normal;margin-inline-start:auto;background:#f4f6fa;border-radius:4px;padding:0 5px;font-size:8.5px;color:#7b8597}
+.tree div:hover{background:#f3f4f6}.tree div.on{background:#f7eef0;color:#6e1423;font-weight:700}
+.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.doc{background:#fff;border-radius:10px;padding:6px;cursor:pointer;transition:.2s;border:1px solid #e5e7eb}
+.doc:hover{transform:translateY(-2px);border-color:#8f2234}
+.doc.on{border-color:#8f2234;box-shadow:0 0 0 2px rgba(143,34,52,.2)}
+.th{aspect-ratio:3/4;border-radius:4px;position:relative;overflow:hidden;background:#fff;border:1px solid #e3e7ee}
+.th.scan{background:repeating-linear-gradient(180deg,#fff 0 7px,#e9edf3 7px 8px) ,#fff;background-size:100% 8px;background-position:0 14px}
+.th.scan::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#fff 0 12px,transparent 12px),linear-gradient(90deg,#fff 0 10px,transparent 10px calc(100% - 10px),#fff calc(100% - 10px))}
+.th.scan::after{content:"";position:absolute;width:26px;height:26px;border:2px solid rgba(179,38,30,.55);border-radius:50%;bottom:8px;left:8px;transform:rotate(-14deg);box-shadow:inset 0 0 0 2px #fff,inset 0 0 0 3px rgba(179,38,30,.35)}
+.th.scan.new{filter:sepia(.25)}
+.th.pdf{display:grid;place-items:center;background:#f8fafc}
+.th.pdf i{font-style:normal;width:30px;height:38px;background:#b3261e;border-radius:3px;color:#fff;font-size:8px;font-weight:900;display:grid;place-items:center;position:relative}
+.th.pdf i::after{content:"";position:absolute;top:0;right:0;border:6px solid #fff;border-left-color:transparent;border-bottom-color:transparent}
+.th.pdf.live{background:#eaf7f0}
+.th .ocr{position:absolute;top:4px;right:4px;background:#8f2234;color:#fff;font-size:7px;font-weight:900;padding:1px 5px;border-radius:3px;font-style:normal;z-index:1}
+.th .yr{position:absolute;bottom:4px;right:4px;background:rgba(27,36,48,.75);color:#fff;font-size:7.5px;padding:1px 5px;border-radius:3px}
+.doc b{display:block;font-size:8.5px;margin-top:5px;line-height:1.3;height:22px;overflow:hidden}
+.doc span{font-size:7.5px;color:#8a94a6}
+.prev{background:#fff;border-radius:12px;padding:10px;display:grid;grid-template-columns:90px 1fr;gap:10px;margin-top:10px;animation:popin .4s;border:1px solid #e5e7eb}
+.prev .th{width:90px}
+.prev h6{font-size:11px;font-weight:900;display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
+.prev h6 i{font-style:normal;cursor:pointer;color:#9aa3b5;font-size:14px;padding:0 4px}
+.prev .kv{display:flex;justify-content:space-between;font-size:9px;padding:3px 0;border-bottom:1px solid #f0f2f6}
+.prev .kv span{color:#8a94a6}
+.arc-tl{display:flex;gap:4px;margin-top:10px;background:#fff;border-radius:12px;padding:10px 8px 8px;border:1px solid #e5e7eb}
+.arc-tl div{flex:1;text-align:center;font-size:8.5px;color:#5c6677;position:relative;padding-top:16px;line-height:1.3}
+.arc-tl div::before{content:"";position:absolute;top:4px;left:0;right:0;height:4px;background:#8f2234;border-radius:99px}
+.arc-tl div:nth-child(1)::before{background:#9aa3b5}.arc-tl div:nth-child(2)::before{background:#4a5568}.arc-tl div:nth-child(3)::before{background:#b8902e}
+.arc-tl div b{display:block;color:#1b2430;font-size:9.5px}
+@media(max-width:960px){.erp-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.dash.erp{grid-template-columns:1fr}.side{display:flex;flex-wrap:wrap;gap:3px}.side div{padding:6px 8px;font-size:9.5px}.mform{grid-template-columns:1fr 1fr}.arc-body{grid-template-columns:1fr}.tree{order:-1}.docs{grid-template-columns:repeat(3,1fr)}.fbars .r span{width:80px}}
+
+.svc:nth-child(4n+1) h3 i,.mod:nth-child(4n+1) i,.jcard h3 i{background:#f3e4e6;color:#6e1423}
+.svc:nth-child(4n+2) h3 i,.mod:nth-child(4n+2) i{background:#f6ecd2;color:#8a6a1c}
+.svc:nth-child(4n+3) h3 i,.mod:nth-child(4n+3) i{background:#dcefee;color:#0f6f6a}
+.svc:nth-child(4n) h3 i,.mod:nth-child(4n) i{background:#e6e9ef;color:#4a5568}
+.bad h3 i{background:#f7e3e0;color:var(--red)}
+.mrow .c b .ic{width:30px;height:30px;padding:6px;border-radius:8px;background:#f3e4e6;color:#6e1423}
+.flow .fb h3{display:flex;align-items:center;gap:8px}
+.static nav a.on{animation:none!important}
+@media(max-width:960px){#hero .stat b{font-size:30px}}
+
+/* ===== MARTYRS FOUNDATION ADDITIONS ===== */
+.calc2{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:36px;align-items:start}
+.calc2 .panel h3{display:flex;align-items:center;gap:10px;margin-bottom:6px;color:var(--green)}
+.calc2 .panel h3 i{font-style:normal;width:38px;height:38px;border-radius:10px;background:#f3e4e6;color:var(--green);display:grid;place-items:center;flex:none}
+.calc2 .panel .sub{font-size:13px;color:var(--muted);margin-bottom:18px}
+.calc2 .outs{margin-top:16px}
+.calc2 .out{padding:14px 16px}
+.calc2 .out b{font-size:clamp(19px,1.9vw,25px)}
+.calc2 .chart{padding:16px 18px}
+.ysel{display:flex;gap:6px;flex-wrap:wrap}
+.ysel button{flex:1;background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 6px;font-family:inherit;font-weight:700;font-size:13px;color:var(--txt);cursor:pointer;transition:.15s;line-height:1.3}
+.ysel button small{display:block;font-weight:400;font-size:11px;color:var(--muted)}
+.ysel button.on{background:var(--green);border-color:var(--green);color:#fff}.ysel button.on small{color:rgba(255,255,255,.8)}
+.bars.sm{height:90px}
+.bars div.p1{background:var(--gold)}.bars div.p3{background:var(--slate)}
+.bars div.h{background:var(--green)}
+.cum{margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:14px;background:linear-gradient(135deg,#6e1423,#8f2234);color:#fff;border-radius:12px;padding:16px 22px;flex-wrap:wrap}
+.cum span{font-size:14px;font-weight:700}.cum small{display:block;font-size:11.5px;color:rgba(255,255,255,.78);font-weight:400;margin-top:2px}
+.cum b{font-size:clamp(22px,2.4vw,30px);direction:ltr;font-family:'Noto Naskh Arabic','Tajawal',serif;color:#f1dc8f;white-space:nowrap}
+.tiers{display:flex;gap:8px;margin-top:4px}
+.tiers span{flex:1;background:#faf9f5;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:12px;color:var(--muted);line-height:1.5}
+.tiers span b{display:block;color:var(--green);font-size:14px;direction:ltr;text-align:start}
+
+/* OFFER */
+.offer-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:36px;align-items:start}
+.ocard{background:#fff;border:1px solid var(--line2);border-radius:12px;padding:26px;box-shadow:var(--sh);border-top:4px solid var(--green);position:relative}
+.ocard.gold{border-top-color:var(--gold)}
+.ocard h3{display:flex;align-items:center;gap:10px;margin-bottom:6px;color:var(--green)}
+.ocard h3 i{font-style:normal;width:40px;height:40px;border-radius:10px;background:#f3e4e6;color:var(--green);display:grid;place-items:center;flex:none}
+.ocard.gold h3 i{background:#f6ecd2;color:#8a6a1c}
+.ocard .sub{font-size:13.5px;color:var(--muted);margin-bottom:14px;line-height:1.7}
+.ocard h4{font-size:15px;margin:18px 0 8px;color:var(--green);display:flex;align-items:center;gap:8px}
+.ocard h4::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.ptab{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 6px;background:#fff}
+.ptab th{background:#faf9f5;text-align:start;padding:9px 12px;border-bottom:2px solid var(--line);font-size:12.5px;color:var(--muted);font-weight:700;white-space:nowrap}
+.ptab td{padding:10px 12px;border-bottom:1px solid var(--line2);vertical-align:middle}
+.ptab td.num{direction:ltr;text-align:end;font-weight:700;white-space:nowrap;font-family:'Noto Naskh Arabic','Tajawal',serif;font-size:15px;color:var(--green)}
+.ptab td.num.g{color:var(--gold2)}.ptab td.num.m{color:var(--muted);font-weight:400}
+.ptab tr:last-child td{border-bottom:0}
+.ptab tfoot td{background:#fbf7ea;font-weight:700;font-size:13px}
+.inc{list-style:none;display:grid;gap:6px;font-size:13.5px;line-height:1.6}
+.inc.two{grid-template-columns:1fr 1fr}
+.inc li{display:flex;gap:8px;align-items:flex-start}
+.inc li::before{content:"✓";color:var(--green);font-weight:800;flex:none;margin-top:1px}
+.inc li b{color:var(--txt)}
+.hl{background:#fbf7ea;border:1px solid #e3d3a3;border-inline-start:4px solid var(--gold);border-radius:10px;padding:12px 16px;font-weight:700;margin-top:18px;font-size:14px;color:var(--green);display:flex;gap:10px;align-items:center}
+.hl .ic{width:22px;height:22px;flex:none;color:var(--gold2)}
+.rules{margin-top:14px;font-size:13px;color:var(--txt);background:#faf9f5;border:1px solid var(--line);border-radius:10px;padding:12px 16px;line-height:1.9}
+.rules b{color:var(--green)}
+.tl{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:18px}
+.tl div{background:#fff;border:1px solid var(--line2);border-radius:12px;padding:18px 16px 14px;position:relative;box-shadow:var(--sh);overflow:hidden}
+.tl div::before{content:"";position:absolute;top:0;inset-inline:0;height:4px;background:var(--green)}
+.tl div:nth-child(1)::before{background:var(--gold)}.tl div:nth-child(5)::before{background:var(--slate)}
+.tl i{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-style:normal;font-weight:700;margin-bottom:8px;font-size:13px}
+.tl small{display:block;color:var(--gold2);font-weight:700;font-size:12px;margin-bottom:2px}
+.tl b{display:block;font-size:14.5px;margin-bottom:4px}
+.tl span{font-size:12.5px;color:var(--muted);line-height:1.6;display:block}
+.cmit{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.cmit>div{background:#fff;border:1px solid var(--line2);border-radius:12px;padding:16px;box-shadow:var(--sh);display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.6}
+.cmit>div>i{font-style:normal;width:28px;height:28px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:700;font-size:12px;flex:none}
+.cmit>div b{display:block;color:var(--green);font-size:14px}
+.terms{margin-top:22px;font-size:13px;color:var(--muted);text-align:center;background:#fff;border:1px dashed var(--line);border-radius:10px;padding:10px 16px}
+.sec-sub{font-size:20px;margin:36px 0 4px;color:var(--green);display:flex;align-items:center;gap:10px}
+.sec-sub .ic{color:var(--gold)}
+
+/* ERP additions */
+.arch.p8{grid-template-columns:repeat(8,1fr);gap:8px}
+.arch.p8 div{padding:12px 8px}.arch.p8 div i{font-size:18px}.arch.p8 div b{font-size:12.5px}.arch.p8 div span{font-size:10.5px}
+.arch.p8 div.ok{border-color:#dcb8bd;background:#fdf8f8}
+.acount{display:flex;gap:10px;align-items:center;background:#fbf7ea;border:1px solid #e3d3a3;border-radius:10px;padding:8px 12px;margin-top:10px;font-size:9.5px;color:#5c6677;flex-wrap:wrap}
+.acount b{font-size:12px;color:#6e1423;white-space:nowrap}
+.acount em{font-style:normal;margin-inline-start:auto;background:#fff;border:1px solid #e3d3a3;border-radius:999px;padding:2px 9px;font-weight:700;color:#8a6a1c;white-space:nowrap}
+.pill.m{background:#f7eef0;color:#6e1423;border-color:#e0bfc4}
+.fhead .mart{font-size:9px;color:#6e1423;font-weight:700;display:block}
+.stamp{position:absolute;top:6px;left:6px;background:rgba(110,20,35,.9);color:#fff;font-size:6.5px;font-weight:900;padding:1px 4px;border-radius:3px;font-style:normal;z-index:1;letter-spacing:.02em}
+.th{position:relative}
+.fund{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fund div{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:9px 11px;font-size:9px;color:#5c6677}
+.fund div b{display:block;font-size:12px;color:#1b2430;white-space:nowrap}
+.fund div.hi{background:#f7eef0;border-color:#e0bfc4}.fund div.hi b{color:#6e1423}
+
+@media(max-width:960px){.calc2,.offer-grid{grid-template-columns:1fr}.tl{grid-template-columns:1fr 1fr}.cmit{grid-template-columns:1fr 1fr}.arch.p8{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:600px){.tl,.cmit,.inc.two{grid-template-columns:1fr}.arch.p8{grid-template-columns:1fr 1fr}.tiers{flex-direction:column}.ptab{font-size:12.5px}.ptab td,.ptab th{padding:7px 8px}.ptab td.num{font-size:13px}.ocard,.panel{padding:18px}.cum b{font-size:20px}}
+.offer-grid>*,.calc2>*{min-width:0}
+.ocard .ptab{display:table;table-layout:fixed}
+.ocard .ptab td,.ocard .ptab th{overflow-wrap:anywhere}
+@media(max-width:600px){.dash.erp{grid-template-columns:1fr}.dash.erp .side{display:flex;flex-wrap:wrap;gap:4px}.dash.erp .side>div{flex:1 1 auto;white-space:nowrap}.dash .dh .q{display:none}}
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol><symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><circle cx="17" cy="9" r="3"/><path d="M17 14.5c3 0 5 2 5 5"/></symbol><symbol id="i-building" viewBox="0 0 24 24"><path d="M3 21h18M5 21V5h9v16M14 9h5v12M8 8h2M8 12h2M8 16h2"/></symbol><symbol id="i-coins" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></symbol><symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6h6l2 2h10v12H3z"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20h16M7 16v-5M12 16V7M17 16v-9"/></symbol><symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></symbol><symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M5 21h14M4 7h16M6 7l-3 7a3 3 0 006 0zM18 7l-3 7a3 3 0 006 0z"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></symbol><symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l3 11h11l2-8H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-inbox" viewBox="0 0 24 24"><path d="M3 13h5l2 3h4l2-3h5M5 5h14l2 8v6H3v-6z"/></symbol><symbol id="i-grad" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></symbol><symbol id="i-case" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M9 7V4h6v3M3 12h18"/></symbol><symbol id="i-walk" viewBox="0 0 24 24"><circle cx="13" cy="4" r="2"/><path d="M10 22l2-7-3-2 1-5 4 1 2 3 3 1M12 15l3 3 1 4M9 13l-3 1-1 5"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="1"/><path d="M16 8V4H4v12h4"/></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4zM10 21h4"/></symbol><symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></symbol><symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 22V4h12l-2 4 2 4H5"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 015 0c0 1.5-2.5 2-2.5 4M12 17h.01"/></symbol><symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M3 10v4h3l8 5V5L6 10zM17 9a4 4 0 010 6"/></symbol><symbol id="i-archive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="4"/><path d="M5 8v12h14V8M10 12h4"/></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></symbol><symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></symbol><symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v4M12 18h.01"/></symbol><symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M8 20h8M12 16v4"/></symbol><symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v10H14v-6h-4v6H3z"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol><symbol id="i-news" viewBox="0 0 24 24"><path d="M4 4h13v16H4zM17 8h3v10a2 2 0 01-2 2M7 8h7M7 12h7M7 16h4"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></symbol></defs></svg>
+<header class="lh">
+  <div class="wrap">
+    <img src="iraq_emblem.png" alt="" class="lh-emb">
+    <div class="t1" data-i18n="lh.1">جمهورية العراق</div>
+    <div class="t2" data-i18n="brand">مؤسسة الشهداء</div>
+    <div class="t3" data-i18n="lh.3">مشروع التحول الرقمي والأتمتة – أرشفة الملفات والخدمات الإلكترونية – نموذج عرض</div>
+    <a class="ex" href="https://www.enjaz.tech" target="_blank" rel="noopener" title="شركة إنجاز لتكنولوجيا المعلومات المحدودة"><img src="enjaz.png" alt="enjaz"><span data-i18n="lh.ex">الجهة المقدِّمة: شركة إنجاز لتكنولوجيا المعلومات المحدودة – إحدى شركات مجموعة كي</span></a>
+  </div>
+</header>
+<nav>
+  <div class="wrap">
+    <b class="nav-title" data-i18n="brandSub">منصة تمكين – مؤسسة الشهداء</b>
+    <ul>
+      <li><a href="#live" data-i18n="nav.live">العرض التفاعلي</a></li>
+      <li><a href="#calc" data-i18n="nav.calc">النموذج المالي</a></li>
+      <li><a href="#offer" data-i18n="nav.offer">العرض التجاري</a></li>
+      <li><a href="#compare" data-i18n="nav.compare">قبل وبعد</a></li>
+      <li><a href="#services" data-i18n="nav.services">الخدمات</a></li>
+      <li><a href="#erp" data-i18n="nav.erp">الأتمتة والأرشفة</a></li>
+    </ul>
+    <div class="lang" id="lang">
+      <button data-lang="ar" class="on">ع</button><button data-lang="ku">کوردی</button><button data-lang="en">EN</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section id="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow reveal" data-i18n="hero.eyebrow">نموذج عرض تفاعلي · مؤسسة الشهداء – جمهورية العراق</div>
+      <h1 class="reveal d1" data-i18n="hero.h1">مشروع التحول الرقمي والأتمتة: أرشفة ملفات ذوي الشهداء والجرحى وتقديم خدمات المؤسسة إلكترونياً</h1>
+      <p class="lead reveal d2" data-i18n="hero.lead">يعرض هذا النموذج آلية عمل مشروع من جزأين مستقلين تقدّمه شركة إنجاز لتكنولوجيا المعلومات: <b>الجزء الأول</b> أرشفة ملفات ذوي الشهداء والجرحى وربطها بالملف الموحّد للمستفيد بسعر ثابت لكل ملف يشمل مركز البيانات والأجهزة والأتمتة؛ <b>الجزء الثاني</b> منصة <b>تمكين</b> لتقديم معاملات المستفيدين عبر تطبيق SuperQi والبوابة الإلكترونية دون أي كلفة على المؤسسة، مع حصة 20% للمؤسسة من أجر كل معاملة.</p>
+      <div class="hero-cta reveal d3">
+        <a href="#live" class="btn btn-gold" data-i18n="hero.btn1">استعراض النموذج التفاعلي</a>
+        <a href="../martyrs-offer.pdf" target="_blank" rel="noopener" class="btn btn-ghost" data-i18n="hero.btn2">العرض التجاري (PDF)</a>
+      </div>
+      <div class="stats reveal d4">
+        <div class="stat"><b>25,000</b><span data-i18n="hero.s1">د.ع سعر الملف – ثابت طوال العقد</span></div>
+        <div class="stat"><b>20%</b><span data-i18n="hero.s2">حصة المؤسسة من أجر كل معاملة</span></div>
+        <div class="stat"><b>0</b><span data-i18n="hero.s3">كلفة على المؤسسة لبناء الخدمات الإلكترونية وتشغيلها</span></div>
+        <div class="stat"><b>10</b><span data-i18n="hero.s4">سنوات شراكة قابلة للتجديد</span></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal d2">
+      <div class="phone">
+        <div class="screen">
+          <div class="sc-top"><div class="hi"><small>الأحد، 29 تشرين الثاني 2026</small>أهلاً بك 👋</div><div class="ico"><i class="dot"><svg class="ic"><use href="#i-bell"/></svg></i><i class="logo"><img src="iraq_emblem.png" alt=""></i></div></div>
+          <div class="sc-search"><svg class="ic"><use href="#i-search"/></svg> ابحث عن خدمة...</div>
+          <div class="sc-h">خدمات مؤسسة الشهداء <span>عرض الكل ‹</span></div>
+          <div class="sc-grid"><div class="it"><div class="bx"><img src="iraq_emblem.png" alt=""></div><b>تأييد شمول</b></div><div class="it"><div class="bx"><img src="iraq_emblem.png" alt=""></div><b>تحديث البيانات</b></div><div class="it"><div class="bx"><img src="iraq_emblem.png" alt=""></div><b>منحة زواج</b></div><div class="it"><div class="bx"><img src="iraq_emblem.png" alt=""></div><b>منحة سكن / أرض</b></div><div class="it"><span class="soon">جديد</span><div class="bx"><img src="iraq_emblem.png" alt=""></div><b>منحة دراسية</b></div><div class="it"><div class="bx"><img src="iraq_emblem.png" alt=""></div><b>الاستعلام عن الراتب</b></div></div>
+          <div class="card rq-head" style="margin-top:2px"><div class="t"><div><b>طلب منحة زواج</b><small>MF-2026-004871 · 29/11/2026</small></div><em>تدقيق الفرع</em></div></div>
+          <div class="sc-nav"><div class="on"><i><svg class="ic"><use href="#i-home"/></svg></i>الرئيسية</div><div><i><svg class="ic"><use href="#i-grid"/></svg></i>الخدمات</div><div><i><svg class="ic"><use href="#i-news"/></svg></i>الأخبار</div><div><i><svg class="ic"><use href="#i-doc"/></svg></i>معاملاتي</div><div><i><svg class="ic"><use href="#i-user"/></svg></i>حسابي</div></div>
+        </div>
+      </div>
+      <div class="laptop mini-dash">
+        <div class="bar"><i></i><i></i><i></i><span>admin.tamkeen.gov.iq</span></div>
+        <div class="dash">
+          <div class="dh"><span style="font-size:13px;color:#4b5563">≡</span><img src="iraq_emblem.png" alt=""><div><b>لوحة الإدارة العليا</b></div><div class="usr"><i>م</i></div></div>
+          <div class="kpis" style="grid-template-columns:1fr 1fr 1fr">
+            <div class="kpi" style="--k:#8f2234"><div><span>المعاملات اليوم</span><b>1,284</b><small>قيد التدقيق: 37</small></div></div>
+            <div class="kpi" style="--k:#b8902e"><div><span>حصة المؤسسة</span><b>1,027,200</b><small>20% من الأجور</small></div></div>
+            <div class="kpi" style="--k:#3a3f47"><div><span>ملفات مؤرشفة</span><b>128,440</b><small>مصادق عليها</small></div></div>
+          </div>
+          <div class="tbl-wrap"><table class="tbl" style="min-width:0"><tr><th>#</th><th>المعاملة</th><th>الخدمة</th><th>المرحلة</th></tr>
+            <tr><td>1</td><td><b>MF-2026-004871</b></td><td>منحة زواج</td><td><span class="pill y">تدقيق الفرع</span></td></tr>
+            <tr><td>2</td><td><b>MF-2026-004870</b></td><td>تأييد شمول</td><td><span class="pill g">صدرت</span></td></tr>
+            <tr><td>3</td><td><b>MF-2026-004869</b></td><td>تحديث بيانات</td><td><span class="pill b">تحقق</span></td></tr>
+          </table></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LIVE DEMO ================= -->
+<section id="live">
+  <div class="wrap">
+    <div class="eyebrow reveal" data-i18n="live.eyebrow">نموذج تفاعلي</div>
+    <div class="sec-head reveal d1"><span class="ord" data-i18n="ord.1">أولاً</span><h2 data-i18n="live.h2">العرض التفاعلي: تقديم المعاملة من المستفيد واعتمادها من الفرع</h2></div>
+    <p class="lead reveal d2" data-i18n="live.lead">تعمل العناصر أدناه فعلياً داخل الصفحة: شاشة الهاتف تمثل واجهة المستفيد من ذوي الشهداء والجرحى داخل تطبيق SuperQi (دخول بـ OTP وتحقق عبر ربط IDMS)، ونافذة اللوحة تمثل واجهة موظف المؤسسة. عند تقديم معاملة من الهاتف تظهر في اللوحة مباشرة مع احتساب حصة المؤسسة (20%) تلقائياً، وعند اعتمادها من اللوحة يصل الإشعار إلى الهاتف وتُحفظ في الملف الموحّد.</p>
+
+    <div class="guide reveal d3">
+      <ol>
+        <li><i>1</i><span data-i18n="live.g1">اختر خدمة من التطبيق</span></li>
+        <li><i>2</i><span data-i18n="live.g2">قدّم المعاملة وادفع أجر الخدمة (4,000 د.ع أو مجاناً)</span></li>
+        <li><i>3</i><span data-i18n="live.g3">اعتمدها من لوحة الفرع وراقب الهاتف</span></li>
+      </ol>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+        <span class="sync" data-i18n="live.sync">تحديث لحظي</span>
+        <button class="btn btn-ghost btn-sm" id="resetBtn" data-i18n="live.reset">↺ إعادة ضبط الديمو</button>
+      </div>
+    </div>
+
+    <div class="live-grid">
+      <div class="live-col reveal d1">
+        <div class="phone"><div class="screen" id="screen"></div></div>
+        <div class="cap"><b data-i18n="live.phoneCap">تطبيق المستفيد (داخل SuperQi)</b><span data-i18n="live.phoneSub">جميع الخدمات والأزرار قابلة للتجربة</span></div>
+      </div>
+      <div class="live-col reveal d2" style="align-items:stretch">
+        <div class="laptop">
+          <div class="bar"><i></i><i></i><i></i><span>admin.tamkeen.gov.iq / martyrs</span></div>
+          <div class="dash" id="dash"></div>
+        </div>
+        <div class="cap"><b data-i18n="live.dashCap">لوحة إدارة المؤسسة والفروع</b><span data-i18n="live.dashSub">اختر أي معاملة في الجدول لاعتمادها ونقلها إلى المرحلة التالية</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CALCULATORS ================= -->
+<section id="calc">
+  <div class="wrap">
+    <div class="eyebrow reveal" data-i18n="calc.eyebrow">النموذج المالي</div>
+    <div class="sec-head reveal d1"><span class="ord" data-i18n="ord.2">ثانياً</span><h2 data-i18n="calc.h2">النموذج المالي: حاسبة الأرشفة وحاسبة الخدمات الإلكترونية</h2></div>
+    <p class="lead reveal d2" data-i18n="calc.lead">حاسبتان مستقلتان وفق العرض التجاري: الأولى تحتسب كلفة أرشفة الملفات بالسعر المتدرّج للملف المصادق عليه، والثانية تحتسب حصة المؤسسة من أجور المعاملات الإلكترونية (20%) وفق جدول الأجور المتناقص على عشر سنوات. حرّك المؤشرات وتُحدَّث النتائج مباشرة.</p>
+
+    <div class="calc2">
+      <!-- (a) ARCHIVING -->
+      <div class="panel reveal d1">
+        <h3><i><svg class="ic"><use href="#i-archive"/></svg></i><span data-i18n="calc.aT">حاسبة أرشفة الملفات</span></h3>
+        <div class="sub" data-i18n="calc.aS">سعر ثابت لكل ملف مصادق عليه من لجنة المؤسسة · لا يُحتسب الملف إلا مرة واحدة</div>
+        <div class="ctl">
+          <div class="lb"><span data-i18n="calc.aIn">عدد ملفات ذوي الشهداء والجرحى</span><input type="number" id="nFiles" value="200000" min="50000" max="400000" step="10000"></div>
+          <input type="range" id="rFiles" min="50000" max="400000" step="10000" value="200000">
+        </div>
+        <div class="tiers">
+          <span data-i18n="calc.tier1">أول 200,000 ملف<b>25,000 د.ع / ملف</b></span>
+          <span data-i18n="calc.tier2">ما يزيد على 200,000 ملف<b>20,000 د.ع / ملف</b></span>
+        </div>
+        <div class="outs">
+          <div class="out" style="--k:var(--green)"><b id="oArch">0</b><span data-i18n="calc.aO1">الكلفة الإجمالية للأرشفة (شاملة لكل شيء)</span></div>
+          <div class="out" style="--k:var(--gold)"><b id="oAvg">0</b><span data-i18n="calc.aO2">متوسط سعر الملف</span></div>
+          <div class="out" style="--k:var(--slate)"><b id="oT1">0</b><span data-i18n="calc.aO3">الشريحة الأولى (حتى 200,000 × 25,000)</span></div>
+          <div class="out" style="--k:var(--cyan)"><b id="oT2">0</b><span data-i18n="calc.aO4">الشريحة الثانية (ما يزيد × 20,000)</span></div>
+        </div>
+        <div class="chart">
+          <h4 data-i18n="calc.aCh">الجدول الزمني للتنفيذ – 16 شهراً</h4>
+          <small data-i18n="calc.aChS">الأشهر 1–3 مرحلة تجريبية في فرع واحد · الأشهر 4–15 أرشفة باقي الفروع · الشهر 16 القبول النهائي والتسليم</small>
+          <div class="bars sm" id="bars2"></div>
+          <div class="mths" id="mths2"></div>
+        </div>
+        <div class="note" data-i18n="calc.aNote">• السعر يشمل: الأرشفة، نظام إدارة الوثائق والملف الموحّد وتراخيصه، أتمتة الإجراءات، <b>مركز بيانات في موقع المؤسسة يصبح ملكاً لها</b>، UPS، شبكة مشفّرة للفروع، الماسحات والحواسيب، تأهيل غرف الحفظ، التدريب والتسليم.<br>• <b>لا تتحمل المؤسسة أي كلفة إضافية خارج سعر الملف.</b></div>
+      </div>
+
+      <!-- (b) E-SERVICES -->
+      <div class="panel reveal d2">
+        <h3><i><svg class="ic"><use href="#i-phone"/></svg></i><span data-i18n="calc.eT">حاسبة الخدمات الإلكترونية</span></h3>
+        <div class="sub" data-i18n="calc.eS">أجر ثابت لكل معاملة إلكترونية مكتملة · حصة المؤسسة 20% وحصة الشركة 80% · صفر كلفة على المؤسسة</div>
+        <div class="ctl">
+          <div class="lb"><span data-i18n="calc.eIn1">عدد المعاملات الشهرية</span><input type="number" id="nTx" value="40000" min="5000" max="200000" step="1000"></div>
+          <input type="range" id="rTx" min="5000" max="200000" step="1000" value="40000">
+        </div>
+        <div class="ctl">
+          <div class="lb"><span data-i18n="calc.eIn2">نسبة المعاملات المجانية % (استعلام، متابعة، شكاوى…)</span><input type="number" id="nFree" value="20" min="0" max="50"></div>
+          <input type="range" id="rFree" min="0" max="50" step="1" value="20">
+        </div>
+        <div class="ctl">
+          <div class="lb"><span data-i18n="calc.eIn3">فترة الشراكة (أجر المعاملة متناقص)</span></div>
+          <div class="ysel" id="ysel">
+            <button data-y="0" class="on"><span data-i18n="calc.y1">السنتان 1–2</span><small>4,000 د.ع</small></button>
+            <button data-y="1"><span data-i18n="calc.y2">السنوات 3–5</span><small>3,500 د.ع</small></button>
+            <button data-y="2"><span data-i18n="calc.y3">السنوات 6–10</span><small>3,000 د.ع</small></button>
+          </div>
+        </div>
+        <div class="outs">
+          <div class="out" style="--k:var(--slate)"><b id="oFee">0</b><span data-i18n="calc.eO1">أجر المعاملة (حصة المؤسسة / الشركة)</span></div>
+          <div class="out" style="--k:var(--cyan)"><b id="oMonth">0</b><span data-i18n="calc.eO2">الأجور الشهرية المستوفاة من المستفيدين</span></div>
+          <div class="out" style="--k:var(--green)"><b id="oFound">0</b><span data-i18n="calc.eO3">حصة المؤسسة الشهرية (20%)</span></div>
+          <div class="out" style="--k:var(--gold)"><b id="oFoundY">0</b><span data-i18n="calc.eO4">حصة المؤسسة السنوية – تُحوَّل شهرياً بكشف تفصيلي</span></div>
+          <div class="out" style="--k:var(--violet)"><b id="oCo">0</b><span data-i18n="calc.eO5">حصة الشركة الشهرية (80%) – تغطي التشغيل والتطوير والدعم</span></div>
+          <div class="out" style="--k:var(--red)"><b id="oPaid">0</b><span data-i18n="calc.eO6">المعاملات المدفوعة شهرياً (بعد استبعاد المجانية)</span></div>
+        </div>
+        <div class="chart">
+          <h4 data-i18n="calc.eCh">حصة المؤسسة الشهرية خلال السنة الأولى</h4>
+          <small data-i18n="calc.eChS">منحنى انتشار تدريجي: إطلاق الخدمات بين الشهرين 4 و8 والوصول للسعة الكاملة بعدها</small>
+          <div class="bars" id="bars"></div>
+          <div class="mths" id="mths"></div>
+        </div>
+        <div class="cum"><div><span data-i18n="calc.cum">إجمالي حصة المؤسسة على 10 سنوات</span><small data-i18n="calc.cumS">بجدول الأجور المتناقص: 800 ثم 700 ثم 600 د.ع للمعاملة</small></div><b id="oCum">0</b></div>
+        <div class="note" data-i18n="calc.eNote">• يُدفع الأجر إلكترونياً عند التقديم؛ المعاملة المرفوضة <b>لا أجر عليها</b> ويُعاد ما دُفع.<br>• يحق للمؤسسة تحديد معاملات مجانية لفئات معينة.<br>• البيانات ملك المؤسسة وتُسلَّم بصيغ مفتوحة عند انتهاء الشراكة.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COMMERCIAL OFFER ================= -->
+<section id="offer">
+  <div class="wrap">
+    <div class="eyebrow reveal" data-i18n="offer.eyebrow">العرض التجاري</div>
+    <div class="sec-head reveal d1"><span class="ord" data-i18n="ord.3">ثالثاً</span><h2 data-i18n="offer.h2">العرض التجاري: الأسعار وما تشمله ومدد التنفيذ والالتزامات</h2></div>
+    <p class="lead reveal d2" data-i18n="offer.lead">ملخص العرض المقدَّم من شركة إنجاز لتكنولوجيا المعلومات المحدودة إلى مؤسسة الشهداء. جزءان منفصلان: الأول بسعر ثابت لكل ملف، والثاني بأجر على كل معاملة إلكترونية يُقتسم بين المؤسسة والشركة.</p>
+
+    <div class="offer-grid">
+      <div class="ocard reveal d1">
+        <h3><i><svg class="ic"><use href="#i-archive"/></svg></i><span data-i18n="offer.aT">الجزء الأول: أرشفة ملفات ذوي الشهداء والجرحى</span></h3>
+        <div class="sub" data-i18n="offer.aS">حصر الملفات واستلامها ومسحها ضوئياً وفهرستها وتدقيقها وربطها بالملف الموحّد للمستفيد وإعادة الأصول.</div>
+        <table class="ptab">
+          <thead><tr><th>الشريحة</th><th>سعر الملف المصادق عليه</th></tr></thead>
+          <tbody>
+            <tr><td>أول 200,000 ملف</td><td class="num">25,000 د.ع</td></tr>
+            <tr><td>ما يزيد على 200,000 ملف</td><td class="num">20,000 د.ع</td></tr>
+          </tbody>
+        </table>
+        <table class="ptab">
+          <thead><tr><th>مثال</th><th>الكلفة الإجمالية</th><th>متوسط الملف</th></tr></thead>
+          <tbody>
+            <tr><td>150,000 ملف</td><td class="num">3,750,000,000</td><td class="num m">25,000</td></tr>
+            <tr><td>200,000 ملف</td><td class="num">5,000,000,000</td><td class="num m">25,000</td></tr>
+            <tr><td>250,000 ملف</td><td class="num">6,000,000,000</td><td class="num m">24,000</td></tr>
+            <tr><td>300,000 ملف</td><td class="num">7,000,000,000</td><td class="num m">23,333</td></tr>
+          </tbody>
+        </table>
+        <h4 data-i18n="offer.inc">ما يشمله سعر الملف</h4>
+        <ul class="inc two">
+          <li>أعمال الأرشفة كاملة (حصر، استلام، مسح، فهرسة، تدقيق، إعادة الأصول)</li>
+          <li>نظام إدارة الوثائق والملف الموحّد وتراخيصه</li>
+          <li>أتمتة الإجراءات: مسارات إلكترونية + لوحة الإدارة العليا</li>
+          <li><b>مركز بيانات في موقع المؤسسة يصبح ملكاً لها</b> (خوادم، تخزين، نسخ احتياطي، جدران حماية، مراقبة)</li>
+          <li>منظومة UPS وبطاريات</li>
+          <li>شبكة آمنة مشفّرة تربط المقر العام والفروع</li>
+          <li>الأجهزة: ماسحات، حواسيب، طابعات باركود (تُسلَّم بمحاضر جرد)</li>
+          <li>تأهيل غرف الحفظ: رفوف مرمّزة، إطفاء، مراقبة</li>
+          <li>التدريب والتسليم</li>
+        </ul>
+        <div class="hl"><svg class="ic"><use href="#i-shield"/></svg><span data-i18n="offer.hl">لا تتحمل المؤسسة أي كلفة إضافية خارج سعر الملف.</span></div>
+        <div class="rules"><b>قواعد الاحتساب:</b> الملف = ملف الشهيد أو الجريح بكامل وثائقه بصرف النظر عن عدد صفحاته · لا يُحتسب إلا بعد مصادقة اللجنة · المرفوض يُعاد دون كلفة · المفقود/التالف يُثبَّت بتقرير ولا يُحتسب · المكرر يُدمج ويُحتسب واحداً.</div>
+      </div>
+
+      <div class="ocard gold reveal d2">
+        <h3><i><svg class="ic"><use href="#i-phone"/></svg></i><span data-i18n="offer.eT">الجزء الثاني: أجور الخدمات الإلكترونية</span></h3>
+        <div class="sub" data-i18n="offer.eS">يقدّم المستفيد معاملاته إلكترونياً عبر تطبيق SuperQi والبوابة الإلكترونية (OTP + ربط IDMS) بدل مراجعة الفرع، ويدفع أجر خدمة ثابتاً عن كل معاملة إلكترونية مكتملة. بناء المنصة وتشغيلها <b>دون أي كلفة على المؤسسة</b>.</div>
+        <table class="ptab">
+          <thead><tr><th>الفترة</th><th>أجر المعاملة</th><th>حصة المؤسسة 20%</th><th>حصة الشركة 80%</th></tr></thead>
+          <tbody>
+            <tr><td>السنتان 1–2</td><td class="num">4,000</td><td class="num">800</td><td class="num g">3,200</td></tr>
+            <tr><td>السنوات 3–5</td><td class="num">3,500</td><td class="num">700</td><td class="num g">2,800</td></tr>
+            <tr><td>السنوات 6–10</td><td class="num">3,000</td><td class="num">600</td><td class="num g">2,400</td></tr>
+          </tbody>
+          <tfoot><tr><td colspan="4">المبالغ بالدينار العراقي لكل معاملة إلكترونية مكتملة · مدة الشراكة 10 سنوات من إطلاق الخدمات، قابلة للتجديد</td></tr></tfoot>
+        </table>
+        <h4 data-i18n="offer.cov">ما يغطيه أجر الخدمة (حصة الشركة)</h4>
+        <ul class="inc two">
+          <li>التشغيل الكامل، بما فيه إدارة خوادم المؤسسة ومركز البيانات والنسخ الاحتياطي</li>
+          <li>التطوير: خدمات جديدة بطلب المؤسسة دون كلفة</li>
+          <li>الدعم والصيانة والتحديثات الأمنية والتراخيص</li>
+          <li>التحقق عبر OTP والربط مع IDMS</li>
+          <li>دعم المستفيدين</li>
+          <li>الحفظ التلقائي لكل معاملة في الملف الموحّد</li>
+        </ul>
+        <h4 data-i18n="offer.set">التحصيل والتسوية</h4>
+        <ul class="inc">
+          <li>يُدفع الأجر إلكترونياً عند تقديم المعاملة</li>
+          <li>لا أجر على المعاملة المرفوضة (يُعاد المبلغ)</li>
+          <li>تُحوَّل حصة المؤسسة شهرياً مع كشف تفصيلي</li>
+          <li>لوحة لحظية تعرض المعاملات والأجور وحصة المؤسسة</li>
+          <li>يحق للمؤسسة تحديد معاملات مجانية لفئات معينة</li>
+          <li>البيانات ملك المؤسسة وتُسلَّم بصيغ مفتوحة عند انتهاء الشراكة</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sec-sub reveal"><svg class="ic"><use href="#i-clock"/></svg><span data-i18n="offer.tlT">مدد التنفيذ</span></h3>
+    <div class="tl reveal d1">
+      <div><i>1</i><small>خلال 15 يوماً من التوقيع</small><b>المباشرة</b><span>تشكيل فريق المشروع، تسلّم الموقع، تنصيب مركز البيانات والأجهزة الأولية.</span></div>
+      <div><i>2</i><small>الأشهر 1–3</small><b>المرحلة التجريبية</b><span>في فرع تختاره المؤسسة · أول دفعة ملفات مؤرشفة خلال 45 يوماً · لا توسّع إلا بموافقة المؤسسة.</span></div>
+      <div><i>3</i><small>الأشهر 4–15</small><b>أرشفة باقي الفروع وأتمتة الإجراءات</b><span>التوسع فرعاً بعد فرع مع مصادقة اللجنة لكل دفعة وربطها بالملف الموحّد.</span></div>
+      <div><i>4</i><small>خلال الأشهر 4–8</small><b>إطلاق الخدمات الإلكترونية</b><span>تفعيل الخدمات على SuperQi والبوابة، OTP، ربط IDMS، لوحة المعاملات والأجور.</span></div>
+      <div><i>5</i><small>الشهر 16</small><b>القبول النهائي والتسليم</b><span>محاضر الجرد، تسليم مركز البيانات والأجهزة، بدء الضمان الفني لسنة.</span></div>
+    </div>
+
+    <h3 class="sec-sub reveal"><svg class="ic"><use href="#i-check"/></svg><span data-i18n="offer.cmT">التزامات الشركة</span></h3>
+    <div class="cmit reveal d1">
+      <div><i>1</i><div><b>المباشرة خلال 15 يوماً</b>وأول دفعة ملفات مؤرشفة خلال 45 يوماً</div></div>
+      <div><i>2</i><div><b>مرحلة تجريبية أولاً</b>ولا توسّع إلا بموافقة المؤسسة</div></div>
+      <div><i>3</i><div><b>ثبات سعر الملف</b>طوال مدة العقد دون زيادة</div></div>
+      <div><i>4</i><div><b>بناء الخدمات الإلكترونية وتشغيلها</b>دون أي كلفة على المؤسسة</div></div>
+      <div><i>5</i><div><b>أيلولة الملكية للمؤسسة</b>البيانات والخوادم والأجهزة</div></div>
+      <div><i>6</i><div><b>قبول غرامات التأخير</b>وفق شروط العقد</div></div>
+      <div><i>7</i><div><b>ضمان فني لمدة سنة</b>بعد القبول النهائي</div></div>
+      <div style="background:#fbf7ea;border-color:#e3d3a3"><i style="background:var(--gold)">★</i><div><b>شروط عامة</b>الأسعار بالدينار العراقي · مدة نفاذ العرض 90 يوماً</div></div>
+    </div>
+    <div class="terms" data-i18n="offer.terms">الأرقام والجداول أعلاه مستخلصة من العرض التجاري المرفق (PDF) وهي المرجع عند أي اختلاف. التفاصيل التعاقدية النهائية تُثبَّت في العقد.</div>
+  </div>
+</section>
+
+<!-- ================= COMPARE ================= -->
+<section id="compare">
+  <div class="wrap">
+    <div class="eyebrow reveal" data-i18n="cmp.eyebrow">المقارنة</div>
+    <div class="sec-head reveal d1"><span class="ord" data-i18n="ord.4">رابعاً</span><h2 data-i18n="cmp.h2">قبل وبعد: طلب منحة زواج لأحد ذوي الشهداء</h2></div>
+    <p class="lead reveal d2" data-i18n="cmp.lead">الخدمة ذاتها واللجان ذاتها والقرار النهائي بيد المؤسسة؛ يكمن الفرق في المسار الذي يسلكه المستفيد وموظف الفرع.</p>
+    <div class="cmp-grid">
+      <div class="jcard bad reveal d1">
+        <h3><i><svg class="ic"><use href="#i-doc"/></svg></i><span data-i18n="cmp.today">الإجراء الحالي (ورقي)</span></h3>
+        <div class="chips"><span class="chip" data-i18n="cmp.tc1">3 زيارات للفرع</span><span class="chip" data-i18n="cmp.tc2">أسابيع من الانتظار</span><span class="chip" data-i18n="cmp.tc3">نسخ ورقية متعددة</span><span class="chip" data-i18n="cmp.tc4">ملف ورقي قد يُفقد</span></div>
+        <div class="jt">
+          <div class="s"><i><svg class="ic"><use href="#i-walk"/></svg></i><div><b data-i18n="cmp.t1">زيارة أولى للفرع للاستفسار</b><span data-i18n="cmp.t1s">معرفة الأوراق المطلوبة شفهياً</span></div></div>
+          <div class="s"><i><svg class="ic"><use href="#i-copy"/></svg></i><div><b data-i18n="cmp.t2">تصوير المستندات</b><span data-i18n="cmp.t2s">عقد الزواج، الهوية، تأييد الشمول – نسخ متعددة</span></div></div>
+          <div class="s"><i><svg class="ic"><use href="#i-clock"/></svg></i><div><b data-i18n="cmp.t3">زيارة ثانية للتقديم</b><span data-i18n="cmp.t3s">طابور + استلام وصل ورقي + البحث عن الملف في غرفة الحفظ</span></div></div>
+          <div class="s"><i><svg class="ic"><use href="#i-question"/></svg></i><div><b data-i18n="cmp.t4">زيارة ثالثة للمتابعة</b><span data-i18n="cmp.t4s">لا يُعرف في أي مرحلة توقفت المعاملة</span></div></div>
+          <div class="s"><i><svg class="ic"><use href="#i-megaphone"/></svg></i><div><b data-i18n="cmp.t5">معرفة النتيجة</b><span data-i18n="cmp.t5s">عبر الهاتف أو مراجعة أخرى للفرع</span></div></div>
+        </div>
+      </div>
+      <div class="jcard good reveal d2">
+        <span class="ribbon" data-i18n="cmp.ribbon">عبر منصة تمكين – SuperQi</span>
+        <h3><i><svg class="ic"><use href="#i-phone"/></svg></i><span data-i18n="cmp.tamkeen">الإجراء الإلكتروني (تمكين)</span></h3>
+        <div class="chips"><span class="chip" data-i18n="cmp.kc1">0 زيارات</span><span class="chip" data-i18n="cmp.kc2">10 دقائق للتقديم</span><span class="chip" data-i18n="cmp.kc3">OTP + IDMS</span><span class="chip" data-i18n="cmp.kc4">تتبع لحظي</span></div>
+        <div class="jt">
+          <div class="s"><i><svg class="ic"><use href="#i-phone"/></svg></i><div><b data-i18n="cmp.k1">فتح SuperQi واختيار «منحة زواج»</b><span data-i18n="cmp.k1s">تحقق بـ OTP، وبيانات المستفيد تُجلب من IDMS والملف الموحّد</span></div></div>
+          <div class="s"><i><svg class="ic"><use href="#i-camera"/></svg></i><div><b data-i18n="cmp.k2">تصوير عقد الزواج بالكاميرا</b><span data-i18n="cmp.k2s">رفع مباشر، بدون نسخ ورقية</span></div></div>
+          <div class="s"><i><svg class="ic"><use href="#i-check"/></svg></i><div><b data-i18n="cmp.k3">دفع 4,000 د.ع ووصل إلكتروني فوري</b><span data-i18n="cmp.k3s">800 د.ع تُقيَّد تلقائياً لحساب المؤسسة</span></div></div>
+          <div class="s"><i><svg class="ic"><use href="#i-bell"/></svg></i><div><b data-i18n="cmp.k4">إشعار بكل مرحلة</b><span data-i18n="cmp.k4s">تدقيق الفرع ← لجنة المنح ← الصرف؛ المستفيد لا يراجع</span></div></div>
+          <div class="s"><i><svg class="ic"><use href="#i-flag"/></svg></i><div><b data-i18n="cmp.k5">قرار اللجنة ووثيقة برمز QR</b><span data-i18n="cmp.k5s">والصرف يظهر على الماستر كارد وفي «معاملاتي»</span></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="mrow reveal d3">
+      <h3 data-i18n="cmp.mT">على جانب المؤسسة</h3>
+      <div class="g">
+        <div class="c"><b><svg class="ic"><use href="#i-archive"/></svg> <span data-i18n="cmp.m1">ملف الشهيد</span></b><div class="vs"><span class="o" data-i18n="cmp.m1o">ملف ورقي في غرفة حفظ</span><em></em><span class="n" data-i18n="cmp.m1n">ملف موحّد رقمي مصادق عليه</span></div></div>
+        <div class="c"><b><svg class="ic"><use href="#i-search"/></svg> <span data-i18n="cmp.m2">البحث</span></b><div class="vs"><span class="o" data-i18n="cmp.m2o">ساعات بين الرفوف</span><em></em><span class="n" data-i18n="cmp.m2n">بالثواني برقم الملف أو الاسم</span></div></div>
+        <div class="c"><b><svg class="ic"><use href="#i-eye"/></svg> <span data-i18n="cmp.m3">الرقابة</span></b><div class="vs"><span class="o" data-i18n="cmp.m3o">لا يُعرف أين توقفت المعاملة</span><em></em><span class="n" data-i18n="cmp.m3n">سجل تدقيق لكل خطوة وموظف ولوحة للإدارة العليا</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow reveal" data-i18n="svc.eyebrow">كتالوج الخدمات</div>
+    <div class="sec-head reveal d1"><span class="ord" data-i18n="ord.5">خامساً</span><h2 data-i18n="svc.h2">خدمات مؤسسة الشهداء الإلكترونية (12 خدمة)</h2></div>
+    <p class="lead reveal d2" data-i18n="svc.lead">توصف كل خدمة بعناصر البناء ذاتها على منصة تمكين: القسم المسؤول، والنموذج، والمراحل، وأجر الخدمة. الاستعلام ومتابعة المعاملة والشكاوى وحجز الموعد <b>مجانية</b>، وبقية الخدمات بأجر 4,000 د.ع (800 للمؤسسة / 3,200 للشركة) في السنتين الأوليين. تُبنى الخدمات الجديدة من لوحة الإدارة بطلب المؤسسة دون كلفة.</p>
+    <div class="svc-grid" id="svcGrid"></div>
+    <p style="color:var(--muted);font-size:13px;margin-top:22px" data-i18n="svc.note">* الحقول والمراحل توضيحية؛ تُضبط نهائياً مع أقسام المؤسسة خلال مرحلة الحصر والتحليل. يحق للمؤسسة تحديد خدمات مجانية لفئات معينة.</p>
+  </div>
+</section>
+
+<!-- ================= AUTOMATION & ARCHIVE ================= -->
+<section id="erp">
+  <div class="wrap">
+    <div class="eyebrow reveal" data-i18n="erp.eyebrow">الأتمتة والأرشفة</div>
+    <div class="sec-head reveal d1"><span class="ord" data-i18n="ord.6">سادساً</span><h2 data-i18n="erp.h2">الأتمتة والأرشفة: إجراءات المؤسسة والملف الموحّد للمستفيد</h2></div>
+    <p class="lead reveal d2" data-i18n="erp.lead">تدخل المعاملة من تطبيق المستفيد، وتُعالج داخل الفرع وفق المسار الإلكتروني المعتمد، وتتكامل مع لجان الشمول والرواتب والمنح والصندوق، وتُحفظ تلقائياً في الملف الموحّد للمستفيد إلى جانب ملف الشهيد الورقي الممسوح والمصادق عليه. <b>ملف واحد، مسار واحد، دون ورق.</b></p>
+
+    <div class="flow reveal d2">
+      <div class="fb f1"><small>1 · للمستفيد</small><h3>الخدمات الإلكترونية</h3><p>تقديم عبر SuperQi والبوابة، OTP وIDMS، دفع أجر الخدمة، تتبع وإشعارات — كما في العرض التفاعلي أعلاه.</p><div class="chips"><span class="chip">SuperQi</span><span class="chip">OTP + IDMS</span><span class="chip">تتبع لحظي</span></div></div>
+      <div class="fa">←</div>
+      <div class="fb f2"><small>2 · للفرع والإدارة</small><h3>أتمتة إجراءات المؤسسة والصندوق</h3><p>الصادر والوارد، لجان الشمول، الرواتب والمنح، الصندوق، التقارير — مسارات إلكترونية ولوحة للإدارة العليا.</p><div class="chips"><span class="chip">صادر ووارد</span><span class="chip">لجان الشمول</span><span class="chip">الرواتب والمنح</span><span class="chip">الصندوق</span></div></div>
+      <div class="fa">←</div>
+      <div class="fb f3"><small>3 · ذاكرة المؤسسة</small><h3>الأرشفة والملف الموحّد</h3><p>مسح ملفات ذوي الشهداء والجرحى وفهرستها ومصادقتها من اللجنة، وأرشفة تلقائية لكل معاملة جديدة — ملف موحّد لكل مستفيد قابل للبحث بثوانٍ.</p><div class="chips"><span class="chip">OCR عربي</span><span class="chip">مصادقة اللجنة</span><span class="chip">ملف موحّد</span></div></div>
+    </div>
+
+    <div class="guide reveal d3" style="margin-top:0">
+      <ol>
+        <li><i>1</i><span data-i18n="erp.g1">سجّل كتاباً وارداً في نظام الأتمتة</span></li>
+        <li><i>2</i><span data-i18n="erp.g2">احتسب رواتب ومنح الشهر</span></li>
+        <li><i>3</i><span data-i18n="erp.g3">ابحث عن ملف شهيد في الأرشيف</span></li>
+      </ol>
+      <span class="sync" data-i18n="erp.sync">نماذج تفاعلية · بيانات افتراضية</span>
+    </div>
+    <div class="erp-grid">
+      <div class="live-col reveal d1" style="align-items:stretch">
+        <div class="laptop"><div class="bar"><i></i><i></i><i></i><span>erp.martyrs.gov.iq</span></div><div class="dash erp" id="erpWin"></div></div>
+        <div class="cap"><b data-i18n="erp.erpCap">نافذة أتمتة إجراءات المؤسسة والصندوق</b><span data-i18n="erp.erpSub">تُختار الوحدة من القائمة الجانبية: الصادر والوارد، لجان الشمول، الرواتب والمنح، الصندوق، لوحة الإدارة العليا</span></div>
+      </div>
+      <div class="live-col reveal d2" style="align-items:stretch">
+        <div class="laptop"><div class="bar"><i></i><i></i><i></i><span>archive.martyrs.gov.iq</span></div><div class="dash arc" id="arcWin"></div></div>
+        <div class="cap"><b data-i18n="erp.arcCap">نافذة الملف الموحّد للمستفيد</b><span data-i18n="erp.arcSub">ابحث برقم الملف أو الاسم: يُفتح ملف الشهيد بوثائقه الممسوحة والمصادق عليها ومعاملاته الإلكترونية معاً</span></div>
+      </div>
+    </div>
+
+    <h3 class="reveal" style="font-size:20px;margin:0 0 4px" data-i18n="erp.pipeT">مسار أرشفة الملف الواحد – من الحصر إلى إعادة الأصول</h3>
+    <div class="arch p8 reveal d1">
+      <div><i>1</i><b>حصر</b><span>جرد الملفات في الفرع وترميزها</span></div>
+      <div><i>2</i><b>استلام</b><span>محضر تسليم موقّع</span></div>
+      <div><i>3</i><b>مسح</b><span>دقة عالية + OCR عربي</span></div>
+      <div><i>4</i><b>فهرسة</b><span>بيانات وصفية لكل وثيقة</span></div>
+      <div><i>5</i><b>تدقيق</b><span>تدقيق مزدوج للجودة</span></div>
+      <div class="ok"><i>6</i><b>مصادقة اللجنة</b><span>هنا فقط يُحتسب الملف</span></div>
+      <div><i>7</i><b>ربط بالملف الموحّد</b><span>يظهر في المنصة وللفرع</span></div>
+      <div><i>8</i><b>إعادة الأصول</b><span>إلى غرفة حفظ مؤهلة</span></div>
+    </div>
+
+    <h3 class="reveal" style="font-size:20px;margin:30px 0 14px" data-i18n="erp.dcT">البنية التحتية المشمولة بسعر الملف – تُنصب في موقع المؤسسة وتصبح ملكاً لها</h3>
+    <div class="mods reveal d1">
+      <div class="mod"><i><svg class="ic"><use href="#i-monitor"/></svg></i><b>مركز البيانات</b><span>خوادم، تخزين، نسخ احتياطي، جدران حماية، مراقبة — في موقع المؤسسة وبإدارة الشركة طوال الشراكة.</span></div>
+      <div class="mod"><i><svg class="ic"><use href="#i-shield"/></svg></i><b>منظومة UPS وبطاريات</b><span>استمرارية التشغيل وحماية الخوادم والماسحات من انقطاع التيار.</span></div>
+      <div class="mod"><i><svg class="ic"><use href="#i-map"/></svg></i><b>شبكة آمنة مشفّرة</b><span>تربط المقر العام بالفروع في المحافظات لتبادل الملفات والمعاملات بأمان.</span></div>
+      <div class="mod"><i><svg class="ic"><use href="#i-box"/></svg></i><b>غرف حفظ مؤهلة وأجهزة</b><span>رفوف مرمّزة، إطفاء، مراقبة؛ ماسحات وحواسيب وطابعات باركود تُسلَّم بمحاضر جرد.</span></div>
+    </div>
+
+    <div class="onefile reveal d2"><i><svg class="ic"><use href="#i-folder"/></svg></i><div><b>مثال تطبيقي: ابن شهيد مشمول منذ 2008</b><p>يُحصر ملف الشهيد الورقي في الفرع ويُمسح ويُفهرس وتصادق عليه اللجنة (يُحتسب مرة واحدة) ← يقدّم المستفيد طلب منحة زواج من SuperQi ويدفع 4,000 د.ع (800 للمؤسسة) ← تصل المعاملة إلى تدقيق الفرع ثم لجنة المنح ويُصرف المبلغ على الماستر كارد ← تُحفظ المعاملة ووثيقة القرار برمز QR في الملف الموحّد وتظهر للفرع والإدارة العليا في اللحظة ذاتها.</p></div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fbrand"><img src="iraq_emblem.png" alt=""><span>|</span><img src="enjaz.png" alt="enjaz" class="ez"></div>
+    <div><b data-i18n="foot.1">شركة إنجاز لتكنولوجيا المعلومات المحدودة – إحدى شركات مجموعة كي – بغداد</b></div>
+    <div class="sm" data-i18n="foot.c">www.enjaz.tech · +964 777 711 1140 · +964 787 711 1140</div>
+    <div class="sm" style="margin-top:14px"><a href="../martyrs-offer.pdf" target="_blank" rel="noopener" class="btn btn-gold btn-sm" style="background:var(--gold);border-color:var(--gold);color:#1b1b1b" data-i18n="foot.3">تحميل العرض التجاري (PDF)</a></div>
+    <div class="sm" style="margin-top:12px" data-i18n="foot.2">نموذج عرض تفاعلي – جميع البيانات والأسماء في الشاشات افتراضية – الأرقام المالية وفق العرض التجاري المقدَّم إلى مؤسسة الشهداء · يُستبدل الشعار الرسمي للمؤسسة عند الاعتماد</div>
+    <div class="sm" data-i18n="foot.valid">الأسعار بالدينار العراقي · العرض نافذ لمدة 90 يوماً من تاريخ تقديمه</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+'use strict';
+const isStatic=location.search.includes('static');
+const $=(s,r)=>(r||document).querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let LANG='ar';
+const CUR=()=>LANG==='en'?'IQD':'د.ع';
+const fmtN=n=>Math.round(n).toLocaleString('en-US');
+const money=n=>fmtN(n)+' '+CUR();
+const pad=n=>String(n).padStart(2,'0');
+const I=k=>'<svg class="ic"><use href="#i-'+k+'"/></svg>';
+const now=()=>{const d=new Date();return pad(d.getHours())+':'+pad(d.getMinutes())};
+const today=()=>{const d=new Date();return pad(d.getDate())+'/'+pad(d.getMonth()+1)};
+const FEE=4000, FSHARE=.2;
+const foundOf=f=>Math.round(f*FSHARE), coOf=f=>f-Math.round(f*FSHARE);
+
+/* ================= SERVICE CATALOGUE (phone) ================= */
+const BR=['بغداد – الكرخ','بغداد – الرصافة','البصرة','النجف','الموصل','ذي قار'];
+const NAMEF={k:'name',l:'اسم المستفيد الرباعي',v:'حيدر كاظم جواد حسين'};
+const FILEF={k:'file',l:'رقم ملف الشهيد',v:'MF-BG-2008-04418'};
+const BRF={k:'br',l:'الفرع',t:'sel',o:BR};
+const SERVICES=[
+ {id:'cert',icon:'📄',name:'تأييد شمول / استمرارية',short:'تأييد شمول',dept:'قسم شؤون ذوي الشهداء',fee:FEE,
+  fields:[NAMEF,FILEF,{k:'rel',l:'صلة القرابة بالشهيد',t:'sel',o:['ابن','ابنة','زوجة','أب','أم','أخ']},{k:'to',l:'الجهة المطلوب التأييد لها',t:'sel',o:['دائرة التقاعد','وزارة التعليم العالي','مصرف الرافدين','جهة أخرى']},BRF],
+  docs:['هوية الأحوال المدنية','بطاقة السكن'],
+  stages:['استلام الطلب','تحقق آلي (IDMS)','تدقيق الفرع','إصدار الوثيقة برمز QR']},
+ {id:'update',icon:'✏️',name:'تحديث بيانات المستفيد',short:'تحديث البيانات',dept:'قسم شؤون ذوي الشهداء',fee:FEE,
+  fields:[NAMEF,FILEF,{k:'ph',l:'رقم الهاتف الجديد',v:'0770 123 4567'},{k:'addr',l:'عنوان السكن الجديد',v:'الكرخ – الغزالية – م 657 – ز 12 – د 9'},BRF],
+  docs:['هوية الأحوال المدنية','بطاقة السكن الجديدة'],
+  stages:['استلام الطلب','تحقق آلي (IDMS)','تدقيق الفرع','تحديث الملف الموحّد']},
+ {id:'marriage',icon:'💍',name:'طلب منحة زواج',short:'منحة زواج',dept:'قسم المنح – الفرع',fee:FEE,
+  fields:[NAMEF,FILEF,{k:'rel',l:'صلة القرابة بالشهيد',t:'sel',o:['ابن','ابنة']},{k:'mdate',l:'تاريخ عقد الزواج',v:'14/02/2026'},{k:'court',l:'المحكمة المصدِّقة',v:'محكمة الأحوال الشخصية – الكرخ'},BRF],
+  docs:['عقد الزواج المصدَّق','هوية الأحوال المدنية (الطرفين)','تأييد الشمول'],
+  stages:['استلام الطلب','تحقق آلي (IDMS)','تدقيق الفرع','لجنة المنح','الصرف عبر الماستر كارد']},
+ {id:'housing',icon:'🏠',name:'طلب منحة سكن / قطعة أرض',short:'منحة سكن',dept:'قسم المنح – الفرع',fee:FEE,
+  fields:[NAMEF,FILEF,{k:'typ',l:'نوع الطلب',t:'sel',o:['قطعة أرض سكنية','وحدة سكنية','منحة بناء']},{k:'gov',l:'محافظة التخصيص',t:'sel',o:['بغداد','البصرة','النجف','نينوى','ذي قار']},BRF],
+  docs:['تأييد الشمول','تعهد بعدم التملك','هوية الأحوال المدنية'],
+  stages:['استلام الطلب','تحقق آلي (IDMS)','تدقيق الفرع','لجنة التخصيص','قرار التخصيص']},
+ {id:'study',icon:'🎓',name:'طلب منحة دراسية',short:'منحة دراسية',dept:'قسم المنح – الفرع',fee:FEE,
+  fields:[NAMEF,FILEF,{k:'lvl',l:'المرحلة الدراسية',t:'sel',o:['إعدادية','دبلوم','بكالوريوس','ماجستير','دكتوراه']},{k:'uni',l:'الجامعة / المعهد',v:'جامعة بغداد – كلية الهندسة'},BRF],
+  docs:['تأييد استمرارية بالدراسة','تأييد الشمول'],
+  stages:['استلام الطلب','تحقق آلي (IDMS)','تدقيق الفرع','لجنة المنح','الصرف عبر الماستر كارد']},
+ {id:'inquiry',icon:'💰',name:'الاستعلام عن المبالغ والرواتب المخصصة',short:'الاستعلام عن الراتب',dept:'قسم الرواتب',fee:0,
+  fields:[NAMEF,FILEF,{k:'per',l:'الفترة',t:'sel',o:['الشهر الحالي','آخر 3 أشهر','آخر 12 شهراً']}],
+  docs:['لا مستندات مطلوبة – يتم التحقق عبر OTP'],
+  stages:['استلام الطلب','تحقق آلي (IDMS)','عرض الكشف']},
+ {id:'mcard',icon:'💳',name:'إصدار / تجديد بطاقة الماستر كارد',short:'الماستر كارد',dept:'قسم الرواتب',fee:FEE,
+  fields:[NAMEF,FILEF,{k:'typ',l:'نوع الطلب',t:'sel',o:['إصدار أول مرة','تجديد','بدل فاقد','بدل تالف']},{k:'ph',l:'رقم الهاتف',v:'0770 123 4567'},BRF],
+  docs:['هوية الأحوال المدنية','صورة شخصية'],
+  stages:['استلام الطلب','تحقق آلي (IDMS)','تدقيق الفرع','الإصدار من المصرف','جاهزة للاستلام']},
+ {id:'track',icon:'🔎',name:'متابعة المعاملة',short:'متابعة المعاملة',dept:'جميع الأقسام',fee:0,
+  fields:[{k:'ref',l:'رقم المعاملة',v:'MF-2026-004869'},FILEF],
+  docs:['لا مستندات مطلوبة'],
+  stages:['استلام الطلب','تحقق آلي (IDMS)','عرض حالة المعاملة']},
+ {id:'complaint',icon:'📣',name:'الشكاوى والملاحظات',short:'الشكاوى',dept:'مكتب رئيس المؤسسة – الشكاوى',fee:0,
+  fields:[NAMEF,FILEF,{k:'subj',l:'موضوع الشكوى',t:'sel',o:['تأخر صرف الراتب','تأخر معاملة','سلوك موظف','خطأ في البيانات','أخرى']},{k:'txt',l:'تفاصيل الشكوى',v:'تأخر صرف راتب شهر آذار'}],
+  docs:['مستندات داعمة (اختياري)'],
+  stages:['استلام الشكوى','إحالة للجهة المختصة','المعالجة','الرد على المستفيد']},
+ {id:'loan',icon:'🏦',name:'طلب سلفة / قرض',short:'سلفة / قرض',dept:'الصندوق – الفرع',fee:FEE,
+  fields:[NAMEF,FILEF,{k:'amt',l:'المبلغ المطلوب (د.ع)',t:'sel',o:['5,000,000','10,000,000','15,000,000','25,000,000']},{k:'inst',l:'عدد الأقساط',t:'sel',o:['12','24','36','48']},BRF],
+  docs:['تأييد الشمول','كشف الراتب','هوية الأحوال المدنية'],
+  stages:['استلام الطلب','تحقق آلي (IDMS)','تدقيق الفرع','لجنة الصندوق','الصرف عبر الماستر كارد']},
+ {id:'heirs',icon:'👪',name:'إضافة فرد / تعديل الورثة',short:'تعديل الورثة',dept:'قسم شؤون ذوي الشهداء',fee:FEE,
+  fields:[NAMEF,FILEF,{k:'typ',l:'نوع التعديل',t:'sel',o:['إضافة مولود','إضافة زوجة','حذف وارث متوفى','تصحيح بيانات وارث']},{k:'hname',l:'اسم الفرد',v:'فاطمة حيدر كاظم'},BRF],
+  docs:['القسام الشرعي','هوية الأحوال المدنية للفرد','شهادة الولادة / الوفاة'],
+  stages:['استلام الطلب','تحقق آلي (IDMS)','تدقيق الفرع','لجنة الشمول','تحديث الملف الموحّد']},
+ {id:'appt',icon:'📅',name:'حجز موعد في الفرع',short:'حجز موعد',dept:'الفرع',fee:0,
+  fields:[NAMEF,FILEF,BRF,{k:'day',l:'اليوم',t:'sel',o:['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس']},{k:'time',l:'الوقت',t:'sel',o:['09:00','10:00','11:00','12:00']}],
+  docs:['لا مستندات مطلوبة'],
+  stages:['استلام الطلب','تأكيد الموعد','الحضور']}
+];
+const EXTRA_FIELDS=[{k:'altph',l:'رقم الهاتف البديل',v:'0780 000 0000'},{k:'email',l:'البريد الإلكتروني',v:'name@example.com'},{k:'addr2',l:'عنوان السكن التفصيلي',v:'الغزالية – م 657 – ز 12 – د 9'},{k:'bank',l:'رقم بطاقة الماستر كارد للصرف',v:'•••• •••• •••• 4418'}];
+
+/* ================= STATE ================= */
+let S;
+let seq=4871;
+function seedReqs(){
+  const mk=(id,svc,stage,ts,name,paid,br)=>({id,svc,stage,ts,name,paid,br,log:[{t:'08:1'+(parseInt(id.slice(-1))||0),m:'استلام الطلب',by:'النظام'}],seed:true});
+  return [
+    mk('MF-2026-004871','marriage',2,'09:12','علي حسين كاظم',FEE,BR[0]),
+    mk('MF-2026-004870','cert',3,'08:50','زينب محمد عبد',FEE,BR[2]),
+    mk('MF-2026-004869','inquiry',2,'08:31','سجاد كريم جبار',0,BR[3]),
+    mk('MF-2026-004868','mcard',1,'08:05','نور صباح خليل',FEE,BR[4]),
+    mk('MF-2026-004867','heirs',2,'07:48','أم حسين – أرملة الشهيد',FEE,BR[5]),
+  ];
+}
+function initState(){
+  seq=4871;
+  S={view:'home',tab:'home',svc:null,step:0,data:{},docs:{},pay:'qi',reqs:seedReqs(),curReq:null,
+     kpi:{today:312,fees:1016000,pending:41,done:187,arch:128440},
+     adminTab:'dash',adminSel:null,builderSvc:'marriage',extras:{},modal:null};
+}
+initState();
+const svcOf=id=>SERVICES.find(s=>s.id===id);
+const total=s=>s.fee;
+const fieldsOf=s=>s.fields.concat(EXTRA_FIELDS.filter(f=>(S.extras[s.id]||[]).includes(f.k)));
+const isDone=r=>r.stage>=svcOf(r.svc).stages.length-1;
+
+/* ================= PHONE ================= */
+const screen=$('#screen');
+const NAV=[['home','home','الرئيسية'],['services','grid','الخدمات'],['news','news','الأخبار'],['reqs','doc','معاملاتي'],['me','user','حسابي']];
+const LOGO='<img src="iraq_emblem.png" alt="">';
+const PM={qi:'محفظة SuperQi',mc:'ماستر كارد',zain:'زين كاش'};
+function navHTML(active){
+  return '<div class="sc-nav">'+NAV.map(n=>`<div class="${active===n[0]?'on':''}" data-nav="${n[0]}"><i>${I(n[1])}</i>${n[2]}</div>`).join('')+'</div>';
+}
+function gridHTML(all){
+  const list=all?SERVICES:SERVICES.slice(0,6);
+  return '<div class="sc-grid">'+list.map((s,i)=>`<div class="it" data-svc="${s.id}">${i===4&&!all?'<span class="soon">جديد</span>':''}<div class="bx">${LOGO}</div><b>${s.short}</b></div>`).join('')+'</div>';
+}
+function title(t,back){return `<div class="sc-title"><i data-back="${back}">›</i>${t}</div>`}
+function svcHead(s){return `<div class="card svc-head"><div class="r"><div class="lg">${LOGO}</div><b>${s.name}</b></div><p>خدمة إلكترونية من مؤسسة الشهداء – ${s.dept} – ${total(s)>0?'أجر الخدمة '+fmtN(total(s))+' د.ع (يُدفع مرة واحدة عند التقديم ولا يُستوفى عند الرفض)':'خدمة مجانية'}. تُعالج المعاملة خلال ${s.stages.length-1} مراحل مع إشعار فوري عند كل مرحلة.</p></div>`}
+function stepsHTML(n){
+  const L=['المعلومات الأساسية','المرفقات المطلوبة','المراجعة والدفع','التأكيد'];
+  return `<div class="card stp">${L.map((l,i)=>`<div class="${i<n?'done':(i===n?'cur':'')}"><i>${i<n?'✓':i+1}</i>${l}</div>`).join('')}</div>`;
+}
+function sumHTML(s,btn){
+  const free=total(s)===0;
+  return `<div class="card sum"><h5>ملخص المعاملة</h5><div class="r"><span>أجر الخدمة الإلكترونية</span><b>${free?'0':fmtN(s.fee)} دينار</b></div><div class="r"><span>منها حصة المؤسسة (20%)</span><b>${fmtN(foundOf(s.fee))} دينار</b></div><div class="r t ${free?'free':''}"><span>المبلغ المطلوب</span><b>${free?'خدمة مجانية ✓':fmtN(total(s))+' دينار'}</b></div>${btn||''}</div>`;
+}
+function pillFor(r){const s=svcOf(r.svc);return isDone(r)?`<em class="ok">${s.stages[r.stage]}</em>`:`<em>${s.stages[r.stage]}</em>`}
+function rqHead(s,r,stages){
+  return `<div class="card rq-head"><div class="t"><div><b>${s.name}</b><small>${r?r.id+' · ':''}${today()}/2026 · ${r?r.ts:now()}</small></div>${r?pillFor(r):'<em>مرحلة التقديم والدفع</em>'}</div>${stages||''}</div>`;
+}
+function stgCards(s,r){
+  const done=isDone(r);
+  return `<div class="stgs">${s.stages.map((st,i)=>{
+    const cls=i<r.stage?'done':(i===r.stage?(done?'cur fin':'cur'):'');
+    return `<div class="${cls}"><i>${i<r.stage||(done&&i===r.stage)?'✓':''}</i>${st}</div>`}).join('')}</div>`;
+}
+function kvHTML(s,r){
+  const d=r?r.data:S.data;
+  return `<div class="card kvl">${fieldsOf(s).map(f=>`<div class="r"><span>${f.l}</span><b>${esc((d&&d[f.k])??(f.t==='sel'?f.o[0]:f.v))}</b></div>`).join('')}<div class="r"><span>المرفقات</span><b>${s.docs.length} ملفات ✓</b></div></div>`;
+}
+function render(){
+  const v=S.view; let h=''; let nav=S.tab;
+  const top=`<div class="sc-top"><div class="hi"><small>${new Date().toLocaleDateString('ar-IQ',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}</small>أهلاً بك 👋</div><div class="ico"><i class="${S.reqs.some(r=>!r.seed)?'dot':''}" data-nav="reqs">${I('bell')}</i><i class="logo">${LOGO}</i></div></div>`;
+  if(v==='home'){
+    h=top+`<div class="sc-search">${I('search')} ابحث عن خدمة...</div><div class="scroll" style="top:140px"><div class="sc-h">خدمات مؤسسة الشهداء <span data-nav="services">عرض الكل ‹</span></div>${gridHTML()}
+      ${S.reqs.filter(r=>!r.seed).slice(0,1).map(r=>`<div class="sc-h">آخر معاملاتك</div><div class="req-card" data-req="${r.id}"><i>${LOGO}</i><div><b>${svcOf(r.svc).name}</b><span>${r.id}</span></div>${pillFor(r)}</div>`).join('')}
+      <div style="height:16px"></div></div>`;
+  } else if(v==='services'){
+    h=title('خدمات مؤسسة الشهداء','home')+`<div class="scroll" style="top:84px"><div class="sc-search" style="margin-top:0">${I('search')} ابحث عن خدمة...</div>${gridHTML(true)}</div>`;
+  } else if(v==='news'){
+    h=title('أخبار المؤسسة','home')+`<div class="scroll" style="top:84px">
+      <div class="news"><div class="img"></div><div><b>إطلاق رواتب ذوي الشهداء لشهر آذار على بطاقات الماستر كارد</b><span>اليوم · قسم الرواتب</span></div></div>
+      <div class="news"><div class="img b"></div><div><b>فتح باب التقديم على منح الزواج والمنح الدراسية إلكترونياً</b><span>أمس · قسم المنح</span></div></div>
+      <div class="news"><div class="img c"></div><div><b>بدء المرحلة التجريبية لأرشفة ملفات الشهداء في فرع الكرخ</b><span>قبل 3 أيام · المقر العام</span></div></div></div>`;
+  } else if(v==='reqs'){
+    const mine=S.reqs.filter(r=>!r.seed);
+    h=title('معاملاتي','home')+`<div class="scroll" style="top:84px">`+(mine.length?mine.map(r=>`<div class="req-card" data-req="${r.id}"><i>${LOGO}</i><div><b>${svcOf(r.svc).name}</b><span>${r.id} · ${today()} ${r.ts}</span></div>${pillFor(r)}</div>`).join(''):`<div class="empty"><i>📭</i>لا توجد معاملات بعد<br>اختر خدمة من الرئيسية وقدّم معاملتك الأولى</div>`)+'</div>';
+  } else if(v==='me'){
+    h=title('حسابي','home')+`<div class="scroll" style="top:84px"><div class="prof"><div class="av">👤</div><b>حيدر كاظم جواد حسين</b><span>ابن الشهيد · موثّق عبر OTP وربط IDMS ✓</span>
+      <div class="row" style="margin-top:10px"><span>رقم ملف الشهيد</span><b>MF-BG-2008-04418</b></div><div class="row"><span>الهاتف</span><b>0770 •••• 567</b></div><div class="row"><span>الفرع</span><b>بغداد – الكرخ</b></div><div class="row"><span>اللغة</span><b>العربية</b></div></div>
+      <div class="sc-btn ghost" data-svc="update">تحديث بياناتي</div></div>`;
+  } else if(v==='form'){
+    const s=svcOf(S.svc); nav=null;
+    if(S.step===0){
+      h=title('تقديم معاملة','home')+`<div class="scroll" style="top:84px">`+svcHead(s)+stepsHTML(0)+`<div class="card fcard">`+fieldsOf(s).map(f=>{
+        const nw=(S.extras[s.id]||[]).includes(f.k)?' new':'';
+        if(f.t==='sel') return `<div class="fld${nw}"><label class="req">${f.l}</label><select data-f="${f.k}">${f.o.map(o=>`<option ${S.data[f.k]===o?'selected':''}>${o}</option>`).join('')}</select></div>`;
+        return `<div class="fld${nw}"><label class="req">${f.l}</label><input data-f="${f.k}" value="${esc(S.data[f.k]??f.v)}" placeholder="أدخل ${f.l}"></div>`;
+      }).join('')+`</div><div class="sc-btn" data-act="next">التالي</div><div style="height:12px"></div></div>`;
+    } else if(S.step===1){
+      h=title('تقديم معاملة','home')+`<div class="scroll" style="top:84px">`+svcHead(s)+stepsHTML(1)+`<div class="card fcard"><div class="fld"><label>المستندات المطلوبة — اضغط لرفع صورة (محاكاة)</label></div>`+
+        s.docs.map((d,i)=>`<div class="fld"><div class="up ${S.docs[i]?'done':''}" data-doc="${i}">${d}<span>${S.docs[i]?'✓ تم الرفع':'📎 رفع'}</span></div></div>`).join('')+
+        `<div class="hint" style="margin:0 0 12px">تُجلب بيانات المستفيد آلياً من الملف الموحّد ويُتحقق من الهوية عبر ربط IDMS.</div></div>
+        <div class="sc-btn ${Object.keys(S.docs).length<s.docs.length?'dis':''}" data-act="next">التالي</div><div class="sc-btn ghost" data-act="back">رجوع</div><div style="height:12px"></div></div>`;
+    } else {
+      const payBtn=total(s)>0?`<div class="pay">${[['qi','💳',PM.qi],['mc','🌐',PM.mc],['zain','📱',PM.zain]].map(p=>`<div class="${S.pay===p[0]?'on':''}" data-pay="${p[0]}"><i>${p[1]}</i>${p[2]}</div>`).join('')}</div><div class="sc-btn ind" data-act="pay">دفع أجر الخدمة وتقديم المعاملة</div><div class="sc-btn ghost" style="margin:8px 0 0" data-act="back">رجوع</div>`:`<div class="sc-btn ind" data-act="pay">تقديم المعاملة</div><div class="sc-btn ghost" style="margin:8px 0 0" data-act="back">رجوع</div>`;
+      h=title('مراجعة المعاملة','home')+`<div class="scroll" style="top:84px">`+stepsHTML(2)+rqHead(s,null,`<div class="stgs"><div class="cur"><i></i>مرحلة التقديم والدفع</div><div><i></i>${s.stages[2]||s.stages[1]}</div><div><i></i>المعاملة مكتملة</div></div>`)+sumHTML(s,payBtn)+`<div class="sc-h" style="font-size:12px">بيانات المعاملة</div>`+kvHTML(s)+`<div style="height:12px"></div></div>`;
+    }
+  } else if(v==='paying'){
+    nav=null; const s=svcOf(S.svc);
+    h=title('جارٍ المعالجة','')+`<div class="paying"><div class="spin"></div><b>${total(s)>0?'جارٍ تأكيد الدفع مع بوابة الدفع…':'جارٍ تسجيل المعاملة والتحقق الآلي…'}</b><br><span style="color:#9ca3af">لا تغلق التطبيق</span></div>`;
+  } else if(v==='success'){
+    const r=S.curReq, s=svcOf(r.svc); nav=null;
+    h=title('تم التقديم بنجاح','home')+`<div class="scroll" style="top:84px">`+stepsHTML(3)+`<div class="card rcpt"><div class="ok">✓</div><b>تم استلام معاملتك</b><span style="color:#9ca3af;font-size:9.5px">${s.name}</span><div class="amt">${r.paid>0?fmtN(r.paid)+' دينار':'خدمة مجانية'}</div>
+      <div class="row"><span>رقم المعاملة</span><b>${r.id}</b></div><div class="row"><span>التاريخ</span><b>${today()} · ${r.ts}</b></div>${r.paid>0?`<div class="row"><span>أجر الخدمة</span><b>${fmtN(s.fee)} دينار</b></div><div class="row"><span>منها حصة المؤسسة (20%)</span><b>${fmtN(foundOf(s.fee))} دينار</b></div><div class="row"><span>وسيلة الدفع</span><b>${PM[r.pm]}</b></div><div class="row"><span>رقم الوصل</span><b>RC-${r.id.slice(-5)}-${Math.floor(Math.random()*900+100)}</b></div>`:''}
+      <div class="qr"></div><span style="font-size:8.5px;color:#9ca3af">وصل إلكتروني معتمد · يمكن التحقق منه عبر QR</span></div>
+      <div class="sc-btn ind" data-req="${r.id}">متابعة المعاملة</div>${r.paid>0?'<div class="sc-btn ghost">تحميل الوصل</div>':''}<div class="sc-btn ghost" data-nav="home">الرئيسية</div><div style="height:12px"></div></div>`;
+  } else if(v==='track'){
+    const r=S.curReq, s=svcOf(r.svc); nav='reqs';
+    h=title('تفاصيل المعاملة','reqs')+`<div class="scroll" style="top:84px">${rqHead(s,r,stgCards(s,r))}
+      ${isDone(r)?`<div class="hint" style="margin:0 12px 10px;background:#f7eef0;border-color:#e0bfc4;color:#6e1423">🎉 اكتملت معاملتك. ${r.svc==='cert'?'يمكنك تنزيل وثيقة التأييد بصيغة PDF برمز QR.':(/الصرف/.test(s.stages[r.stage])?'سيظهر المبلغ على بطاقة الماستر كارد خلال 24 ساعة.':'ستصلك التفاصيل عبر الإشعارات.')}</div>`:''}
+      <div class="sc-h" style="font-size:12px">بيانات المعاملة</div>${kvHTML(s,r)}
+      <div class="sc-h" style="font-size:12px">سجل المعاملة</div><div class="card kvl">${r.log.slice().reverse().map(l=>`<div class="r"><span>${l.by}</span><b>${l.m}</b><time>${l.t}</time></div>`).join('')}</div>
+      <div style="height:12px"></div></div>`;
+  }
+  screen.classList.toggle('nonav',!nav);
+  screen.innerHTML=h+(nav?navHTML(nav):'')+`<div class="toast" id="toast"><i>${LOGO}</i><div><b></b><span></span></div></div>`;
+}
+let toastT;
+function toast(t,s){
+  const el=$('#toast'); if(!el) return;
+  $('b',el).textContent=t; $('span',el).textContent=s||'مؤسسة الشهداء';
+  el.classList.add('show'); clearTimeout(toastT); toastT=setTimeout(()=>el.classList.remove('show'),3200);
+}
+function go(view,tab){S.view=view; if(tab!==undefined) S.tab=tab; render();}
+screen.addEventListener('click',e=>{
+  const t=e.target.closest('[data-nav],[data-svc],[data-back],[data-act],[data-doc],[data-pay],[data-req]');
+  if(!t) return;
+  if(t.dataset.nav){go(t.dataset.nav,t.dataset.nav);return;}
+  if(t.dataset.svc){S.svc=t.dataset.svc;S.step=0;S.data={};S.docs={};S.pay='qi';go('form');return;}
+  if(t.dataset.back!==undefined){if(t.dataset.back) go(t.dataset.back,t.dataset.back==='reqs'?'reqs':'home');return;}
+  if(t.dataset.doc){S.docs[t.dataset.doc]=1;render();return;}
+  if(t.dataset.pay){S.pay=t.dataset.pay;render();return;}
+  if(t.dataset.req){S.curReq=S.reqs.find(r=>r.id===t.dataset.req);go('track','reqs');return;}
+  if(t.dataset.act==='next'){S.step++;render();return;}
+  if(t.dataset.act==='back'){S.step--;render();return;}
+  if(t.dataset.act==='pay'){submit();return;}
+});
+screen.addEventListener('input',e=>{if(e.target.dataset.f) S.data[e.target.dataset.f]=e.target.value;});
+screen.addEventListener('change',e=>{if(e.target.dataset.f) S.data[e.target.dataset.f]=e.target.value;});
+
+function submit(){
+  const s=svcOf(S.svc);
+  go('paying');
+  setTimeout(()=>{
+    seq++;
+    // "تحقق آلي" / "تأكيد" stages complete automatically at submission
+    const auto=/تحقق|تأكيد/.test(s.stages[1]);
+    const brF=s.fields.find(f=>f.k==='br');
+    const r={id:'MF-2026-00'+seq,svc:s.id,stage:auto?2:1,ts:now(),name:S.data[s.fields[0].k]??s.fields[0].v,paid:total(s),pm:S.pay,seed:false,data:Object.assign({},S.data),
+      br:brF?(S.data.br||brF.o[0]):BR[0],
+      log:[{t:now(),m:'استلام الطلب',by:'تطبيق SuperQi'}]};
+    if(total(s)>0) r.log.push({t:now(),m:'تأكيد الدفع · '+fmtN(total(s))+' د.ع · '+PM[S.pay]+' · حصة المؤسسة '+fmtN(foundOf(total(s)))+' د.ع',by:'بوابة الدفع'});
+    r.log.push({t:now(),m:auto?s.stages[1]+' ✓':'إحالة إلى: '+s.stages[1],by:'النظام'});
+    S.reqs.unshift(r); S.curReq=r;
+    S.kpi.today++; S.kpi.fees+=s.fee; S.kpi.pending++;
+    S.adminSel=r.id; S.newId=r.id; S.adminTab='dash';
+    go('success'); renderAdmin(true); syncErp();
+    setTimeout(()=>toast('تم استلام معاملتك '+r.id,'سيتم إشعارك عند كل مرحلة'),500);
+  },1600);
+}
+
+/* ================= ADMIN ================= */
+const dash=$('#dash');
+function stagePill(r){const s=svcOf(r.svc);const st=s.stages[r.stage];return isDone(r)?`<span class="pill g">${st}</span>`:(r.stage<=1?`<span class="pill b">${st}</span>`:`<span class="pill y">${st}</span>`)}
+function chartSVG(){
+  const W=320,H=110,pts=[18,26,22,38,30,46,40,58,44,62,55,70],pts2=[8,12,10,20,16,24,20,30,26,34,30,40];
+  const path=(a,c)=>{const n=a.length;let d='';a.forEach((v,i)=>{const x=i*(W/(n-1)),y=H-8-v;if(!i)d=`M${x},${y}`;else{const px=(i-1)*(W/(n-1)),py=H-8-a[i-1],cx=(px+x)/2;d+=` C${cx},${py} ${cx},${y} ${x},${y}`}});return `<path d="${d}" fill="none" stroke="${c}" stroke-width="2.2"/><path d="${d} L${W},${H} L0,${H}Z" fill="${c}" opacity=".12"/>`};
+  const grid=[0,1,2,3].map(i=>`<line x1="0" x2="${W}" y1="${10+i*28}" y2="${10+i*28}" stroke="#eef0f3"/>`).join('');
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${grid}${path(pts,'#8b5cf6')}${path(pts2,'#8f2234')}</svg>`;
+}
+const DIRS=[['فرع بغداد – الكرخ',42,'#8f2234'],['فرع بغداد – الرصافة',31,'#8b5cf6'],['فرع البصرة',18,'#06b6d4'],['فرع النجف',14,'#b8902e'],['فرع الموصل',12,'#f59e0b'],['فرع ذي قار',9,'#6e1423']];
+function fpag(n,per){return `<div class="fpag"><span>عرض 1 إلى ${Math.min(n,per)} من ${n} نتيجة</span><div style="display:flex;gap:8px;align-items:center"><span>لكل صفحة</span><span class="fsel">${per}</span><div class="pgs"><span>‹</span><span class="on">1</span>${n>per?'<span>2</span>':''}<span>›</span></div></div></div>`}
+function renderAdmin(bump){
+  const k=S.kpi; let body='';
+  const tabs=`<div class="tabs">${[['dash','chart','الإحصائيات'],['detail','doc','المعاملات'],['builder','gear','مراحل سير العمل']].map(t=>`<div class="${S.adminTab===t[0]?'on':''}" data-tab="${t[0]}">${I(t[1])}${t[2]}</div>`).join('')}</div>`;
+  const head=`<div class="dh"><span style="font-size:15px;color:#4b5563">≡</span><img src="iraq_emblem.png" alt=""><div><b>مؤسسة الشهداء</b><small>لوحة الإدارة · منصة تمكين</small></div><div class="q">${I('search')} بحث</div><div class="usr"><span class="bell">${I('bell')}<em>${S.reqs.filter(r=>!r.seed).length||3}</em></span>مدير النظام<i>م</i></div></div>`;
+  const fs=Math.round(k.fees*FSHARE),cs=k.fees-fs;
+  if(S.adminTab==='dash'){
+    body=`<div class="pt">الإحصائيات<span class="fsel">الكل</span></div><div class="kpis">
+      <div class="kpi ${bump?'bump':''}" style="--k:#8b5cf6"><div><span>المعاملات اليوم</span><b>${fmtN(k.today)}</b><small>قيد التدقيق: ${fmtN(k.pending)} | منجزة: ${fmtN(k.done)}</small></div><i>${I("inbox")}</i></div>
+      <div class="kpi ${bump?'bump':''}" style="--k:#f59e0b"><div><span>الأجور المستوفاة اليوم</span><b>${fmtN(k.fees)} د.ع</b><small>${fmtN(S.reqs.filter(r=>r.paid).length+Math.round(k.today*.7))} معاملة مدفوعة · الباقي مجاني</small></div><i>${I("receipt")}</i></div>
+      <div class="kpi ${bump?'bump':''}" style="--k:#8f2234"><div><span>حصة المؤسسة (20%)</span><b>${fmtN(fs)} د.ع</b><small>حصة الشركة (80%): ${fmtN(cs)} د.ع | هذا الشهر: ${fmtN(fs*23)} د.ع</small></div><i>${I("coins")}</i></div>
+      <div class="kpi" style="--k:#06b6d4"><div><span>الملفات المؤرشفة المصادق عليها</span><b>${fmtN(k.arch)}</b><small>من 200,000 في الشريحة الأولى | اليوم: +1,240 ملفاً</small></div><i>${I("archive")}</i></div></div>
+      <div class="fchart"><div class="fc"><div class="fh"><b>الزيارات والمعاملات اليومية</b><span class="fsel">الكل</span></div><div class="fb" style="padding:8px 10px 4px">${chartSVG()}<div class="leg"><span style="--k:#8b5cf6">الزيارات</span><span style="--k:#8f2234">المعاملات</span></div></div></div>
+      <div class="fc"><div class="fh"><b>المعاملات حسب الفرع</b><span class="fsel">اليوم</span></div><div class="fb dirs" style="padding:4px 14px">${DIRS.map(d=>`<div style="--k:${d[2]}"><div class="r"><b>${d[0]}</b><em>${d[1]}</em></div><div class="pb"><i style="width:${d[1]*2.2}%"></i></div></div>`).join('')}</div></div></div>
+      <div class="fc"><div class="fh"><b>المعاملات<small>آخر المعاملات الواردة من تطبيق SuperQi</small></b><div style="display:flex;gap:6px"><span class="fsrch">${I('search')} بحث</span><span class="fsel">الأعمدة</span></div></div>
+      <div class="tbl-wrap"><table class="tbl"><tr><th>#</th><th>رقم المعاملة</th><th>الخدمة</th><th>المستفيد</th><th>أجر الخدمة</th><th>حصة المؤسسة</th><th>المرحلة الحالية</th><th>الوقت</th></tr>`+
+      S.reqs.map((r,i)=>`<tr class="row ${S.adminSel===r.id?'sel':''} ${S.newId===r.id?'new':''}" data-row="${r.id}"><td style="color:var(--mt)">${i+1}</td><td><b>${r.id}</b>${S.newId===r.id?'<span class="badge-new">جديد</span>':''}</td><td><b>${svcOf(r.svc).short}</b><span class="sub">${svcOf(r.svc).dept}</span></td><td>${esc(r.name)}<span class="sub">${esc(r.br||BR[0])}</span></td><td>${r.paid?fmtN(r.paid)+' د.ع':'<span class="pill g">مجاني</span>'}</td><td>${r.paid?'<b>'+fmtN(foundOf(r.paid))+' د.ع</b>':'—'}</td><td>${stagePill(r)}</td><td style="direction:ltr;text-align:right">${r.ts}</td></tr>`).join('')+
+      `</table></div>${fpag(S.reqs.length+7,10)}</div>`;
+  } else if(S.adminTab==='detail'){
+    const r=S.reqs.find(x=>x.id===S.adminSel)||S.reqs[0]; const s=svcOf(r.svc); S.adminSel=r.id;
+    const done=isDone(r);
+    body=`<div class="rhead"><div class="id">${I('copy')} ${r.id} ${stagePill(r)}</div><div class="acts">${done?`<button class="dbtn dis">✓ مكتمل</button>`:`<button class="dbtn" data-modal="${r.id}">${I('check')} اعتماد / نقل للمرحلة التالية</button>`}<button class="dbtn ghost">الإجراءات ⋮</button><button class="dbtn ghost" data-tab="dash">المعاملة التالية ‹</button></div></div>
+      <div class="fc"><div class="fb pf"><div><span>${I('phone')}مصدر المعاملة</span><b>تطبيق SuperQi · OTP ✓</b></div><div><span>${I('clock')}تاريخ التقديم</span><b>${today()}/2026 · ${r.ts}</b></div><div><span>${I('doc')}الخدمة</span><b>${s.name}</b></div><div><span>${I('building')}الفرع</span><b>${esc(r.br||BR[0])}</b></div><div><span>${I('user')}المستفيد</span><b>${esc(r.name)}</b></div></div></div>
+      <div class="fc"><div class="fh"><b>رحلة المعاملة<small>${s.stages.length} مراحل · المرحلة الحالية: ${s.stages[r.stage]}</small></b></div><div class="fb"><div class="stepr">${s.stages.map((st,i)=>{const c=i<r.stage||(done&&i===r.stage)?'done':(i===r.stage?'cur':'');return `<div class="${c}"><i class="${c==='cur'?'w':''}">${c==='done'?'✓':(c==='cur'?'●':'')}</i>${st}<small>${c?today()+'/2026 '+(r.log[i]?r.log[i].t:r.ts):'—'}</small></div>`}).join('')}</div></div></div>
+      <div class="fin" style="margin-bottom:12px"><div style="--k:#374151"><span>أجر الخدمة</span><b>${fmtN(r.paid)} د.ع</b><small>${r.paid?'مدفوع عند التقديم · '+PM[r.pm||'qi']+' ✓':'خدمة مجانية'}</small></div><div style="--k:#8f2234"><span>حصة المؤسسة (20%)</span><b>${fmtN(foundOf(r.paid))} د.ع</b><small>تُقيَّد تلقائياً لحساب المؤسسة</small></div><div style="--k:#b8902e"><span>حصة الشركة (80%)</span><b>${fmtN(coOf(r.paid))} د.ع</b><small>تغطي التشغيل والدعم والتطوير</small></div></div>
+      <div class="det"><div class="fc" style="margin:0"><div class="fh"><b>بيانات المعاملة</b></div><div class="fb kvl" style="padding:2px 14px">${fieldsOf(s).map(f=>`<div class="r"><span>${f.l}</span><b>${esc((r.data&&r.data[f.k])??(f.t==='sel'?f.o[0]:f.v))}</b></div>`).join('')}</div><div class="fb" style="padding-top:0"><div class="att">${s.docs.map(d=>`<span>📎 ${d}</span>`).join('')}</div></div></div>
+      <div class="fc" style="margin:0"><div class="fh"><b>سجل التدقيق</b><span class="fsel">الكل</span></div><div class="fb alog" style="padding:4px 14px">${r.log.slice().reverse().map(l=>`<div><time>${l.t}</time><span class="pill b">${l.m}</span><span class="by">${l.by}</span></div>`).join('')}</div></div></div>`+
+      (S.modal?`<div class="modal" data-mclose><div class="mb"><div class="mh">نقل المعاملة إلى المرحلة التالية<i data-mclose>✕</i></div><div class="mc"><div class="pf"><div><span>من</span><b>${s.stages[r.stage]}</b></div><div><span>إلى</span><b>${s.stages[r.stage+1]}</b></div></div><label>ملاحظة (اختياري)</label><textarea placeholder="أدخل ملاحظة للمرحلة التالية…"></textarea><div class="tog on" style="border:0;margin-top:6px"><span>إشعار المستفيد<span class="d">إرسال إشعار فوري عبر تطبيق SuperQi</span></span><span class="sw"></span></div></div><div class="mf"><button class="dbtn" data-adv="${r.id}">تأكيد الانتقال</button><button class="dbtn ghost" data-mclose>إلغاء</button></div></div></div>`:'');
+  } else {
+    const s=svcOf(S.builderSvc); const ex=S.extras[s.id]||[];
+    const typ=i=>i===0?'<span class="pill b">أولية</span>':(i===s.stages.length-1?'<span class="pill g">نهائية</span>':(/لجنة/.test(s.stages[i])?'<span class="pill y">لجنة</span>':'<span class="pill" style="background:#f3f4f6;color:#374151">عادية</span>'));
+    body=`<div class="pt"><div>مراحل سير العمل<small>${s.name}</small></div><div style="display:flex;gap:6px;align-items:center"><select class="sel-svc" style="width:auto" data-bsvc>${SERVICES.map(x=>`<option value="${x.id}" ${x.id===s.id?'selected':''}>${x.name}</option>`).join('')}</select><button class="dbtn">＋ إضافة مرحلة</button></div></div>
+      <div class="fc"><div class="fh"><span class="fsrch">${I('search')} بحث</span><div style="display:flex;gap:6px"><span class="fsel">تصفية</span><span class="fsel">الأعمدة</span></div></div>
+      <div class="tbl-wrap"><table class="tbl"><tr><th>#</th><th>اسم المرحلة</th><th>النوع</th><th>الأجر</th><th>الأدوار</th><th>الانتقالات</th><th>المعاملات</th></tr>${s.stages.map((st,i)=>`<tr><td style="color:var(--mt)">${i+1}</td><td><b>${st}</b><span class="sub">${i===0?'استلام المعاملة من تطبيق SuperQi ودفع أجر الخدمة والتحقق عبر IDMS':(i===s.stages.length-1?'إغلاق المعاملة وإشعار المستفيد بالنتيجة وحفظها في الملف الموحّد':'مراجعة وتدقيق من قبل الموظف المختص في الفرع')}</span></td><td>${typ(i)}</td><td>${i===0&&total(s)>0?fmtN(total(s))+' د.ع':'—'}</td><td><span class="pill" style="background:#f3f4f6;color:#374151">${i===0?'beneficiary':(i===s.stages.length-1?'super_admin':'reviewer')}</span></td><td>${i<s.stages.length-1?1:0}</td><td>${S.reqs.filter(r=>r.svc===s.id&&r.stage===i).length}</td></tr>`).join('')}</table></div>${fpag(s.stages.length,10)}</div>
+      <div class="det"><div class="fc" style="margin:0"><div class="fh"><b>حقول النموذج<small>النموذج كما يراه المستفيد في التطبيق</small></b><button class="dbtn" style="padding:5px 10px">＋ إضافة حقل</button></div><div class="tbl-wrap"><table class="tbl" style="min-width:0"><tr><th>الحقل</th><th>النوع</th><th>إلزامي</th></tr>${fieldsOf(s).map(f=>`<tr ${ex.includes(f.k)?'class="new"':''}><td><b>${f.l}</b></td><td>${f.t==='sel'?'قائمة اختيار':'نص'}</td><td><span class="pill g">نعم</span></td></tr>`).join('')}${s.docs.map(d=>`<tr><td><b>${d}</b></td><td>مرفق</td><td><span class="pill g">نعم</span></td></tr>`).join('')}${total(s)>0?`<tr><td><b>خطوة الدفع</b></td><td>أجر خدمة · ${fmtN(total(s))} د.ع (${fmtN(foundOf(total(s)))} للمؤسسة)</td><td><span class="pill g">نعم</span></td></tr>`:'<tr><td><b>الأجر</b></td><td>خدمة مجانية</td><td>—</td></tr>'}</table></div></div>
+      <div class="fc" style="margin:0"><div class="fh"><b>حقول إضافية<small>فعّلها وشاهدها فوراً في التطبيق</small></b></div><div class="fb" style="padding-top:2px">${EXTRA_FIELDS.map(f=>`<div class="tog ${ex.includes(f.k)?'on':''}" data-tog="${f.k}"><span>${f.l}<span class="d">يظهر كحقل إلزامي في نموذج الخدمة</span></span><span class="sw"></span></div>`).join('')}
+      <div class="hint">كل تغيير هنا ينعكس فوراً على نموذج الخدمة في تطبيق المستفيد — بدون إصدار نسخة جديدة وبدون برمجة. الخدمات الجديدة تُبنى بطلب من المؤسسة دون كلفة.</div>
+      <button class="dbtn" style="margin-top:10px;width:100%;justify-content:center" data-open="${s.id}">فتح هذه الخدمة في التطبيق</button></div></div></div>`;
+  }
+  dash.innerHTML=head+tabs+body;
+  if(bump) setTimeout(()=>dash.querySelectorAll('.kpi.bump').forEach(x=>x.classList.remove('bump')),600);
+  if(S.newId) setTimeout(()=>{S.newId=null},3000);
+}
+dash.addEventListener('click',e=>{
+  const t=e.target.closest('[data-tab],[data-row],[data-adv],[data-tog],[data-open],[data-modal],[data-mclose]');
+  if(!t) return;
+  if(t.dataset.mclose!==undefined){if(t.classList.contains('modal')&&e.target!==t) return;S.modal=null;renderAdmin();return;}
+  if(t.dataset.modal){S.modal=t.dataset.modal;renderAdmin();return;}
+  if(t.dataset.tab){S.adminTab=t.dataset.tab;S.modal=null;renderAdmin();return;}
+  if(t.dataset.row){S.adminSel=t.dataset.row;S.adminTab='detail';S.newId=null;renderAdmin();return;}
+  if(t.dataset.adv){S.modal=null;advance(t.dataset.adv);return;}
+  if(t.dataset.tog){const ex=S.extras[S.builderSvc]=S.extras[S.builderSvc]||[];const i=ex.indexOf(t.dataset.tog);i>=0?ex.splice(i,1):ex.push(t.dataset.tog);renderAdmin();
+    if(S.view==='form'&&S.svc===S.builderSvc){render();} else if(i<0){toast('تم تحديث نموذج '+svcOf(S.builderSvc).short,'حقل جديد: '+EXTRA_FIELDS.find(f=>f.k===t.dataset.tog).l);} return;}
+  if(t.dataset.open){S.svc=t.dataset.open;S.step=0;S.data={};S.docs={};go('form');document.getElementById('live').scrollIntoView({behavior:'smooth',block:'center'});return;}
+});
+dash.addEventListener('change',e=>{if(e.target.dataset.bsvc!==undefined){S.builderSvc=e.target.value;renderAdmin();}});
+function advance(id){
+  const r=S.reqs.find(x=>x.id===id); const s=svcOf(r.svc);
+  if(isDone(r)) return;
+  r.stage++; const st=s.stages[r.stage];
+  r.log.push({t:now(),m:(isDone(r)?'إنجاز: ':'اعتماد ونقل إلى: ')+st,by:'م. مدير الفرع'});
+  if(isDone(r)){S.kpi.done++;S.kpi.pending=Math.max(0,S.kpi.pending-1);}
+  renderAdmin(isDone(r)); syncErp();
+  if(!r.seed){
+    if(S.view==='track'&&S.curReq&&S.curReq.id===r.id) render();
+    else if(S.view==='reqs'||S.view==='home') render();
+    toast(isDone(r)?'🎉 اكتملت معاملتك '+r.id:'تحديث على معاملتك '+r.id, isDone(r)?st:'انتقلت المعاملة إلى مرحلة: '+st);
+  }
+}
+$('#resetBtn').addEventListener('click',()=>{initState();render();renderAdmin();A.sel=null;syncErp();});
+
+/* ================= CALCULATORS ================= */
+const prev={};
+function animNum(id,to,suffix){
+  const el=$('#'+id); if(!el) return;
+  const from=prev[id]||0,t0=performance.now(),d=700; prev[id]=to;
+  const paint=v=>{el.innerHTML=fmtN(v)+(suffix?` <small>${suffix}</small>`:'')};
+  if(document.hidden||isStatic){paint(to);return;}
+  const step=()=>{if(prev[id]!==to)return;const p=Math.min(1,(performance.now()-t0)/d),e=1-Math.pow(1-p,3);paint(from+(to-from)*e);if(p<1)setTimeout(step,16);};
+  step();
+}
+function bindPair(k,fn,mult){
+  const n=$('#n'+k),r=$('#r'+k); if(!n||!r) return;
+  const sync=v=>{v=Math.max(+r.min,Math.min(+r.max*(mult||1),+v||0));n.value=v;r.value=Math.min(v,+r.max);fn();};
+  n.addEventListener('input',()=>sync(n.value)); r.addEventListener('input',()=>sync(r.value));
+}
+/* (a) archiving */
+const T1=200000,P1=25000,P2=20000;
+const archCost=n=>Math.min(n,T1)*P1+Math.max(0,n-T1)*P2;
+const AW=[.02,.02,.02].concat(Array(12).fill(.92/12)).concat([.02]);
+function calcA(){
+  const N=+$('#nFiles').value, c1=Math.min(N,T1)*P1, c2=Math.max(0,N-T1)*P2, tot=c1+c2;
+  animNum('oArch',tot,CUR()); animNum('oAvg',N?tot/N:0,CUR()+(LANG==='en'?' / file':' / ملف')); animNum('oT1',c1,CUR()); animNum('oT2',c2,CUR());
+  const bars=$('#bars2'); if(!bars) return;
+  if(!bars.children.length){bars.innerHTML=AW.map((_,i)=>`<div class="${i<3?'p1':(i===15?'p3':'h')}"></div>`).join('');$('#mths2').innerHTML=AW.map((_,i)=>`<span>${i+1}</span>`).join('');}
+  const max=Math.max(...AW)*tot||1;
+  [...bars.children].forEach((b,i)=>{const v=tot*AW[i];b.style.height=(v/max*100)+'%';b.dataset.v=fmtN(v)+' '+CUR();});
+}
+bindPair('Files',calcA,2);
+/* (b) e-services */
+const FEES=[4000,3500,3000], YRS=[2,3,5];
+let Y=0;
+const RAMP=[.12,.22,.35,.5,.68,.85,1,1,1,1,1,1];
+function calcE(){
+  const N=+$('#nTx').value, F=+$('#nFree').value/100, fee=FEES[Y];
+  const paid=N*(1-F), month=paid*fee, found=month*FSHARE, co=month-found;
+  animNum('oFee',fee,CUR()+' <em>('+fmtN(foundOf(fee))+' / '+fmtN(coOf(fee))+')</em>');
+  animNum('oMonth',month,CUR()); animNum('oFound',found,CUR()); animNum('oFoundY',found*12,CUR()); animNum('oCo',co,CUR()); animNum('oPaid',paid,LANG==='en'?'transactions':'معاملة');
+  const cum=FEES.reduce((a,f,i)=>a+paid*f*FSHARE*12*YRS[i],0);
+  animNum('oCum',cum,CUR());
+  const bars=$('#bars'); if(!bars) return;
+  if(!bars.children.length){bars.innerHTML=RAMP.map(()=>'<div></div>').join('');$('#mths').innerHTML=RAMP.map((_,i)=>`<span>${i+1}</span>`).join('');}
+  const max=found||1;
+  [...bars.children].forEach((b,i)=>{const v=found*RAMP[i];b.style.height=(v/max*100)+'%';b.dataset.v=fmtN(v)+' '+CUR();});
+}
+bindPair('Tx',calcE,2); bindPair('Free',calcE,1);
+$('#ysel').addEventListener('click',e=>{const b=e.target.closest('button[data-y]');if(!b)return;Y=+b.dataset.y;document.querySelectorAll('#ysel button').forEach(x=>x.classList.toggle('on',x===b));calcE();});
+function calc(){calcA();calcE();}
+
+/* ================= SERVICES CATALOGUE ================= */
+const FEE_TAG='أجر 4,000 د.ع · 800 للمؤسسة / 3,200 للشركة';
+const CAT=[
+ ['doc','تأييد شمول / استمرارية','قسم شؤون ذوي الشهداء',['رقم ملف الشهيد','صلة القرابة','الجهة المستفيدة','هوية الأحوال'],'استلام ← تحقق IDMS ← تدقيق الفرع ← وثيقة إلكترونية برمز QR','fee-tag',FEE_TAG],
+ ['gear','تحديث بيانات المستفيد','قسم شؤون ذوي الشهداء',['رقم الملف','الهاتف','العنوان','بطاقة السكن'],'استلام ← تحقق IDMS ← تدقيق ← تحديث الملف الموحّد','fee-tag',FEE_TAG],
+ ['users','طلب منحة زواج','قسم المنح',['عقد الزواج','هوية الطرفين','تأييد الشمول','رقم الملف'],'استلام ← تحقق ← تدقيق الفرع ← لجنة المنح ← الصرف عبر الماستر كارد','fee-tag',FEE_TAG],
+ ['home','طلب منحة سكن / قطعة أرض','قسم المنح',['نوع الطلب','محافظة التخصيص','تعهد بعدم التملك','تأييد الشمول'],'استلام ← تحقق ← تدقيق ← لجنة التخصيص ← قرار التخصيص','fee-tag',FEE_TAG],
+ ['grad','طلب منحة دراسية','قسم المنح',['المرحلة الدراسية','الجامعة / المعهد','تأييد استمرارية','رقم الملف'],'استلام ← تحقق ← تدقيق ← لجنة المنح ← الصرف','fee-tag',FEE_TAG],
+ ['coins','الاستعلام عن المبالغ والرواتب المخصصة','قسم الرواتب',['رقم الملف','OTP','الفترة'],'استلام ← تحقق IDMS ← عرض الكشف فوراً','free','مجانية – بلا أجر'],
+ ['receipt','إصدار / تجديد بطاقة الماستر كارد','قسم الرواتب',['نوع الطلب','هوية الأحوال','صورة شخصية','الهاتف'],'استلام ← تحقق ← تدقيق ← الإصدار من المصرف ← جاهزة للاستلام','fee-tag',FEE_TAG],
+ ['eye','متابعة المعاملة','جميع الأقسام',['رقم المعاملة','رقم الملف'],'استلام ← تحقق ← عرض حالة المعاملة وسجلها','free','مجانية – بلا أجر'],
+ ['megaphone','الشكاوى والملاحظات','مكتب رئيس المؤسسة',['موضوع الشكوى','التفاصيل','مستندات داعمة'],'استلام ← إحالة ← معالجة ← الرد على المستفيد','free','مجانية – بلا أجر'],
+ ['case','طلب سلفة / قرض','الصندوق',['المبلغ','عدد الأقساط','كشف الراتب','تأييد الشمول'],'استلام ← تحقق ← تدقيق ← لجنة الصندوق ← الصرف عبر الماستر كارد','fee-tag',FEE_TAG],
+ ['user','إضافة فرد / تعديل الورثة','قسم شؤون ذوي الشهداء',['نوع التعديل','القسام الشرعي','هوية الفرد','شهادة الولادة / الوفاة'],'استلام ← تحقق ← تدقيق ← لجنة الشمول ← تحديث الملف','fee-tag',FEE_TAG],
+ ['clock','حجز موعد في الفرع','الفرع',['الفرع','اليوم','الوقت'],'استلام ← تأكيد الموعد ← الحضور بلا طابور','free','مجانية – بلا أجر'],
+];
+$('#svcGrid').innerHTML=CAT.map((c,i)=>`<div class="svc reveal d${i%4+1}"><h3><i>${I(c[0])}</i>${c[1]}</h3><div class="dep">${c[2]}</div><div class="ch">${c[3].map(x=>`<span>${x}</span>`).join('')}</div><div class="stg2">${c[4]}</div><div class="${c[5]}">${c[5]==='free'?'✓ ':''}${c[6]}</div></div>`).join('');
+
+/* ================= I18N ================= */
+const I18N={
+ar:{},
+en:{
+ brand:'Foundation of Martyrs',brandSub:'Tamkeen platform – Foundation of Martyrs',
+ 'lh.1':'Republic of Iraq','lh.3':'Digital Transformation & Automation Project – File Archiving and E-Services – Demonstration Model','lh.ex':'Submitted by: Enjaz Information Technology Ltd. – a Qi Group company',
+ 'ord.1':'Part 1','ord.2':'Part 2','ord.3':'Part 3','ord.4':'Part 4','ord.5':'Part 5','ord.6':'Part 6',
+ 'nav.live':'Interactive demo','nav.calc':'Financial model','nav.offer':'Commercial offer','nav.compare':'Before & after','nav.services':'Services','nav.erp':'Automation & archiving',
+ 'hero.eyebrow':'Interactive demonstration model · Foundation of Martyrs – Republic of Iraq',
+ 'hero.h1':'Digital Transformation & Automation Project: archiving the files of martyrs\u2019 families and the wounded, and delivering the Foundation\u2019s services electronically',
+ 'hero.lead':'This model shows how a two-part project proposed by Enjaz Information Technology works: <b>Part 1</b> – archiving the files of martyrs\u2019 families and the wounded at a fixed price per file approved by the Foundation\u2019s committee, including a document management system, process automation and an on-premises data centre that becomes the Foundation\u2019s property; <b>Part 2</b> – electronic services through the SuperQi app and web portal (OTP + IDMS integration), where the beneficiary pays a fixed service fee per completed transaction, split 20% to the Foundation and 80% to the company, at zero cost to the Foundation.',
+ 'hero.btn1':'View the interactive demo','hero.btn2':'Commercial offer (PDF)',
+ 'hero.s1':'IQD per file – fixed for the whole contract','hero.s2':'Foundation share of every transaction fee','hero.s3':'cost to the Foundation to build and run the e-services','hero.s4':'years of renewable partnership',
+ 'live.eyebrow':'Interactive demo','live.h2':'Interactive demo: beneficiary submission and branch approval',
+ 'live.lead':'Everything below actually runs inside the page: the phone is the beneficiary\u2019s interface inside the SuperQi app (OTP login, IDMS verification) and the window is the Foundation\u2019s administration dashboard. Submit a transaction from the phone and the dashboard updates; approve it from the dashboard and the phone is notified.',
+ 'live.g1':'Pick a service in the app','live.g2':'Submit and pay the service fee (IQD 4,000 or free)','live.g3':'Approve it from the branch dashboard and watch the phone',
+ 'live.sync':'Real-time update','live.reset':'↺ Reset demo','live.phoneCap':'Beneficiary app (inside SuperQi)','live.phoneSub':'All services and buttons can be tried',
+ 'live.dashCap':'Foundation & branches administration dashboard','live.dashSub':'Select any transaction in the table to approve it and move it to the next stage',
+ 'calc.eyebrow':'Financial model','calc.h2':'Financial model: archiving calculator and e-services calculator',
+ 'calc.lead':'Two independent calculators per the commercial offer: the first computes the archiving cost at the tiered price per approved file; the second computes the Foundation\u2019s share of e-service fees. Move the sliders and the results update instantly.',
+ 'calc.aT':'File archiving calculator','calc.aS':'Fixed price per file approved by the Foundation\u2019s committee · each file counted once only','calc.aIn':'Number of files (martyrs\u2019 families and the wounded)',
+ 'calc.tier1':'First 200,000 files<b>IQD 25,000 / file</b>','calc.tier2':'Above 200,000 files<b>IQD 20,000 / file</b>',
+ 'calc.aO1':'Total archiving cost (all-inclusive)','calc.aO2':'Average price per file','calc.aO3':'Tier 1 (up to 200,000 × 25,000)','calc.aO4':'Tier 2 (excess × 20,000)',
+ 'calc.aCh':'Implementation timeline – 16 months','calc.aChS':'Months 1–3 pilot in one branch · months 4–15 remaining branches · month 16 final acceptance and handover',
+ 'calc.aNote':'• The price includes archiving, the document management system and unified file with licences, process automation, an <b>on-premises data centre that becomes the Foundation\u2019s property</b>, UPS, an encrypted network linking HQ and branches, scanners and hardware, fitted-out storage rooms, training and handover.<br>• A file is counted only after committee approval; rejected files are returned at no cost; duplicates are merged and counted once.<br>• <b>The Foundation bears no cost beyond the price per file.</b>',
+ 'calc.eT':'E-services calculator','calc.eS':'Fixed fee per completed electronic transaction · 20% Foundation / 80% company · zero cost to the Foundation',
+ 'calc.eIn1':'Monthly transactions','calc.eIn2':'Share of free transactions % (inquiry, tracking, complaints…)','calc.eIn3':'Partnership period (fee steps down)',
+ 'calc.y1':'Years 1–2','calc.y2':'Years 3–5','calc.y3':'Years 6–10',
+ 'calc.eO1':'Fee per transaction (Foundation / company)','calc.eO2':'Monthly fees collected from beneficiaries','calc.eO3':'Foundation\u2019s monthly share (20%)','calc.eO4':'Foundation\u2019s annual share – transferred monthly with a detailed statement','calc.eO5':'Company\u2019s monthly share (80%) – covers operation, development and support','calc.eO6':'Paid transactions per month (excluding free ones)',
+ 'calc.eCh':'Foundation\u2019s monthly share during year one','calc.eChS':'Gradual rollout curve: services launch between months 4 and 8 and reach full capacity afterwards',
+ 'calc.cum':'Total Foundation share over 10 years','calc.cumS':'With the step-down schedule: IQD 800, then 700, then 600 per transaction',
+ 'calc.eNote':'• The fee is paid electronically on submission; <b>no fee on rejected transactions</b> (refunded).<br>• The Foundation\u2019s share is transferred monthly with a detailed statement, and a live dashboard shows transactions, fees and shares.<br>• The Foundation may designate free transactions for certain categories.<br>• Build and operations cost to the Foundation is <b>zero</b>.',
+ 'offer.eyebrow':'Commercial offer','offer.h2':'Commercial offer: prices, what they include, timeline and commitments',
+ 'offer.lead':'Summary of the offer submitted by Enjaz Information Technology Ltd. to the Foundation of Martyrs. Two separate parts: the first at a fixed price per file, the second at a fee per completed electronic transaction with no cost to the Foundation. (Tables shown in Arabic.)',
+ 'offer.aT':'Part 1: archiving the files of martyrs\u2019 families and the wounded','offer.aS':'Inventory, receipt, scanning, indexing, verification, linking to the beneficiary\u2019s unified file and return of originals.',
+ 'offer.inc':'What the price per file includes','offer.hl':'The Foundation bears no additional cost beyond the price per file.',
+ 'offer.eT':'Part 2: e-service fees','offer.eS':'Beneficiaries submit transactions electronically through the SuperQi app and web portal (OTP + IDMS) instead of visiting the branch, paying a fixed service fee per completed electronic transaction, split 20% to the Foundation and 80% to the company.',
+ 'offer.cov':'What the service fee covers (company share)','offer.set':'Collection and settlement','offer.tlT':'Implementation timeline','offer.cmT':'Company commitments',
+ 'offer.terms':'Figures and tables above are taken from the attached commercial offer (PDF), which prevails in case of discrepancy. Final contractual details are fixed in the contract.',
+ 'cmp.eyebrow':'Comparison','cmp.h2':'Before and after: a marriage grant request by a martyr\u2019s son',
+ 'cmp.lead':'The same service, the same committees and the same final decision by the Foundation; the difference lies in the path travelled by the beneficiary and the branch employee.',
+ 'cmp.today':'Current procedure (paper)','cmp.tamkeen':'Electronic procedure (Tamkeen)','cmp.ribbon':'Via Tamkeen – SuperQi',
+ 'cmp.tc1':'3 branch visits','cmp.tc2':'Weeks of waiting','cmp.tc3':'Multiple paper copies','cmp.tc4':'A paper file that may get lost',
+ 'cmp.kc1':'0 visits','cmp.kc2':'10 minutes to submit','cmp.kc3':'OTP + IDMS','cmp.kc4':'Real-time tracking',
+ 'cmp.t1':'First branch visit to ask','cmp.t1s':'Required documents explained verbally','cmp.t2':'Photocopying documents','cmp.t2s':'Marriage contract, ID, inclusion certificate – multiple copies',
+ 'cmp.t3':'Second visit to submit','cmp.t3s':'Queue + paper receipt + searching for the file in the storeroom','cmp.t4':'Third visit to follow up','cmp.t4s':'Nobody knows which stage the request is at','cmp.t5':'Learning the result','cmp.t5s':'By phone or yet another branch visit',
+ 'cmp.k1':'Open SuperQi and pick “Marriage grant”','cmp.k1s':'OTP verification; beneficiary data pulled from IDMS and the unified file','cmp.k2':'Photograph the marriage contract','cmp.k2s':'Direct upload, no paper copies',
+ 'cmp.k3':'Pay IQD 4,000 and get an instant e-receipt','cmp.k3s':'IQD 800 credited automatically to the Foundation\u2019s account','cmp.k4':'Notification at every stage','cmp.k4s':'Branch review → grants committee → disbursement; no visits',
+ 'cmp.k5':'Committee decision and a QR document','cmp.k5s':'Disbursement appears on the Mastercard and in “My transactions”',
+ 'cmp.mT':'And on the Foundation\u2019s side','cmp.m1':'Martyr\u2019s file','cmp.m1o':'Paper file in a storeroom','cmp.m1n':'Committee-approved digital unified file','cmp.m2':'Search','cmp.m2o':'Hours between shelves','cmp.m2n':'Seconds, by file number or name','cmp.m3':'Oversight','cmp.m3o':'Nobody knows where a request stalled','cmp.m3n':'Audit log for every step and employee, plus an executive dashboard',
+ 'svc.eyebrow':'Service catalogue','svc.h2':'Foundation of Martyrs e-services (12 services)',
+ 'svc.lead':'Each service is described with the same Tamkeen building blocks: responsible section, form, stages and fee. Inquiry, transaction tracking, complaints and appointment booking are <b>free</b>; other services carry a fee of IQD 4,000 (800 to the Foundation / 3,200 to the company). (Catalogue content shown in Arabic.)',
+ 'svc.note':'* Fields and stages are illustrative and are finalised with the Foundation\u2019s sections during the inventory and analysis phase. The Foundation may designate free services for certain categories.',
+ 'erp.eyebrow':'Automation & archiving','erp.h2':'Automation and archiving: Foundation processes and the beneficiary\u2019s unified file',
+ 'erp.lead':'A transaction enters from the beneficiary app, is processed in the branch along the approved electronic path, integrates with inclusion committees, salaries, grants and the fund, and is saved automatically in the beneficiary\u2019s unified file alongside the scanned, committee-approved documents.',
+ 'erp.g1':'Register an incoming letter in the automation system','erp.g2':'Compute this month\u2019s salaries and grants','erp.g3':'Search for a martyr\u2019s file in the archive',
+ 'erp.sync':'Interactive mock-ups · fictitious data','erp.erpCap':'Foundation & fund process automation window','erp.erpSub':'Pick a module from the sidebar: correspondence, inclusion committees, salaries & grants, the fund, executive dashboard',
+ 'erp.arcCap':'Beneficiary unified file window','erp.arcSub':'Search by file number or name: the martyr\u2019s file opens with its scanned, approved documents and electronic transactions together',
+ 'erp.pipeT':'Archiving path of a single file – from inventory to return of originals','erp.dcT':'Infrastructure included in the price per file – installed on the Foundation\u2019s premises and becoming its property',
+ 'foot.1':'Enjaz Information Technology Ltd. – a Qi Group company – Baghdad','foot.c':'www.enjaz.tech · +964 777 711 1140 · +964 787 711 1140','foot.3':'Download the commercial offer (PDF)',
+ 'foot.2':'Interactive demonstration model – all data and names on screens are fictitious – financial figures per the commercial offer submitted to the Foundation of Martyrs · the official logo will be substituted upon approval',
+ 'foot.valid':'Prices in Iraqi dinars · offer valid for 90 days from submission'
+},
+ku:{
+ brand:'دەزگای شەهیدان',brandSub:'پلاتفۆرمی تەمکین – دەزگای شەهیدان',
+ 'lh.1':'کۆماری عێراق','lh.3':'پڕۆژەی گۆڕانکاری دیجیتاڵی و ئۆتۆماتیزەکردن – ئەرشیفکردنی فایلەکان و خزمەتگوزارییە ئەلیکترۆنییەکان – نموونەی پێشکەشکردن','lh.ex':'لایەنی پێشکەشکار: کۆمپانیای ئینجاز بۆ تەکنەلۆژیای زانیاری – یەکێک لە کۆمپانیاکانی گرووپی کی',
+ 'ord.1':'یەکەم','ord.2':'دووەم','ord.3':'سێیەم','ord.4':'چوارەم','ord.5':'پێنجەم','ord.6':'شەشەم',
+ 'nav.live':'نموونەی کارلێکەر','nav.calc':'مۆدێلی دارایی','nav.offer':'پێشنیاری بازرگانی','nav.compare':'پێش و پاش','nav.services':'خزمەتگوزارییەکان','nav.erp':'ئۆتۆماتیزەکردن و ئەرشیف',
+ 'hero.eyebrow':'نموونەی پێشکەشکردنی کارلێکەر · دەزگای شەهیدان – کۆماری عێراق',
+ 'hero.h1':'پڕۆژەی گۆڕانکاری دیجیتاڵی و ئۆتۆماتیزەکردن: ئەرشیفکردنی فایلی کەسوکاری شەهیدان و بریندارەکان و پێشکەشکردنی خزمەتگوزارییەکانی دەزگا بە ئەلیکترۆنی',
+ 'hero.lead':'ئەم نموونەیە شێوازی کارکردنی پڕۆژەیەکی دوو بەشی پیشان دەدات کە لەلایەن کۆمپانیای ئینجازەوە پێشکەش کراوە: <b>بەشی یەکەم</b> – ئەرشیفکردنی فایلی کەسوکاری شەهیدان و بریندارەکان بە نرخێکی جێگیر بۆ هەر فایلێک کە لیژنەی دەزگا پەسەندی دەکات، لەگەڵ سیستەمی بەڕێوەبردنی بەڵگەنامە و ئۆتۆماتیزەکردنی ڕێکارەکان و سەنتەری داتا لە شوێنی دەزگا کە دەبێتە موڵکی دەزگا؛ <b>بەشی دووەم</b> – خزمەتگوزارییە ئەلیکترۆنییەکان لە ڕێگەی ئەپی SuperQi و پۆرتاڵی ئەلیکترۆنی (OTP + IDMS)، کە سوودمەند کرێیەکی جێگیر بۆ هەر مامەڵەیەکی تەواوکراو دەدات، 20% بۆ دەزگا و 80% بۆ کۆمپانیا، بە سفر تێچوو لەسەر دەزگا.',
+ 'hero.btn1':'بینینی نموونەی کارلێکەر','hero.btn2':'پێشنیاری بازرگانی (PDF)',
+ 'hero.s1':'د.ع نرخی فایل – جێگیر بە درێژایی گرێبەست','hero.s2':'پشکی دەزگا لە کرێی هەر مامەڵەیەک','hero.s3':'تێچوو لەسەر دەزگا بۆ دروستکردن و کارپێکردنی خزمەتگوزارییە ئەلیکترۆنییەکان','hero.s4':'ساڵ هاوبەشی نوێکردنەوەیی',
+ 'live.eyebrow':'نموونەی کارلێکەر','live.h2':'نموونەی کارلێکەر: پێشکەشکردنی مامەڵە لەلایەن سوودمەند و پەسەندکردنی لەلایەن لقەوە',
+ 'live.lead':'هەموو ئەوەی لێرە دەیبینیت بەڕاستی لەناو لاپەڕەکە کار دەکات: مۆبایلەکە ڕووکاری سوودمەندە لەناو ئەپی SuperQi (چوونەژوورەوە بە OTP و پشتڕاستکردنەوە بە IDMS) و پەنجەرەکە داشبۆردی بەڕێوەبردنی دەزگایە. مامەڵەیەک لە مۆبایلەوە پێشکەش بکە و داشبۆرد نوێ دەبێتەوە، پاشان لە داشبۆردەوە پەسەندی بکە و مۆبایل ئاگادارکردنەوە وەردەگرێت.',
+ 'live.g1':'خزمەتگوزارییەک لە ئەپەکە هەڵبژێرە','live.g2':'مامەڵەکە پێشکەش بکە و کرێی خزمەتگوزاری بدە (4,000 د.ع یان بێبەرامبەر)','live.g3':'لە داشبۆردی لقەوە پەسەندی بکە و مۆبایل ببینە',
+ 'live.sync':'نوێکردنەوەی دەستبەجێ','live.reset':'↺ ڕێکخستنەوەی دیمۆ','live.phoneCap':'ئەپی سوودمەند (لەناو SuperQi)','live.phoneSub':'هەموو خزمەتگوزاری و دوگمەکان دەتاقیکرێنەوە',
+ 'live.dashCap':'داشبۆردی بەڕێوەبردنی دەزگا و لقەکان','live.dashSub':'هەر مامەڵەیەک لە خشتەکە هەڵبژێرە بۆ پەسەندکردن و گواستنەوە بۆ قۆناغی داهاتوو',
+ 'calc.eyebrow':'مۆدێلی دارایی','calc.h2':'مۆدێلی دارایی: ژمێرەری ئەرشیفکردن و ژمێرەری خزمەتگوزارییە ئەلیکترۆنییەکان',
+ 'calc.lead':'دوو ژمێرەری سەربەخۆ بەپێی پێشنیاری بازرگانی: یەکەمیان تێچووی ئەرشیفکردنی فایلەکان بە نرخی پلەبەندی بۆ فایلی پەسەندکراو دەژمێرێت، دووەمیان پشکی دەزگا لە کرێی مامەڵە ئەلیکترۆنییەکان دەژمێرێت. سلایدەرەکان بجوڵێنە و ئەنجامەکان دەستبەجێ نوێ دەبنەوە.',
+ 'calc.aT':'ژمێرەری ئەرشیفکردنی فایلەکان','calc.aS':'نرخی جێگیر بۆ هەر فایلێکی پەسەندکراو لەلایەن لیژنەی دەزگا · هەر فایلێک تەنها جارێک دەژمێردرێت','calc.aIn':'ژمارەی فایلی کەسوکاری شەهیدان و بریندارەکان',
+ 'calc.tier1':'یەکەم 200,000 فایل<b>25,000 د.ع / فایل</b>','calc.tier2':'زیاتر لە 200,000 فایل<b>20,000 د.ع / فایل</b>',
+ 'calc.aO1':'کۆی تێچووی ئەرشیفکردن (هەموو شتێک لەخۆدەگرێت)','calc.aO2':'تێکڕای نرخی فایل','calc.aO3':'پلەی یەکەم (تا 200,000 × 25,000)','calc.aO4':'پلەی دووەم (زیادە × 20,000)',
+ 'calc.aCh':'خشتەی کاتی جێبەجێکردن – 16 مانگ','calc.aChS':'مانگی 1–3 قۆناغی تاقیکاری لە یەک لق · مانگی 4–15 لقەکانی تر · مانگی 16 وەرگرتنی کۆتایی و ڕادەستکردن',
+ 'calc.aNote':'• نرخەکە ئەمانە لەخۆدەگرێت: ئەرشیفکردن، سیستەمی بەڕێوەبردنی بەڵگەنامە و فایلی یەکگرتوو و مۆڵەتەکانی، ئۆتۆماتیزەکردنی ڕێکارەکان، <b>سەنتەری داتا لە شوێنی دەزگا کە دەبێتە موڵکی دەزگا</b>، UPS، تۆڕی شفرەکراو بۆ بەستنەوەی بارەگا و لقەکان، سکانەر و ئامێرەکان، ژووری پاراستنی ئامادەکراو، ڕاهێنان و ڕادەستکردن.<br>• فایل تەنها دوای پەسەندکردنی لیژنە دەژمێردرێت؛ فایلی ڕەتکراوە بێ تێچوو دەگەڕێنرێتەوە؛ دووبارەکان یەک دەخرێن و جارێک دەژمێردرێن.<br>• <b>دەزگا هیچ تێچوویەکی زیادە لە دەرەوەی نرخی فایل ناگرێتە ئەستۆ.</b>',
+ 'calc.eT':'ژمێرەری خزمەتگوزارییە ئەلیکترۆنییەکان','calc.eS':'کرێی جێگیر بۆ هەر مامەڵەیەکی ئەلیکترۆنی تەواوکراو · 20% دەزگا / 80% کۆمپانیا · سفر تێچوو لەسەر دەزگا',
+ 'calc.eIn1':'ژمارەی مامەڵەی مانگانە','calc.eIn2':'ڕێژەی مامەڵە بێبەرامبەرەکان % (پرسیار، بەدواداچوون، سکاڵا…)','calc.eIn3':'ماوەی هاوبەشی (کرێی مامەڵە کەم دەبێتەوە)',
+ 'calc.y1':'ساڵی 1–2','calc.y2':'ساڵی 3–5','calc.y3':'ساڵی 6–10',
+ 'calc.eO1':'کرێی مامەڵە (پشکی دەزگا / کۆمپانیا)','calc.eO2':'کرێی مانگانەی وەرگیراو لە سوودمەندان','calc.eO3':'پشکی مانگانەی دەزگا (20%)','calc.eO4':'پشکی ساڵانەی دەزگا – مانگانە بە لیستێکی وردەوە دەگوازرێتەوە','calc.eO5':'پشکی مانگانەی کۆمپانیا (80%) – کارپێکردن و گەشەپێدان و پشتگیری دادەپۆشێت','calc.eO6':'مامەڵە پارەدراوەکان لە مانگێکدا (بێ بێبەرامبەرەکان)',
+ 'calc.eCh':'پشکی مانگانەی دەزگا لە ساڵی یەکەمدا','calc.eChS':'هێڵی بڵاوبوونەوەی بەرەبەرە: خزمەتگوزارییەکان لە نێوان مانگی 4 و 8 دەست پێدەکەن و دواتر دەگەنە توانای تەواو',
+ 'calc.cum':'کۆی پشکی دەزگا لە 10 ساڵدا','calc.cumS':'بە خشتەی کرێی کەمبووەوە: 800 پاشان 700 پاشان 600 د.ع بۆ هەر مامەڵەیەک',
+ 'calc.eNote':'• کرێ لە کاتی پێشکەشکردن بە ئەلیکترۆنی دەدرێت؛ <b>مامەڵەی ڕەتکراوە کرێی لەسەر نییە</b> (دەگەڕێنرێتەوە).<br>• پشکی دەزگا مانگانە بە لیستێکی وردەوە دەگوازرێتەوە و داشبۆردێکی زیندوو مامەڵە و کرێ و پشکەکان پیشان دەدات.<br>• دەزگا دەتوانێت مامەڵەی بێبەرامبەر بۆ هەندێک گروپ دیاری بکات.<br>• تێچووی دروستکردن و کارپێکردن لەسەر دەزگا <b>سفر</b>ە.',
+ 'offer.eyebrow':'پێشنیاری بازرگانی','offer.h2':'پێشنیاری بازرگانی: نرخەکان و ناوەڕۆکیان و ماوەی جێبەجێکردن و پابەندبوونەکان',
+ 'offer.lead':'پوختەی پێشنیاری پێشکەشکراو لەلایەن کۆمپانیای ئینجاز بۆ تەکنەلۆژیای زانیاری بۆ دەزگای شەهیدان. دوو بەشی جیاواز: یەکەم بە نرخێکی جێگیر بۆ هەر فایلێک، دووەم بە کرێ بۆ هەر مامەڵەیەکی ئەلیکترۆنی تەواوکراو بێ تێچوو لەسەر دەزگا. (خشتەکان بە عەرەبی پیشان دەدرێن.)',
+ 'offer.aT':'بەشی یەکەم: ئەرشیفکردنی فایلی کەسوکاری شەهیدان و بریندارەکان','offer.aS':'ژماردن و وەرگرتن و سکانکردن و پۆلێنکردن و وردبینی فایلەکان و بەستنەوەیان بە فایلی یەکگرتووی سوودمەند و گەڕاندنەوەی ئەسڵەکان.',
+ 'offer.inc':'نرخی فایل چی لەخۆدەگرێت','offer.hl':'دەزگا هیچ تێچوویەکی زیادە لە دەرەوەی نرخی فایل ناگرێتە ئەستۆ.',
+ 'offer.eT':'بەشی دووەم: کرێی خزمەتگوزارییە ئەلیکترۆنییەکان','offer.eS':'سوودمەند مامەڵەکانی بە ئەلیکترۆنی لە ڕێگەی ئەپی SuperQi و پۆرتاڵی ئەلیکترۆنی (OTP + IDMS) پێشکەش دەکات لە جیاتی سەردانی لق، و کرێیەکی جێگیر بۆ هەر مامەڵەیەکی ئەلیکترۆنی تەواوکراو دەدات، 20% بۆ دەزگا و 80% بۆ کۆمپانیا.',
+ 'offer.cov':'کرێی خزمەتگوزاری چی دادەپۆشێت (پشکی کۆمپانیا)','offer.set':'کۆکردنەوە و یەکلاکردنەوە','offer.tlT':'ماوەی جێبەجێکردن','offer.cmT':'پابەندبوونەکانی کۆمپانیا',
+ 'offer.terms':'ژمارە و خشتەکانی سەرەوە لە پێشنیاری بازرگانی هاوپێچ (PDF) وەرگیراون و لە کاتی جیاوازیدا ئەو سەرچاوەیە. وردەکارییە گرێبەستییە کۆتاییەکان لە گرێبەستدا دەچەسپێن.',
+ 'cmp.eyebrow':'بەراوردکاری','cmp.h2':'پێش و پاش: داواکاری بەخشینی هاوسەرگیری بۆ کوڕی شەهیدێک',
+ 'cmp.lead':'هەمان خزمەتگوزاری، هەمان لیژنەکان، هەمان بڕیاری کۆتایی بە دەستی دەزگا — جیاوازییەکە لە ڕێگاکەدایە کە سوودمەند و فەرمانبەری لق دەیبڕن.',
+ 'cmp.today':'ڕێکاری ئێستا (کاغەزی)','cmp.tamkeen':'ڕێکاری ئەلیکترۆنی (تەمکین)','cmp.ribbon':'لە ڕێگەی تەمکین – SuperQi',
+ 'cmp.tc1':'3 سەردانی لق','cmp.tc2':'هەفتەها چاوەڕوانی','cmp.tc3':'چەندین کۆپی کاغەز','cmp.tc4':'فایلی کاغەزی کە لەوانەیە ون بێت',
+ 'cmp.kc1':'0 سەردان','cmp.kc2':'10 خولەک بۆ پێشکەشکردن','cmp.kc3':'OTP + IDMS','cmp.kc4':'بەدواداچوونی دەستبەجێ',
+ 'cmp.t1':'سەردانی یەکەم بۆ پرسیار','cmp.t1s':'زانینی کاغەزە پێویستەکان بە زارەکی','cmp.t2':'کۆپیکردنی بەڵگەنامەکان','cmp.t2s':'گرێبەستی هاوسەرگیری، ناسنامە، بەڵگەی شمول – چەندین کۆپی',
+ 'cmp.t3':'سەردانی دووەم بۆ پێشکەشکردن','cmp.t3s':'ڕیز + پسوولەی کاغەزی + گەڕان بەدوای فایل لە ژووری پاراستن','cmp.t4':'سەردانی سێیەم بۆ بەدواداچوون','cmp.t4s':'نازانرێت مامەڵە لە کام قۆناغ وەستاوە','cmp.t5':'زانینی ئەنجام','cmp.t5s':'بە تەلەفۆن یان سەردانێکی تری لق',
+ 'cmp.k1':'کردنەوەی SuperQi و هەڵبژاردنی «بەخشینی هاوسەرگیری»','cmp.k1s':'پشتڕاستکردنەوە بە OTP، داتای سوودمەند لە IDMS و فایلی یەکگرتووەوە دێت','cmp.k2':'وێنەگرتنی گرێبەستی هاوسەرگیری بە کامێرا','cmp.k2s':'بارکردنی ڕاستەوخۆ، بێ کۆپی کاغەزی',
+ 'cmp.k3':'دانی 4,000 د.ع و پسوولەی ئەلیکترۆنی دەستبەجێ','cmp.k3s':'800 د.ع بە ئۆتۆماتیکی بۆ هەژماری دەزگا تۆمار دەکرێت','cmp.k4':'ئاگادارکردنەوە لە هەر قۆناغێک','cmp.k4s':'وردبینی لق ← لیژنەی بەخشین ← خەرجکردن؛ سوودمەند سەردان ناکات',
+ 'cmp.k5':'بڕیاری لیژنە و بەڵگەنامەی QR','cmp.k5s':'خەرجکردن لەسەر ماستەرکارد و لە «مامەڵەکانم» دەردەکەوێت',
+ 'cmp.mT':'لە لایەنی دەزگاوە','cmp.m1':'فایلی شەهید','cmp.m1o':'فایلی کاغەزی لە ژووری پاراستن','cmp.m1n':'فایلی یەکگرتووی دیجیتاڵی پەسەندکراو','cmp.m2':'گەڕان','cmp.m2o':'کاتژمێرەکان لە نێوان ڕەفەکان','cmp.m2n':'بە چرکە بە ژمارەی فایل یان ناو','cmp.m3':'چاودێری','cmp.m3o':'نازانرێت مامەڵە لەکوێ وەستاوە','cmp.m3n':'تۆماری وردبینی بۆ هەر هەنگاو و فەرمانبەرێک و داشبۆردی بەڕێوەبردنی باڵا',
+ 'svc.eyebrow':'کەتەلۆگی خزمەتگوزارییەکان','svc.h2':'خزمەتگوزارییە ئەلیکترۆنییەکانی دەزگای شەهیدان (12 خزمەتگوزاری)',
+ 'svc.lead':'هەر خزمەتگوزارییەک بە هەمان توخمەکانی دروستکردن لەسەر تەمکین وەسف کراوە: بەشی بەرپرس + فۆرم + قۆناغەکان + کرێی خزمەتگوزاری. پرسیار و بەدواداچوونی مامەڵە و سکاڵا و حیجزکردنی مەوعید <b>بێبەرامبەرن</b>؛ خزمەتگوزارییەکانی تر کرێی 4,000 د.ع (800 بۆ دەزگا / 3,200 بۆ کۆمپانیا). (ناوەڕۆکی کەتەلۆگ بە عەرەبییە.)',
+ 'svc.note':'* خانەکان و قۆناغەکان ڕوونکەرەوەن و لەگەڵ بەشەکانی دەزگا لە قۆناغی ژماردن و شیکاریدا ڕێک دەخرێن. دەزگا دەتوانێت خزمەتگوزاری بێبەرامبەر بۆ هەندێک گروپ دیاری بکات.',
+ 'erp.eyebrow':'ئۆتۆماتیزەکردن و ئەرشیف','erp.h2':'ئۆتۆماتیزەکردن و ئەرشیف: ڕێکارەکانی دەزگا و فایلی یەکگرتووی سوودمەند',
+ 'erp.lead':'مامەڵە لە ئەپی سوودمەندەوە دێتە ژوورەوە، لەناو لق بەپێی ڕێگای ئەلیکترۆنی پەسەندکراو چارەسەر دەکرێت، لەگەڵ لیژنەکانی شمول و مووچە و بەخشین و سندوق یەکدەگرێت، و بە ئۆتۆماتیکی لە فایلی یەکگرتووی سوودمەند لەگەڵ بەڵگەنامە سکانکراوە پەسەندکراوەکان هەڵدەگیرێت.',
+ 'erp.g1':'نامەیەکی هاتوو لە سیستەمی ئۆتۆماتیزەکردن تۆمار بکە','erp.g2':'مووچە و بەخشینەکانی مانگ بژمێرە','erp.g3':'بەدوای فایلی شەهیدێک لە ئەرشیفدا بگەڕێ',
+ 'erp.sync':'نموونەی کارلێکەر · داتای گریمانەیی','erp.erpCap':'پەنجەرەی ئۆتۆماتیزەکردنی ڕێکارەکانی دەزگا و سندوق','erp.erpSub':'مۆدیول لە لیستی لاتەنیشتەوە هەڵبژێرە: نامەی هاتوو و چوو، لیژنەکانی شمول، مووچە و بەخشین، سندوق، داشبۆردی بەڕێوەبردنی باڵا',
+ 'erp.arcCap':'پەنجەرەی فایلی یەکگرتووی سوودمەند','erp.arcSub':'بە ژمارەی فایل یان ناو بگەڕێ: فایلی شەهید لەگەڵ بەڵگەنامە سکانکراوە پەسەندکراوەکان و مامەڵە ئەلیکترۆنییەکانی پێکەوە دەکرێتەوە',
+ 'erp.pipeT':'ڕێگای ئەرشیفکردنی یەک فایل – لە ژماردنەوە تا گەڕاندنەوەی ئەسڵەکان','erp.dcT':'ژێرخانی داپۆشراو بە نرخی فایل – لە شوێنی دەزگا دادەمەزرێت و دەبێتە موڵکی',
+ 'foot.1':'کۆمپانیای ئینجاز بۆ تەکنەلۆژیای زانیاری – یەکێک لە کۆمپانیاکانی گرووپی کی – بەغدا','foot.c':'www.enjaz.tech · +964 777 711 1140 · +964 787 711 1140','foot.3':'داگرتنی پێشنیاری بازرگانی (PDF)',
+ 'foot.2':'نموونەی پێشکەشکردنی کارلێکەر – هەموو داتا و ناوەکان لە شاشەکاندا گریمانەیین – ژمارە داراییەکان بەپێی پێشنیاری بازرگانی پێشکەشکراو بۆ دەزگای شەهیدان · لۆگۆی فەرمی لە کاتی پەسەندکردندا دەگۆڕدرێت',
+ 'foot.valid':'نرخەکان بە دیناری عێراقی · پێشنیارەکە 90 ڕۆژ لە ڕێکەوتی پێشکەشکردنەوە کارایە'
+}};
+const DEF={}; document.querySelectorAll('[data-i18n]').forEach(el=>DEF[el.dataset.i18n]=el.innerHTML);
+function T(k){return (I18N[LANG]&&I18N[LANG][k])||I18N.ar[k]||DEF[k]||k}
+const TITLES={ar:'منصة تمكين – مشروع التحول الرقمي والأتمتة | مؤسسة الشهداء – جمهورية العراق',en:'Tamkeen platform – Digital Transformation & Automation Project | Foundation of Martyrs – Republic of Iraq',ku:'پلاتفۆرمی تەمکین – پڕۆژەی گۆڕانکاری دیجیتاڵی و ئۆتۆماتیزەکردن | دەزگای شەهیدان – کۆماری عێراق'};
+function setLang(l){
+  LANG=l; try{localStorage.setItem('mf_lang',l)}catch(e){}
+  document.documentElement.lang=l; document.documentElement.dir=l==='en'?'ltr':'rtl';
+  document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;el.innerHTML=(I18N[l]&&I18N[l][k])||DEF[k];});
+  document.querySelectorAll('#lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));
+  document.title=TITLES[l]||TITLES.ar;
+  calc();
+}
+$('#lang').addEventListener('click',e=>{const b=e.target.closest('button');if(b) setLang(b.dataset.lang);});
+let saved='ar'; try{saved=localStorage.getItem('mf_lang')||'ar'}catch(e){}
+if(!I18N[saved]) saved='ar';
+
+/* ================= REVEAL / BOOT ================= */
+if(isStatic) document.body.classList.add('static');
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+if(!isStatic) document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* ================= ERP / AUTOMATION MOCK ================= */
+const E={tab:'corr',form:false,letters:[
+  {no:'و/2214',from:'ديوان الرقابة المالية',sub:'طلب بيانات صرف المنح للربع الثالث',to:'قسم المنح',st:'قيد الإجراء',p:'y'},
+  {no:'و/2213',from:'فرع النجف الأشرف',sub:'كشف الملفات المصادق عليها من لجنة الشمول – الدفعة 14',to:'قسم شؤون ذوي الشهداء',p:'g',st:'منجز'},
+  {no:'و/2212',from:'الأمانة العامة لمجلس الوزراء',sub:'تعميم بشأن تحديث بيانات المستفيدين وربطها بـ IDMS',to:'قسم تكنولوجيا المعلومات',p:'b',st:'موجّه إلكترونياً'},
+  {no:'ص/1407',from:'إلى: وزارة المالية',sub:'كشف حصة المؤسسة من أجور الخدمات الإلكترونية لشهر آذار',to:'صادر',p:'g',st:'مُرسل'}],
+  newNo:2215,payP:0,payDone:false,cm:null,agenda:{}};
+const ERP_HDR=`<div class="dh"><img src="iraq_emblem.png" alt=""><div><b>أتمتة إجراءات المؤسسة</b><small>مؤسسة الشهداء · المقر العام</small></div><div class="q">${I('search')} بحث</div><div class="usr"><span class="bell">${I('bell')}<em>2</em></span>مدير الديوان<i>م</i></div></div>`;
+const MODS=[['corr','mail','الصادر والوارد'],['cmt','building','لجان الشمول'],['pay','coins','الرواتب والمنح'],['fund','box','الصندوق'],['rep','chart','التقارير ولوحة الإدارة العليا']];
+const DEPTS=['قسم شؤون ذوي الشهداء','قسم المنح','قسم الرواتب','الصندوق','الشؤون القانونية','قسم تكنولوجيا المعلومات','فرع بغداد – الكرخ','فرع البصرة'];
+const CMTS=[
+  {n:'لجنة الشمول – فرع بغداد الكرخ',d:'الأحد 12/4 · 10:00',k:14,a:['البت في 120 طلب شمول/إضافة فرد (من تمكين)','المصادقة على 1,850 ملفاً مؤرشفاً – الدفعة 15','تدقيق حالات تعديل الورثة وفق القسام الشرعي','متابعة قرارات الجلسة السابقة']},
+  {n:'لجنة المنح – المقر العام',d:'الثلاثاء 14/4 · 11:30',k:6,a:['البت في 38 طلب منحة زواج','تخصيص 22 قطعة أرض – محافظة بابل','إقرار المنح الدراسية للفصل الثاني']},
+  {n:'لجنة الصندوق',d:'الأربعاء 15/4 · 09:00',k:9,a:['تدقيق 60 طلب سلفة','جدولة المتعثرين','تقرير المصرف الشريك']},
+  {n:'لجنة استلام الأرشفة – فرع النجف',d:'الخميس 16/4 · 12:00',k:3,a:['استلام الدفعة 14 (2,400 ملف) وفحص عينة 5%','إثبات الملفات التالفة بتقرير','إعادة الأصول إلى غرفة الحفظ المؤهلة']}];
+function erpCorr(){
+  return `<h6><span>سجل الوارد والصادر – ${today()}</span><button class="dbtn" data-eact="form" style="padding:6px 10px">＋ تسجيل كتاب وارد</button></h6>`+
+  (E.form?`<div class="mform"><div><label>الجهة المرسلة</label><input id="lFrom" placeholder="مثال: فرع ذي قار"></div><div><label>الموضوع</label><input id="lSub" placeholder="موضوع الكتاب"></div><div><label>التوجيه إلى</label><select id="lTo">${DEPTS.map(d=>`<option>${d}</option>`).join('')}</select></div><button class="dbtn" data-eact="addLetter" style="padding:7px 10px">تسجيل وتوجيه</button></div>`:'')+
+  `<div class="tbl-wrap"><table class="tbl"><thead><tr><th>رقم الكتاب</th><th>الجهة</th><th>الموضوع</th><th>التوجيه</th><th>الحالة</th></tr></thead><tbody>`+
+  E.letters.map(l=>`<tr class="${l.fresh?'new':''}"><td style="direction:ltr;text-align:right">${esc(l.no)}${l.fresh?'<span class="badge-new">جديد</span>':''}</td><td class="el2" title="${esc(l.from)}">${esc(l.from)}</td><td class="el" title="${esc(l.sub)}">${esc(l.sub)}</td><td class="el2" title="${esc(l.to)}">${esc(l.to)}</td><td><span class="pill ${l.p}">${l.st}</span></td></tr>`).join('')+
+  `</tbody></table></div>`+
+  (E.letters[0].fresh?`<div class="route">مسار الكتاب ${esc(E.letters[0].no)}: <span class="ok">الديوان ✓</span><i>←</i><span class="ok">رئيس المؤسسة ✓</span><i>←</i><span class="cur">${esc(E.letters[0].to)} · قيد الهامش</span><i>←</i><span>أرشفة تلقائية في الملف الموحّد</span></div>`:
+  `<div class="hint">كل كتاب يُوجَّه إلكترونياً خلال دقائق ويُؤرشف تلقائياً بالملف المعني — لا مناولة ورقية.</div>`);
+}
+function erpPay(){
+  const p=E.payP;
+  return `<h6>الرواتب والمنح</h6>
+  <div class="kpis" style="grid-template-columns:repeat(3,1fr)"><div class="kpi" style="--k:#2355b8"><span>المستفيدون المشمولون</span><b>412,000</b><small>ذوو شهداء وجرحى في 18 محافظة</small></div><div class="kpi" style="--k:#b8902e"><span>طلبات المنح هذا الشهر</span><b>1,284</b><small>زواج · سكن · دراسية</small></div><div class="kpi" style="--k:#8f2234"><span>رواتب الشهر</span><b style="font-size:12px">${E.payDone?'486.2 مليار':'—'}</b><small>${E.payDone?'محتسبة ✓':'لم تُحتسب بعد'}</small></div></div>
+  <div class="tbl-wrap"><table class="tbl"><thead><tr><th>رقم الملف</th><th>المستفيد</th><th>الفرع</th><th>الفئة</th><th>الحالة</th></tr></thead><tbody>
+  <tr><td style="direction:ltr;text-align:right">MF-BG-2008-04418</td><td>حيدر كاظم جواد</td><td class="el2">بغداد – الكرخ</td><td>ابن شهيد</td><td><span class="pill g">راتب مستمر</span></td></tr>
+  <tr><td style="direction:ltr;text-align:right">MF-BS-2015-11207</td><td>زينب علي حسن</td><td>البصرة</td><td>زوجة شهيد</td><td><span class="pill y">تحديث ورثة</span></td></tr>
+  <tr><td style="direction:ltr;text-align:right">MF-NJ-2016-07731</td><td>سعد محمد عبد</td><td class="el2">النجف الأشرف</td><td>جريح</td><td><span class="pill g">راتب مستمر</span></td></tr>
+  <tr><td style="direction:ltr;text-align:right">MF-MO-2017-09320</td><td>نور صباح خليل</td><td>الموصل</td><td>ابنة شهيد</td><td><span class="pill b">منحة دراسية قيد الصرف</span></td></tr></tbody></table></div>
+  <div style="margin-top:10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap"><button class="dbtn" data-eact="pay" ${p>0&&p<100?'disabled style="opacity:.6"':''}>${E.payDone?'↻ إعادة الاحتساب':'احتساب رواتب ومنح الشهر'}</button><span style="font-size:9.5px;color:#5c6677">${p>0&&p<100?'جارٍ احتساب '+fmtN(4120*p)+' مستفيد…':E.payDone?'اكتمل احتساب 412,000 راتباً ومنحة خلال ثوانٍ ✓':'يحتسب كل الفروع والفئات دفعة واحدة ويولّد كشوف الماستر كارد'}</span></div>
+  ${p>0?`<div class="pbar"><i style="width:${p}%"></i></div>`:''}
+  ${E.payDone?`<div class="tot"><div>إجمالي الرواتب والمنح<b>486,214,000,000 د.ع</b></div><div>أقساط الصندوق المستقطعة<b>12,380,000,000 د.ع</b></div><div>الصافي المحوّل لبطاقات الماستر كارد<b>473,834,000,000 د.ع</b></div></div>`:''}`;
+}
+function erpFund(){
+  const rows=[['سلف الزواج',92,78],['سلف السكن والترميم',60,41],['سلف الدراسة',48,30],['السلف الطارئة',40,26],['الجرحى – العلاج',22,15],['الصندوق الاحتياطي',30,19]];
+  return `<h6>الصندوق – السلف والقروض ${new Date().getFullYear()}</h6>
+  <div style="background:#fff;border-radius:12px;padding:10px 12px;box-shadow:0 2px 8px rgba(0,0,0,.04)" class="fbars">
+  <div style="display:flex;gap:12px;font-size:8.5px;color:#7b8597;margin-bottom:2px"><span><i style="display:inline-block;width:8px;height:8px;background:#aab2bf;border-radius:2px"></i> المخصص</span><span><i style="display:inline-block;width:8px;height:8px;background:#8f2234;border-radius:2px"></i> الممنوح الفعلي</span></div>
+  ${rows.map(r=>`<div class="r"><span>${r[0]}</span><div><i style="width:${r[1]}%"></i><i class="s" style="width:${r[2]}%"></i></div><em>${Math.round(r[2]/r[1]*100)}%</em></div>`).join('')}
+  <div style="font-size:8.5px;color:#9aa3b5;margin-top:4px">الأرقام نسبية لأغراض العرض</div></div>
+  <div class="rev-line"><span>حصة المؤسسة (20%) من أجور الخدمات الإلكترونية اليوم – مقيّدة تلقائياً</span><b>${money(S.kpi.fees*FSHARE)}</b></div>
+  <div class="hint">يتغير هذا الرقم لحظياً مع كل دفع في الديمو الحي أعلاه — ويُحوَّل شهرياً مع كشف تفصيلي.</div>`;
+}
+function erpCmt(){
+  return `<h6>لجان الشمول والمنح – القرارات والمصادقات</h6><div style="display:grid;grid-template-columns:${E.cm!==null?'1fr 1fr':'1fr'};gap:10px">
+  <div>${CMTS.map((c,i)=>`<div class="cmt ${E.cm===i?'on':''}" data-ecm="${i}"><i>${I("building")}</i><div><b>${c.n}</b><span>الاجتماع القادم: ${c.d}</span></div><em>${c.k} قرار<br>قيد التنفيذ</em></div>`).join('')}</div>
+  ${E.cm!==null?`<div class="agenda"><b style="font-size:10.5px;display:block;margin-bottom:4px">جدول أعمال – ${CMTS[E.cm].n}</b>${CMTS[E.cm].a.map((a,j)=>{const k=E.cm+'-'+j;const on=!!E.agenda[k];return `<label class="${on?'done':''}"><input type="checkbox" data-eag="${k}" ${on?'checked':''}><span>${a}</span></label>`}).join('')}<div class="hint" style="margin-top:6px">تُحفظ المحاضر والقرارات تلقائياً وتُربط بملفات المستفيدين في الملف الموحّد — ولا يُحتسب ملف للأرشفة إلا بعد مصادقة اللجنة.</div></div>`:''}</div>`;
+}
+function erpRep(){
+  return `<h6>التقارير ولوحة الإدارة العليا – رئيس المؤسسة</h6><div class="scards"><div><i>${I("trend")}</i><b>${fmtN(S.kpi.today)}</b><span>معاملة إلكترونية اليوم</span></div><div><i>${I("archive")}</i><b>${fmtN(S.kpi.arch)}</b><span>ملف مؤرشف مصادق عليه</span></div><div><i>${I("clock")}</i><b>3.2 يوم</b><span>متوسط زمن الإنجاز</span></div><div><i>${I("receipt")}</i><b>${money(S.kpi.fees*FSHARE)}</b><span>حصة المؤسسة اليوم (20%)</span></div></div><div class="hint">تقرير موحّد عبر الخدمات والأتمتة والأرشيف — بضغطة زر وبلا جمع يدوي من الفروع.</div>`;
+}
+function renderErp(){
+  const w=$('#erpWin'); if(!w) return;
+  const body={corr:erpCorr,pay:erpPay,fund:erpFund,cmt:erpCmt,rep:erpRep}[E.tab]||erpRep;
+  w.innerHTML=ERP_HDR+`<div class="side">${MODS.map(m=>`<div class="${E.tab===m[0]?'on':''}" data-emod="${m[0]}"><i>${I(m[1])}</i>${m[2]}</div>`).join('')}</div><div class="erp-c">${body()}</div>`;
+}
+$('#erpWin').addEventListener('click',e=>{
+  const t=e.target.closest('[data-emod],[data-eact],[data-ecm]'); if(!t) return;
+  if(t.dataset.emod){E.tab=t.dataset.emod;E.form=false;renderErp();return;}
+  if(t.dataset.ecm){E.cm=E.cm===+t.dataset.ecm?null:+t.dataset.ecm;renderErp();return;}
+  const a=t.dataset.eact;
+  if(a==='form'){E.form=!E.form;renderErp();if(E.form)$('#lFrom').focus();}
+  else if(a==='addLetter'){
+    const from=($('#lFrom').value||'').trim()||'فرع ذي قار', sub=($('#lSub').value||'').trim()||'استلام الدفعة 9 من الملفات المؤرشفة – 2,100 ملف', to=$('#lTo').value;
+    E.letters.forEach(l=>l.fresh=false);
+    E.letters.unshift({no:'و/'+(E.newNo++),from,sub,to,st:'موجّه إلكترونياً',p:'b',fresh:true});
+    E.form=false;renderErp();
+  }
+  else if(a==='pay'){
+    if(E.payP>0&&E.payP<100) return;
+    E.payP=1;E.payDone=false;renderErp();
+    const tick=()=>{E.payP=Math.min(100,E.payP+Math.ceil(Math.random()*14));
+      if(E.payP>=100){E.payDone=true;renderErp();}else{renderErp();setTimeout(tick,120);}};
+    setTimeout(tick,150);
+  }
+});
+$('#erpWin').addEventListener('change',e=>{if(e.target.dataset.eag){E.agenda[e.target.dataset.eag]=e.target.checked;renderErp();}});
+
+/* ================= UNIFIED FILE / ARCHIVE MOCK ================= */
+const A={q:'',open:false,folder:'all',sel:null};
+const BEN={martyr:'الشهيد كاظم جواد حسين',name:'حيدر كاظم جواد',rel:'الابن',id:'198765432101',file:'MF-BG-2008-04418',br:'بغداد – الكرخ',since:2008,res:'مدقق الأرشفة: سهى عبد الأمير · مصادقة لجنة الشمول 2026'};
+const FOLD=[['all','folder','الملف الكامل'],['decision','case','قرار الشمول'],['id','user','هوية الأحوال والبطاقة الوطنية'],['death','doc','شهادة الوفاة / تقرير الإصابة'],['heirs','users','الورثة والقسام الشرعي'],['pay','coins','الراتب والمنح'],['corr','mail','المراسلات'],['tam','phone','المعاملات الإلكترونية']];
+const ADOCS=[
+  {f:'decision',t:'قرار لجنة الشمول – إدراج',y:2008,k:'scan',src:'لجنة الشمول – الكرخ',idx:'شمول/2008/04418',res:'مسح 2026 · OCR 98% · مصادق'},
+  {f:'id',t:'هوية الأحوال المدنية – الشهيد',y:2008,k:'scan',src:'ملف الشهيد الأصلي',idx:'هوية/2008/04418-1',res:'مسح 2026 · OCR 95% · مصادق'},
+  {f:'id',t:'البطاقة الوطنية – المستفيد',y:2019,k:'scan',src:'المستفيد',idx:'هوية/2019/04418-2',res:'مسح 2026 · OCR 97% · مطابق IDMS'},
+  {f:'death',t:'شهادة الوفاة',y:2007,k:'scan',src:'دائرة الصحة – الكرخ',idx:'وفاة/2007/04418',res:'مسح 2026 · OCR 92% · مصادق'},
+  {f:'heirs',t:'القسام الشرعي',y:2008,k:'scan',src:'محكمة الأحوال الشخصية – الكرخ',idx:'قسام/2008/04418',res:'مسح 2026 · OCR 94% · مصادق'},
+  {f:'heirs',t:'تحديث ورثة – إضافة فرد',y:2015,k:'scan',src:'فرع الكرخ',idx:'ورثة/2015/0890',res:'مسح 2026 · OCR 96% · مصادق'},
+  {f:'corr',t:'كتاب تأييد استمرارية الراتب',y:2021,k:'pdf',src:'الديوان – الصادر',idx:'ص/2021/4471',res:'إلكتروني أصلي'},
+  {f:'pay',t:'كشف الراتب السنوي',y:2025,k:'pdf',src:'الأتمتة – الرواتب',idx:'راتب/2025/04418',res:'مولَّد آلياً'}];
+function arcDocs(){
+  const live=S.reqs.filter(r=>!r.seed).map(r=>({f:'tam',t:svcOf(r.svc).name+' – '+r.id,y:new Date().getFullYear(),k:'pdf',live:true,src:'تطبيق SuperQi · '+r.id,idx:'تمكين/'+r.id,res:svcOf(r.svc).stages[r.stage]+(isDone(r)?' ✓':''),id:r.id}));
+  const auto=live.filter(r=>/الصرف|راتب|منحة/.test(r.res)&&isDone(r)).map(r=>({f:'pay',t:'أمر صرف – '+r.id,y:r.y,k:'pdf',live:true,src:'الأتمتة – الرواتب والمنح (تلقائي)',idx:'صرف/'+r.id,res:'مولَّد آلياً بعد الاعتماد',id:r.id+'-p'}));
+  return ADOCS.concat(live,auto);
+}
+function renderArc(){
+  const w=$('#arcWin'); if(!w) return;
+  const hdr=`<div class="dh"><img src="iraq_emblem.png" alt=""><div><b>الملف الموحّد للمستفيد – نظام إدارة الوثائق</b><small>مؤسسة الشهداء · OCR عربي · بحث فوري</small></div><div class="q">${I('search')} بحث</div><div class="usr"><span class="bell">${I('bell')}</span>مدققة أرشفة<i>س</i></div></div>
+  <div class="srch">${I("search")}<input id="arcQ" placeholder="ابحث برقم الملف أو اسم الشهيد / المستفيد" value="${esc(A.q)}"><button data-aact="go">بحث</button></div>
+  <div class="sugg">جرّب: <span data-asug="MF-BG-2008-04418">MF-BG-2008-04418</span><span data-asug="كاظم جواد">كاظم جواد</span></div>`;
+  if(!A.open){w.innerHTML=hdr+`<div class="arc-empty"><i>${I("folder")}</i>اكتب رقم ملف أو اسماً أو اختر اقتراحاً لفتح ملف الشهيد الموحّد<br><small>${fmtN(S.kpi.arch)} ملف مصادق عليه ومفهرس · زمن البحث أقل من ثانية</small></div>`;return;}
+  const docs=arcDocs(); const shown=docs.filter(d=>A.folder==='all'||d.f===A.folder);
+  const cnt=f=>f==='all'?docs.length:docs.filter(d=>d.f===f).length;
+  const sel=A.sel!==null?docs.find(d=>(d.id||d.idx)===A.sel):null;
+  const th=d=>d.k==='scan'?`<div class="th scan ${d.y<2015?'new':''}"><i class="ocr">OCR</i><i class="stamp">مصادق</i><span class="yr">${d.y}</span></div>`:`<div class="th pdf ${d.live?'live':''}"><i>PDF</i><span class="yr">${d.y}</span></div>`;
+  w.innerHTML=hdr+`<div class="fhead"><div class="av">${I("user")}</div><div><span class="mart">${BEN.martyr}</span><b>${BEN.name} <small style="font-weight:400">(${BEN.rel})</small></b><small>رقم الملف ${BEN.file} · البطاقة الوطنية ${BEN.id}</small></div><div class="tags"><span class="pill m">مصادق عليه من اللجنة</span><span class="pill g">مشمول منذ ${BEN.since}</span><span class="pill b">فرع ${BEN.br}</span><span class="pill y">${docs.length} وثيقة</span></div></div>
+  <div class="arc-body"><div>
+    <div class="docs">${shown.map(d=>`<div class="doc ${sel&&(d.id||d.idx)===A.sel?'on':''}" data-adoc="${esc(d.id||d.idx)}">${th(d)}<b>${esc(d.t)}</b><span>${esc(d.src)}</span></div>`).join('')||'<div class="arc-empty" style="padding:30px">لا وثائق في هذا المجلد بعد</div>'}</div>
+    ${sel?`<div class="prev">${th(sel)}<div><h6><span>${esc(sel.t)}</span><i data-aact="close">✕</i></h6><div class="kv"><span>التاريخ</span><b>${sel.y}</b></div><div class="kv"><span>المصدر</span><b>${esc(sel.src)}</b></div><div class="kv"><span>الفهرسة</span><b style="direction:ltr">${esc(sel.idx)}</b></div><div class="kv"><span>${sel.k==='scan'?'المسح والتدقيق':'الحالة'}</span><b>${esc(sel.res)}</b></div><div class="kv"><span>التدقيق</span><b>${BEN.res}</b></div></div></div>`:''}
+  </div>
+  <div class="tree"><b>مجلدات ملف الشهيد</b>${FOLD.map(f=>`<div class="${A.folder===f[0]?'on':''}" data-afold="${f[0]}">${I(f[1])} ${f[2]}<em>${cnt(f[0])}</em></div>`).join('')}</div></div>
+  <div class="acount">${I("check")}<span>ملف مُصادق عليه من اللجنة = <b>يُحتسب مرة واحدة</b> بصرف النظر عن عدد صفحاته (${docs.filter(d=>d.k==='scan').length} وثيقة ممسوحة)</span><em>25,000 د.ع</em></div>
+  <div class="arc-tl"><div><b>2008</b>شمول ورقي</div><div><b>2026</b>حصر واستلام</div><div><b>2026</b>مسح وفهرسة OCR</div><div><b>2026</b>مصادقة اللجنة</div><div><b>${new Date().getFullYear()}</b>ربط بالملف الموحّد + معاملات تمكين</div></div>`;
+}
+function arcOpen(q){A.q=q;A.open=!!q.trim();A.sel=null;A.folder='all';renderArc();}
+$('#arcWin').addEventListener('click',e=>{
+  const t=e.target.closest('[data-aact],[data-asug],[data-afold],[data-adoc]'); if(!t) return;
+  if(t.dataset.asug){arcOpen(t.dataset.asug);return;}
+  if(t.dataset.aact==='go'){arcOpen($('#arcQ').value);return;}
+  if(t.dataset.aact==='close'){A.sel=null;renderArc();return;}
+  if(t.dataset.afold){A.folder=t.dataset.afold;A.sel=null;renderArc();return;}
+  if(t.dataset.adoc){A.sel=A.sel===t.dataset.adoc?null:t.dataset.adoc;renderArc();}
+});
+$('#arcWin').addEventListener('input',e=>{if(e.target.id==='arcQ'){const v=e.target.value;A.q=v;if(v.trim().length>=3&&!A.open){A.open=true;A.folder='all';renderArc();const i=$('#arcQ');i.focus();i.setSelectionRange(v.length,v.length);}else if(!v.trim()&&A.open){A.open=false;renderArc();$('#arcQ').focus();}}});
+$('#arcWin').addEventListener('keydown',e=>{if(e.target.id==='arcQ'&&e.key==='Enter')arcOpen(e.target.value);});
+function syncErp(){if(E.tab==='fund'||E.tab==='rep')renderErp();if(A.open)renderArc();}
+
+/* ================= BOOT ================= */
+renderErp(); renderArc(); render(); renderAdmin(); setLang(saved);
+if(!isStatic){document.querySelectorAll('.stat b').forEach(el=>{const raw=el.textContent.trim();const n=parseInt(raw.replace(/,/g,''),10);if(isNaN(n))return;const suf=raw.replace(/^[\d,]+/,'');const t0=performance.now();const d=1400;const f=t=>{const p=Math.min(1,(t-t0)/d);el.textContent=fmtN(Math.round(n*(1-Math.pow(1-p,3))))+suf;if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}
+const navLinks=[...document.querySelectorAll('nav a[href^="#"]')];
+const secIO=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)navLinks.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+x.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
+navLinks.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));if(s)secIO.observe(s)});
+window.TAMKEEN={state:()=>S,submit,advance,setLang,go,calc,erp:E,arc:A,renderErp,renderArc};
+})();
+
+</script>
+</body>
+</html>
